@@ -1,0 +1,159 @@
+﻿stop_id,stop_name,stop_group_id,stop_group_name,area_id,area_name,latitude,longitude,route_count,route_ids,route_names
+STP0021,Halte Alun Alun Contong,GRP0014,Halte Alun Alun Contong,AREA_Bubutan,Bubutan,-7.251886,112.736842,3,FD7|R1|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Purabaya - Pirngadi
+STP0022,Halte Blauran,GRP0015,Halte Blauran,AREA_Bubutan,Bubutan,-7.255188,112.734099,3,FD7|R1|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Purabaya - Pirngadi
+STP0028,Pirngadi,GRP0021,Pirngadi,AREA_Bubutan,Bubutan,-7.252735,112.734825,3,FD7|R1|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Purabaya - Pirngadi
+STP0036,Halte Kenpark,GRP0028,Halte Kenpark,AREA_Bulak,Bulak,-7.252584,112.795941,2,FD11|FD12,Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark
+STP0049,Graha Family Barat,GRP0039,Halte PTC,AREA_Dukuh_Pakis,Dukuh Pakis,-7.288814,112.677645,4,FD5|FD6|FD8|R2,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0050,Halte Darmo Park 2,GRP0040,Halte Darmo Park 2,AREA_Dukuh_Pakis,Dukuh Pakis,-7.29164,112.717516,3,FD5|FD9|R2,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0058,Halte Graha Family,GRP0046,Halte Graha Family,AREA_Dukuh_Pakis,Dukuh Pakis,-7.292471,112.676077,4,FD5|FD6|FD8|R2,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0065,Halte Taman Makam Pahlawan,GRP0051,Halte Taman Makam Pahlawan,AREA_Dukuh_Pakis,Dukuh Pakis,-7.289739,112.711083,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0066,Halte Taman Makam Pahlawan 1,GRP0052,Halte Taman Makam Pahlawan 1,AREA_Dukuh_Pakis,Dukuh Pakis,-7.288522,112.708279,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0067,Halte Yono Suwoyo 1,GRP0053,Halte Yono Suwoyo 1,AREA_Dukuh_Pakis,Dukuh Pakis,-7.284484,112.681325,2,FD8|R2,UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0068,Halte Yono Suwoyo 2,GRP0053,Halte Yono Suwoyo 1,AREA_Dukuh_Pakis,Dukuh Pakis,-7.284869,112.681459,2,FD8|R2,UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0070,Mayjend Sungkono,GRP0055,Mayjend Sungkono,AREA_Dukuh_Pakis,Dukuh Pakis,-7.292038,112.721214,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0075,Dukuh Menanggal,GRP0060,Dukuh Menanggal,AREA_Gayungan,Gayungan,-7.343428,112.728892,4,FD9|R1|R4|SBT,Terminal Menanggal - Terminal Manukan|Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0081,Kerto Menanggal,GRP0060,Dukuh Menanggal,AREA_Gayungan,Gayungan,-7.343388,112.729442,3,R1|R4|SBT,Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0083,Pusvetma,GRP0067,Pusvetma,AREA_Gayungan,Gayungan,-7.315974,112.733671,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0084,RS Bhayangkara,GRP0068,RS Bhayangkara,AREA_Gayungan,Gayungan,-7.32483,112.731821,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0094,Siwalankerto 1,GRP0076,Siwalankerto 1,AREA_Gayungan,Gayungan,-7.336754,112.729133,3,R1|R4|SBT,Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0095,Taman Pelangi,GRP0077,Taman Pelangi,AREA_Gayungan,Gayungan,-7.329366,112.730828,3,R1|R4|SBT,Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0098,Ubhara,GRP0080,Ubhara,AREA_Gayungan,Gayungan,-7.321343,112.732605,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0112,Gubernur Suryo,GRP0090,Gubernur Suryo,AREA_Genteng,Genteng,-7.263789,112.744011,5,FD2|R1|R2|R5|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0113,Halte Balai Kota,GRP0082,Balai Kota B,AREA_Genteng,Genteng,-7.260873,112.747773,4,FD2|FD4|FD7|R2,Mayjend Sungkono - Balai Kota|SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi|Kejawan Putih Tambak - UNESA
+STP0114,Halte Basuki Rahmat,GRP0091,Halte Basuki Rahmat,AREA_Genteng,Genteng,-7.271765,112.741613,4,FD2|R1|R2|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0116,Halte Panglima Sudirman,GRP0083,Bambu Runcing,AREA_Genteng,Genteng,-7.266492,112.744993,5,FD2|R1|R2|R5|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0117,Halte Pemuda,GRP0093,Halte Pemuda,AREA_Genteng,Genteng,-7.265332,112.747791,3,FD2|FD7|R2,Mayjend Sungkono - Balai Kota|Terminal Bratang - Stasiun Pasar Turi|Kejawan Putih Tambak - UNESA
+STP0118,Halte Siola,GRP0094,Halte Siola,AREA_Genteng,Genteng,-7.257301,112.737829,5,FD7|R1|R2|R5|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0119,Halte Sono Kembang,GRP0095,Sono Kembang 2,AREA_Genteng,Genteng,-7.269607,112.743826,5,FD2|R1|R2|R5|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0120,Halte Tunjungan,GRP0096,Halte Tunjungan,AREA_Genteng,Genteng,-7.259815,112.739193,5,FD7|R1|R2|R5|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0121,Jaksa Agung Suprapto,GRP0097,Jaksa Agung Suprapto,AREA_Genteng,Genteng,-7.258946,112.746516,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0122,Jimerto,GRP0098,Jimerto,AREA_Genteng,Genteng,-7.258159,112.747874,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0130,Monkasel,GRP0104,Monkasel,AREA_Genteng,Genteng,-7.265895,112.74935,2,FD2|FD7,Mayjend Sungkono - Balai Kota|Terminal Bratang - Stasiun Pasar Turi
+STP0138,SMPN 3,GRP0109,SMPN 3,AREA_Genteng,Genteng,-7.255974,112.735993,2,R2|R5,Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan
+STP0139,Simpang Dukuh,GRP0110,Simpang Dukuh,AREA_Genteng,Genteng,-7.262981,112.741821,4,R1|R2|R5|SBT,Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0140,Slamet,GRP0092,Slamet,AREA_Genteng,Genteng,-7.262912,112.750383,2,FD2|FD7,Mayjend Sungkono - Balai Kota|Terminal Bratang - Stasiun Pasar Turi
+STP0144,Urip Sumoharjo 1,GRP0113,Urip Sumoharjo 1,AREA_Genteng,Genteng,-7.274058,112.741937,4,FD2|R1|R2|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0146,Yos Sudarso,GRP0115,Yos Sudarso,AREA_Genteng,Genteng,-7.263406,112.745873,2,FD2|FD7,Mayjend Sungkono - Balai Kota|Terminal Bratang - Stasiun Pasar Turi
+STP0151,Biliton 1,GRP0119,Biliton 1,AREA_Gubeng,Gubeng,-7.273154,112.750033,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0152,Biliton 2,GRP0120,Biliton 2,AREA_Gubeng,Gubeng,-7.275921,112.749472,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0153,Bilka,GRP0121,Bilka,AREA_Gubeng,Gubeng,-7.293543,112.756429,2,FD3|R4,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Purabaya - ITS
+STP0157,Gubeng Airlangga,GRP0124,Halte UNAIR B,AREA_Gubeng,Gubeng,-7.273582,112.756221,2,R2|R4,Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0158,Halte Kertajaya 1,GRP0125,Halte Kertajaya 1,AREA_Gubeng,Gubeng,-7.278707,112.759456,2,FD7|R2,Terminal Bratang - Stasiun Pasar Turi|Kejawan Putih Tambak - UNESA
+STP0159,Halte Kertajaya 2,GRP0125,Halte Kertajaya 1,AREA_Gubeng,Gubeng,-7.279105,112.759429,2,FD7|R2,Terminal Bratang - Stasiun Pasar Turi|Kejawan Putih Tambak - UNESA
+STP0160,Halte Lapangan Hockey,GRP0126,Halte Lapangan Hockey,AREA_Gubeng,Gubeng,-7.267562,112.756435,2,R2|R4,Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0161,Halte RSUD Dr Soetomo,GRP0127,Halte RSUD Dr Soetomo,AREA_Gubeng,Gubeng,-7.269283,112.756552,2,R2|R4,Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0162,Halte UNAIR B,GRP0124,Halte UNAIR B,AREA_Gubeng,Gubeng,-7.273597,112.756431,2,R2|R4,Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0182,Maybank Bratang Binangun,GRP0144,Maybank Bratang Binangun,AREA_Gubeng,Gubeng,-7.294665,112.759912,2,FD3|FD7,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi
+STP0193,Nginden A,GRP0152,Nginden A,AREA_Gubeng,Gubeng,-7.304502,112.762025,2,FD11|R4,Terminal Bratang - Shelter Bulak|Terminal Purabaya - ITS
+STP0196,Pegadaian Bratang Binangun,GRP0155,Pegadaian Bratang Binangun,AREA_Gubeng,Gubeng,-7.296554,112.75986,2,FD3|FD7,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi
+STP0203,Ruko Barata Jaya,GRP0160,Ruko Barata Jaya,AREA_Gubeng,Gubeng,-7.298434,112.759737,2,FD3|FD7,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi
+STP0204,Ruko Gubeng 2,GRP0161,Ruko Gubeng 2,AREA_Gubeng,Gubeng,-7.269461,112.750942,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0205,Ruko Gubeng A,GRP0161,Ruko Gubeng 2,AREA_Gubeng,Gubeng,-7.269093,112.750626,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0214,Sumbawa,GRP0168,Sumbawa,AREA_Gubeng,Gubeng,-7.27524,112.746377,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0216,Taman Flora A,GRP0170,Taman Flora,AREA_Gubeng,Gubeng,-7.295151,112.762128,2,FD11|R4,Terminal Bratang - Shelter Bulak|Terminal Purabaya - ITS
+STP0217,Taman Lansia B,GRP0171,Taman Lansia B,AREA_Gubeng,Gubeng,-7.270882,112.750542,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0218,Taman Lansia Surabaya,GRP0171,Taman Lansia B,AREA_Gubeng,Gubeng,-7.270795,112.750022,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0219,Terminal Bratang,GRP0172,Terminal Bratang,AREA_Gubeng,Gubeng,-7.298773,112.761156,4,FD11|FD3|FD7|R4,Terminal Bratang - Shelter Bulak|Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi|Terminal Purabaya - ITS
+STP0220,UBAYA Ngagel,GRP0164,UBAYA Ngagel,AREA_Gubeng,Gubeng,-7.29359,112.761179,3,FD3|FD7|R4,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi|Terminal Purabaya - ITS
+STP0236,Halte Gunung Anyar Timur 1,GRP0183,Halte Gunung Anyar Timur 1,AREA_Gunung_Anyar,Gunung Anyar,-7.339739,112.784543,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0237,Halte Gunung Anyar Timur 2,GRP0183,Halte Gunung Anyar Timur 1,AREA_Gunung_Anyar,Gunung Anyar,-7.339638,112.784832,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0282,Veteran,GRP0213,Veteran,AREA_Krembangan,Krembangan,-7.239729,112.737582,2,FD4|R1,SIER - Terminal Kasuari|Purabaya - Perak
+STP0297,Halte UNESA,GRP0222,Halte UNESA,AREA_Lakarsantri,Lakarsantri,-7.298426,112.675296,3,FD6|FD8|R2,Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0337,Halte Galaxy 1,GRP0244,Halte Galaxy 1,AREA_Mulyorejo,Mulyorejo,-7.276581,112.78101,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0338,Halte Galaxy 2,GRP0244,Halte Galaxy 1,AREA_Mulyorejo,Mulyorejo,-7.27581,112.781541,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0340,Halte KONI 1,GRP0246,Halte KONI 1,AREA_Mulyorejo,Mulyorejo,-7.280323,112.776717,2,FD10|R2,Terminal Keputih - Bunguran|Kejawan Putih Tambak - UNESA
+STP0341,Halte KONI MERR,GRP0247,Halte KONI MERR,AREA_Mulyorejo,Mulyorejo,-7.279685,112.780753,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0344,Halte Kertajaya Indah,GRP0249,Manyar Kerta Adi,AREA_Mulyorejo,Mulyorejo,-7.280271,112.782072,3,FD12|R2|R4,Terminal Purabaya - Kenpark|Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0345,Halte Klampis,GRP0246,Halte KONI 1,AREA_Mulyorejo,Mulyorejo,-7.280659,112.775989,2,FD10|R2,Terminal Keputih - Bunguran|Kejawan Putih Tambak - UNESA
+STP0347,Halte Mulyorejo 2,GRP0250,Halte Mulyorejo 1,AREA_Mulyorejo,Mulyorejo,-7.264116,112.783186,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0350,Halte Samsat Manyar,GRP0245,Halte Gramedia,AREA_Mulyorejo,Mulyorejo,-7.279457,112.763748,2,FD10|R2,Terminal Keputih - Bunguran|Kejawan Putih Tambak - UNESA
+STP0352,Halte UNAIR 1,GRP0252,Halte UNAIR 1,AREA_Mulyorejo,Mulyorejo,-7.269274,112.782158,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0353,Halte UNAIR 2,GRP0252,Halte UNAIR 1,AREA_Mulyorejo,Mulyorejo,-7.269024,112.782518,2,FD12|R4,Terminal Purabaya - Kenpark|Terminal Purabaya - ITS
+STP0358,Manyar Kerta Adi,GRP0249,Manyar Kerta Adi,AREA_Mulyorejo,Mulyorejo,-7.280598,112.782118,2,FD12|R2,Terminal Purabaya - Kenpark|Kejawan Putih Tambak - UNESA
+STP0361,Menur A,GRP0255,Menur A,AREA_Mulyorejo,Mulyorejo,-7.28676,112.763093,2,FD11|FD7,Terminal Bratang - Shelter Bulak|Terminal Bratang - Stasiun Pasar Turi
+STP0362,Menur B,GRP0255,Menur A,AREA_Mulyorejo,Mulyorejo,-7.286926,112.763389,2,FD11|FD7,Terminal Bratang - Shelter Bulak|Terminal Bratang - Stasiun Pasar Turi
+STP0380,Pasar Atom,GRP0263,Pasar Atom,AREA_Pabean_Cantian,Pabean Cantian,-7.241093,112.744734,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0381,Pasar Atom Mall,GRP0264,Pasar Atom Mall,AREA_Pabean_Cantian,Pabean Cantian,-7.242604,112.744683,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0406,Halte Pandugo 1,GRP0279,Halte Pandugo 1,AREA_Rungkut,Rungkut,-7.321606,112.780907,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0407,Halte Pandugo 2,GRP0279,Halte Pandugo 1,AREA_Rungkut,Rungkut,-7.321782,112.781175,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0490,Bintang Diponggo A,GRP0329,Bintang Diponggo A,AREA_Sawahan,Sawahan,-7.290143,112.718928,2,FD2|FD5,Mayjend Sungkono - Balai Kota|P&R Mayjend Sungkono - RS Bhakti Dharma Husada
+STP0491,Bintang Diponggo B,GRP0329,Bintang Diponggo A,AREA_Sawahan,Sawahan,-7.290393,112.719111,2,FD2|FD5,Mayjend Sungkono - Balai Kota|P&R Mayjend Sungkono - RS Bhakti Dharma Husada
+STP0494,Halte Darmo Park 1,GRP0040,Halte Darmo Park 2,AREA_Sawahan,Sawahan,-7.291438,112.717645,4,FD2|FD5|FD9|R2,Mayjend Sungkono - Balai Kota|P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0497,Halte Gedung Juang 45,GRP0055,Mayjend Sungkono,AREA_Sawahan,Sawahan,-7.291771,112.721218,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0505,Park & Ride Mayjend Sungkono,GRP0048,Park & Ride Mayjend Sungkono,AREA_Sawahan,Sawahan,-7.29071,112.715136,4,FD2|FD5|FD9|R2,Mayjend Sungkono - Balai Kota|P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0511,Sindoro,GRP0338,Sindoro,AREA_Sawahan,Sawahan,-7.257301,112.733622,3,FD7|R2|R5,Terminal Bratang - Stasiun Pasar Turi|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan
+STP0514,Gembong Sawahan A,GRP0341,Gembong Sawahan A,AREA_Simokerto,Simokerto,-7.240658,112.752129,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0515,Gembong Sawahan B,GRP0341,Gembong Sawahan A,AREA_Simokerto,Simokerto,-7.240453,112.752167,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0517,ITC,GRP0343,ITC,AREA_Simokerto,Simokerto,-7.241223,112.745988,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0520,Polsek Simokerto A,GRP0345,Polsek Simokerto A,AREA_Simokerto,Simokerto,-7.238813,112.74578,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0521,Polsek Simokerto B,GRP0345,Polsek Simokerto A,AREA_Simokerto,Simokerto,-7.23862,112.745685,2,FD10|FD4,Terminal Keputih - Bunguran|SIER - Terminal Kasuari
+STP0530,Bundaran ITS,GRP0350,Halte ITS,AREA_Sukolilo,Sukolilo,-7.279243,112.789651,4,FD11|FD12|R2|R4,Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark|Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0531,Convention Hall ARH,GRP0351,Unipra,AREA_Sukolilo,Sukolilo,-7.289571,112.784075,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0534,Halte ITATS,GRP0353,Halte ITATS,AREA_Sukolilo,Sukolilo,-7.291442,112.780449,3,FD10|FD11|FD12,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark
+STP0535,Halte ITS,GRP0350,Halte ITS,AREA_Sukolilo,Sukolilo,-7.279505,112.790051,4,FD11|FD12|R2|R4,Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark|Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0536,Halte Kopertis,GRP0354,Halte SMPN 19,AREA_Sukolilo,Sukolilo,-7.288344,112.78085,3,FD10|FD11|FD12,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark
+STP0539,Halte SMPN 19,GRP0354,Halte SMPN 19,AREA_Sukolilo,Sukolilo,-7.288541,112.780545,3,FD10|FD11|FD12,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark
+STP0540,Halte Semampir B,GRP0356,Halte Semampir B,AREA_Sukolilo,Sukolilo,-7.305712,112.781091,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0543,Halte Sentra UKM MERR A,GRP0356,Halte Semampir B,AREA_Sukolilo,Sukolilo,-7.306074,112.780683,2,FD12|FD3,Terminal Purabaya - Kenpark|Terminal Intermoda Joyoboyo - Gunung Anyar
+STP0544,Halte Univ. Katolik Darma Cendekia,GRP0353,Halte ITATS,AREA_Sukolilo,Sukolilo,-7.291495,112.780798,3,FD10|FD11|FD12,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak|Terminal Purabaya - Kenpark
+STP0545,ITATS 2,GRP0358,ITATS 2,AREA_Sukolilo,Sukolilo,-7.289869,112.779023,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0558,Manyar,GRP0366,Manyar,AREA_Sukolilo,Sukolilo,-7.298515,112.762207,4,FD11|FD3|FD7|R4,Terminal Bratang - Shelter Bulak|Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi|Terminal Purabaya - ITS
+STP0565,Narotama A,GRP0370,Narotama A,AREA_Sukolilo,Sukolilo,-7.289885,112.776265,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0566,Narotama B,GRP0370,Narotama A,AREA_Sukolilo,Sukolilo,-7.289518,112.77631,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0570,PENS 1,GRP0372,PENS 1,AREA_Sukolilo,Sukolilo,-7.275807,112.793177,3,FD11|R2|R4,Terminal Bratang - Shelter Bulak|Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0571,PENS 2,GRP0372,PENS 1,AREA_Sukolilo,Sukolilo,-7.275613,112.793109,3,FD11|R2|R4,Terminal Bratang - Shelter Bulak|Kejawan Putih Tambak - UNESA|Terminal Purabaya - ITS
+STP0572,Puskesmas Klampis Ngasem,GRP0358,ITATS 2,AREA_Sukolilo,Sukolilo,-7.289465,112.778712,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0588,Taman Flora,GRP0170,Taman Flora,AREA_Sukolilo,Sukolilo,-7.295204,112.762449,3,FD11|FD3|FD7,Terminal Bratang - Shelter Bulak|Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Bratang - Stasiun Pasar Turi
+STP0594,Unipra,GRP0351,Unipra,AREA_Sukolilo,Sukolilo,-7.28972,112.784048,2,FD10|FD11,Terminal Keputih - Bunguran|Terminal Bratang - Shelter Bulak
+STP0598,Darmo Permai III A,GRP0385,Darmo Permai III A,AREA_Sukomanunggal,Sukomanunggal,-7.276424,112.689681,2,FD5|FD8,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|UNESA - Terminal Osowilangun
+STP0600,Halte Ikado,GRP0386,Halte Ikado,AREA_Sukomanunggal,Sukomanunggal,-7.27502,112.698315,2,FD5|FD9,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Menanggal - Terminal Manukan
+STP0601,Halte Ikado B,GRP0386,Halte Ikado,AREA_Sukomanunggal,Sukomanunggal,-7.275348,112.698478,2,FD5|FD9,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Menanggal - Terminal Manukan
+STP0604,Halte Putat Gede 1,GRP0388,Halte Putat Gede 1,AREA_Sukomanunggal,Sukomanunggal,-7.285755,112.698701,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0605,Halte Putat Gede 2,GRP0388,Halte Putat Gede 1,AREA_Sukomanunggal,Sukomanunggal,-7.286037,112.698863,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0612,Pasar Modern Darmo Permai 1,GRP0385,Darmo Permai III A,AREA_Sukomanunggal,Sukomanunggal,-7.276518,112.689412,2,FD5|FD8,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|UNESA - Terminal Osowilangun
+STP0645,SMAN 4 Surabaya,GRP0410,SMAN 4 Surabaya,AREA_Tambaksari,Tambaksari,-7.265477,112.755523,2,FD10|R2,Terminal Keputih - Bunguran|Kejawan Putih Tambak - UNESA
+STP0648,Stasiun Gubeng Baru,GRP0412,Stasiun Gubeng Baru,AREA_Tambaksari,Tambaksari,-7.265577,112.753277,2,FD10|FD7,Terminal Keputih - Bunguran|Terminal Bratang - Stasiun Pasar Turi
+STP0649,Sumatera A,GRP0118,Banda A,AREA_Tambaksari,Tambaksari,-7.267594,112.750997,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0650,Sumatera B,GRP0118,Banda A,AREA_Tambaksari,Tambaksari,-7.266834,112.75142,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0652,Universitas Airlangga Kampus A,GRP0414,Universitas Airlangga Kampus A,AREA_Tambaksari,Tambaksari,-7.265818,112.757851,2,FD10|R4,Terminal Keputih - Bunguran|Terminal Purabaya - ITS
+STP0653,Bibis A,GRP0415,Bibis A,AREA_Tandes,Tandes,-7.258385,112.677727,2,FD9|R5,Terminal Menanggal - Terminal Manukan|Terminal Benowo - Tunjungan
+STP0654,Bibis B,GRP0415,Bibis A,AREA_Tandes,Tandes,-7.25862,112.677825,2,FD9|R5,Terminal Menanggal - Terminal Manukan|Terminal Benowo - Tunjungan
+STP0660,Karangpoh A,GRP0419,Karangpoh A,AREA_Tandes,Tandes,-7.258796,112.682955,2,FD9|R5,Terminal Menanggal - Terminal Manukan|Terminal Benowo - Tunjungan
+STP0661,Karangpoh B,GRP0419,Karangpoh A,AREA_Tandes,Tandes,-7.259088,112.68317,2,FD9|R5,Terminal Menanggal - Terminal Manukan|Terminal Benowo - Tunjungan
+STP0665,Samsat Tandes 1,GRP0422,Samsat Tandes 1,AREA_Tandes,Tandes,-7.259826,112.687866,2,FD8|R5,UNESA - Terminal Osowilangun|Terminal Benowo - Tunjungan
+STP0666,Samsat Tandes 2,GRP0422,Samsat Tandes 1,AREA_Tandes,Tandes,-7.259765,112.688783,2,FD8|R5,UNESA - Terminal Osowilangun|Terminal Benowo - Tunjungan
+STP0671,Basuki Rahmat 2,GRP0425,Basuki Rahmat 2,AREA_Tegalsari,Tegalsari,-7.26813,112.741302,2,FD2|R5,Mayjend Sungkono - Balai Kota|Terminal Benowo - Tunjungan
+STP0673,Embong Malang 2,GRP0427,Embong Malang 2,AREA_Tegalsari,Tegalsari,-7.258987,112.734189,2,FD7|R5,Terminal Bratang - Stasiun Pasar Turi|Terminal Benowo - Tunjungan
+STP0674,Gozco,GRP0428,Gozco,AREA_Tegalsari,Tegalsari,-7.283936,112.739897,3,R1|R2|SBT,Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0675,Halte Embong Malang,GRP0429,Halte Embong Malang,AREA_Tegalsari,Tegalsari,-7.260435,112.737483,5,FD7|R1|R2|R5|SBT,Terminal Bratang - Stasiun Pasar Turi|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0676,Halte Kaliasin,GRP0085,Embong Wungu,AREA_Tegalsari,Tegalsari,-7.264848,112.740959,4,R1|R2|R5|SBT,Purabaya - Perak|Kejawan Putih Tambak - UNESA|Terminal Benowo - Tunjungan|Purabaya - Pirngadi
+STP0677,Halte Pandegiling 1,GRP0430,Halte Pandegiling 1,AREA_Tegalsari,Tegalsari,-7.277815,112.741089,4,FD2|R1|R2|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0678,Halte Pandegiling 2,GRP0430,Halte Pandegiling 1,AREA_Tegalsari,Tegalsari,-7.277991,112.741321,4,FD2|R1|R2|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0679,Halte Santa Maria,GRP0428,Gozco,AREA_Tegalsari,Tegalsari,-7.283459,112.740365,3,R1|R2|SBT,Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0688,Rumah Sakit Darmo,GRP0435,Rumah Sakit Darmo,AREA_Tegalsari,Tegalsari,-7.287021,112.739388,3,R1|R2|SBT,Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0695,Urip Sumoharjo 2,GRP0113,Urip Sumoharjo 1,AREA_Tegalsari,Tegalsari,-7.274009,112.742147,4,FD2|R1|R2|SBT,Mayjend Sungkono - Balai Kota|Purabaya - Perak|Kejawan Putih Tambak - UNESA|Purabaya - Pirngadi
+STP0713,Terminal Purabaya,GRP0450,Terminal Purabaya,AREA_Waru_Sidoarjo,Waru (Sidoarjo),-7.351924,112.72449,4,FD12|R1|R4|SBT,Terminal Purabaya - Kenpark|Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0715,Bukit Darmo Boulevard,GRP0046,Halte Graha Family,AREA_Wiyung,Wiyung,-7.292353,112.675799,4,FD5|FD6|FD8|R2,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0716,Bundaran UNESA,GRP0222,Halte UNESA,AREA_Wiyung,Wiyung,-7.298409,112.675682,3,FD6|FD8|R2,Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0724,Halte PTC,GRP0039,Halte PTC,AREA_Wiyung,Wiyung,-7.28833,112.677322,4,FD5|FD6|FD8|R2,P&R Mayjend Sungkono - RS Bhakti Dharma Husada|Terminal Intermoda Joyoboyo - Lakarsantri|UNESA - Terminal Osowilangun|Kejawan Putih Tambak - UNESA
+STP0743,Halte Jemur Ngawinan,GRP0464,Halte Jemur Ngawinan,AREA_Wonocolo,Wonocolo,-7.328715,112.731716,3,R1|R4|SBT,Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0744,Halte Margorejo,GRP0465,Halte Margorejo,AREA_Wonocolo,Wonocolo,-7.312803,112.735109,3,FD4|R1|SBT,SIER - Terminal Kasuari|Purabaya - Perak|Purabaya - Pirngadi
+STP0745,Halte UINSA,GRP0080,Ubhara,AREA_Wonocolo,Wonocolo,-7.321819,112.733202,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0746,Halte Wonocolo,GRP0466,Halte Wonocolo,AREA_Wonocolo,Wonocolo,-7.317967,112.734007,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0760,Siwalankerto 2,GRP0076,Siwalankerto 1,AREA_Wonocolo,Wonocolo,-7.336919,112.729565,3,R1|R4|SBT,Purabaya - Perak|Terminal Purabaya - ITS|Purabaya - Pirngadi
+STP0767,Darmo,GRP0479,Darmo,AREA_Wonokromo,Wonokromo,-7.289311,112.739192,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0778,Halte Joyoboyo 2,GRP0484,Halte Joyoboyo 1,AREA_Wonokromo,Wonokromo,-7.298725,112.737923,5,FD3|FD4|FD9|R1|SBT,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari|Terminal Menanggal - Terminal Manukan|Purabaya - Perak|Purabaya - Pirngadi
+STP0779,Halte KPU,GRP0485,Halte KPU,AREA_Wonokromo,Wonokromo,-7.292646,112.728736,2,FD9|R2,Terminal Menanggal - Terminal Manukan|Kejawan Putih Tambak - UNESA
+STP0782,Halte RSAL,GRP0487,Halte RSAL,AREA_Wonokromo,Wonokromo,-7.30805,112.736116,3,FD4|R1|SBT,SIER - Terminal Kasuari|Purabaya - Perak|Purabaya - Pirngadi
+STP0788,KBS,GRP0490,KBS,AREA_Wonokromo,Wonokromo,-7.295418,112.738588,3,FD4|FD6|FD9,SIER - Terminal Kasuari|Terminal Intermoda Joyoboyo - Lakarsantri|Terminal Menanggal - Terminal Manukan
+STP0790,Ketintang Royal Plaza,GRP0492,Ketintang Royal Plaza,AREA_Wonokromo,Wonokromo,-7.308559,112.73524,4,FD4|FD9|R1|SBT,SIER - Terminal Kasuari|Terminal Menanggal - Terminal Manukan|Purabaya - Perak|Purabaya - Pirngadi
+STP0794,Krukah Timur,GRP0121,Bilka,AREA_Wonokromo,Wonokromo,-7.293728,112.75645,2,FD3|R4,Terminal Intermoda Joyoboyo - Gunung Anyar|Terminal Purabaya - ITS
+STP0795,Marmoyo,GRP0494,Marmoyo,AREA_Wonokromo,Wonokromo,-7.296355,112.73949,6,FD3|FD4|FD6|FD9|R1|SBT,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari|Terminal Intermoda Joyoboyo - Lakarsantri|Terminal Menanggal - Terminal Manukan|Purabaya - Perak|Purabaya - Pirngadi
+STP0796,Marvell,GRP0495,Marvell,AREA_Wonokromo,Wonokromo,-7.289313,112.745357,2,FD3|FD4,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari
+STP0798,Museum BI,GRP0497,Museum BI,AREA_Wonokromo,Wonokromo,-7.294366,112.739022,2,R1|SBT,Purabaya - Perak|Purabaya - Pirngadi
+STP0800,Ngagel 1a,GRP0498,Ngagel 1a,AREA_Wonokromo,Wonokromo,-7.290461,112.743435,2,FD3|FD4,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari
+STP0811,RSI A.Yani,GRP0504,RSI A.Yani,AREA_Wonokromo,Wonokromo,-7.306206,112.735436,4,FD3|FD4|FD6|FD9,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari|Terminal Intermoda Joyoboyo - Lakarsantri|Terminal Menanggal - Terminal Manukan
+STP0812,Ratna,GRP0505,Ratna,AREA_Wonokromo,Wonokromo,-7.291007,112.744486,2,FD3|FD4,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari
+STP0825,Sulawesi,GRP0512,Sulawesi,AREA_Wonokromo,Wonokromo,-7.276771,112.747306,2,FD4|FD7,SIER - Terminal Kasuari|Terminal Bratang - Stasiun Pasar Turi
+STP0829,Terminal Intermoda Joyoboyo,GRP0484,Halte Joyoboyo 1,AREA_Wonokromo,Wonokromo,-7.299008,112.736472,5,FD3|FD4|FD6|FD9|R1,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari|Terminal Intermoda Joyoboyo - Lakarsantri|Terminal Menanggal - Terminal Manukan|Purabaya - Perak
+STP0830,UPA Jiwa,GRP0477,UPA Jiwa,AREA_Wonokromo,Wonokromo,-7.290769,112.746125,2,FD3|FD4,Terminal Intermoda Joyoboyo - Gunung Anyar|SIER - Terminal Kasuari
