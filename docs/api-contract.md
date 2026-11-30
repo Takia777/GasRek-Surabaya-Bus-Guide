@@ -9,7 +9,9 @@ Conventions: times are `HH:MM` (24-hour, Asia/Jakarta), distances in kilometers,
 ### `GET /health`
 
 ```json
-{ "status": "ok", "neo4j": true, "rules": true, "llm": false }
+{ "status": "ok", "neo4j": true, "rules": true, "llm": false,
+  "graph_backend": "neo4j", "rules_engine": "interim", "chatbot_mode": "fallback",
+  "transfer_source": "data/processed/stop_groups.csv" }
 ```
 
 ### `GET /stops?q=its&limit=10`
@@ -70,6 +72,8 @@ Response:
 }
 ```
 
+Extra fields that the frontend may use: `walk_after_min` on each route (walk from the last bus to the destination), `walk_before_min` on each leg, `distance_m` and `replaces` (`destination` or `origin`) on `alternative_stop`.
+
 `status` values and their messages:
 
 | `status` | `message` | `routes` | `alternative_stop` |
@@ -79,7 +83,7 @@ Response:
 | `no_route` | "Tidak ada rute untuk tujuan tersebut" | empty | a stop object, or `null` |
 | `error` | description of the error | empty | `null` |
 
-With `filter` = `fastest` or `cheapest`, `routes` contains exactly one item.
+With `filter` = `fastest` or `cheapest`, `routes` contains exactly one item. `fastest` = the route that arrives first (ties: shorter trip, then fewer transfers). `cheapest` = the lowest fare (ties: arrives first).
 
 ### `POST /chat`
 
@@ -97,16 +101,65 @@ Response:
   "search": { "origin_stop_id": "STP0001", "destination_stop_id": "STP0200", "departure_time": "15:00", "passenger_type": "student", "filter": "all" },
   "result": { "status": "ok", "routes": [], "alternative_stop": null },
   "needs_clarification": false,
-  "options": []
+  "options": [],
+  "mode": "gemini"
 }
 ```
+
+- `search` and `result` are `null` when the chatbot only asks something back (missing or ambiguous stop).
+- `options` items: `{ "stop_id", "name", "area", "routes" }`. The UI may show them as buttons; sending the number ("1") or the stop name as the next message picks one.
+- `mode` is `gemini` or `fallback`.
 
 When a stop name is ambiguous, `needs_clarification` is `true` and `options` lists candidate stops for the user to pick.
 
 ## Rules module
 
-Called by the backend after the graph returns candidate paths.
+Called by the backend after the graph returns candidate paths and the backend has put real bus times on them from the timetable (rules R4 and R12 are therefore already applied to these times; the rules module may still keep its own R4 for routes without a timetable).
 
-Input: candidate paths (legs with route, stops, travel minutes and distance), route schedules (first and last departure, headway), search time, passenger type, filter.
+The module exposes one function, in `rules/engine.py` (Prolog through PySwip) or `rules/engine_fallback.py` (Python):
 
-Output: the `status`, `message` and `routes` fields of `POST /routes/search`, with departure, arrival, duration and fare filled in. The backend adds `alternative_stop` when the rules return `ended_today` or `no_route`.
+```python
+def evaluate(payload: dict) -> dict: ...
+```
+
+Input `payload`:
+
+```json
+{
+  "departure_time": "07:00",
+  "passenger_type": "student",
+  "filter": "all",
+  "has_candidate_paths": true,
+  "options": [
+    {
+      "id": 0,
+      "legs": [
+        { "route_id": "R2", "operator_id": "TSS", "departure_time": "07:16", "arrival_time": "07:25", "walk_before_min": 0 },
+        { "route_id": "FD7", "operator_id": "WW", "departure_time": "07:31", "arrival_time": "07:45", "walk_before_min": 2 }
+      ]
+    }
+  ],
+  "fares": [ { "operator_id": "SB", "passenger_type": "student", "amount": "2500", "transfer_window_min": "120" } ]
+}
+```
+
+- `has_candidate_paths` is `true` when the graph found a path, even if no bus is left today (used for R6 versus R7).
+- `fares` holds the rows of `data/processed/fares.csv` as text.
+
+Output:
+
+```json
+{
+  "status": "ok",
+  "message": null,
+  "routes": [
+    { "id": 0, "departure_time": "07:16", "arrival_time": "07:45", "duration_min": 29, "transfers": 1, "fare": 2500 }
+  ]
+}
+```
+
+- `id` points back to the option in the input; the backend fills in stops, distances and names.
+- `status` and `message` follow the table under `POST /routes/search`. With `filter` = `fastest` or `cheapest`, `routes` has exactly one item.
+- The backend adds `alternative_stop` when the status is `ended_today` or `no_route`.
+
+`backend/app/interim_rules.py` follows this same interface and can be used as a reference. It is removed once the rules module is merged.

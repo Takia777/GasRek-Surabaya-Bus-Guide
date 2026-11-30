@@ -24,7 +24,7 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - Setiap halte punya `stop_id` unik (format `STP0001`) dan, kalau ada, `group_id` untuk halte yang berada di lokasi sama tapi namanya berbeda (misalnya sisi A/B jalan, atau nama berbeda antar-rute).
 - Simpan data mentah per sumber di `data/raw/<operator>/`, data bersih di `data/processed/`.
 - Tulis sumber dan tanggal pengambilan untuk setiap rute.
-- **Wira Wiri punya rute paling banyak.** Kalau terlalu berat, minta bantuan untuk sebagian rute FD di check-in Minggu 22 Nov.
+- **Wira Wiri punya rute paling banyak.** Kalau terlalu berat, minta bantuan untuk sebagian rute FD lewat grup.
 
 **Pengecekan data wajib:**
 - tidak ada `stop_id` ganda,

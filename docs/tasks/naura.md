@@ -9,7 +9,7 @@ Kamu memegang "jalan raya" sistem: graf yang mencari rute, dan backend yang meny
 
 ## 1. Tanggung jawab
 
-1. **Koordinasi tim:** membuat repo, mengatur check-in tiap 2 hari, memantau checklist semua anggota, dan memimpin integrasi.
+1. **Koordinasi tim:** membuat repo, memantau checklist semua anggota, dan memimpin integrasi.
 2. **Data Suroboyo Bus:** mengumpulkan semua rute Suroboyo Bus di seluruh Surabaya.
 3. **Graf (Neo4j):** merancang model graf, mengimpor data, dan menulis query pencarian rute.
 4. **Backend API:** membuat API yang dipakai antarmuka dan chatbot, sesuai [`docs/api-contract.md`](../api-contract.md).
@@ -69,10 +69,10 @@ Kamu memegang "jalan raya" sistem: graf yang mencari rute, dan backend yang meny
 ## 3. Checklist
 
 ### Fase 1 — Setup (20–22 Nov)
-- [ ] Buat repo `GasRek-Surabaya-Bus-Guide`, unggah struktur awal, undang Nashwa dan Fathiya
-- [ ] Aktifkan proteksi branch `main` (wajib lewat pull request)
+- [x] Buat repo `GasRek-Surabaya-Bus-Guide`, unggah struktur awal, undang Nashwa dan Fathiya
+- [x] Aktifkan proteksi branch `main` (wajib lewat pull request)
 - [ ] Instal Neo4j Desktop 5, Python 3.11, Node.js 20; cek semua anggota sudah bisa menjalankan alatnya
-- [ ] Buat API key Gemini (gratis) dan simpan di `.env`
+- [ ] Buat API key Gemini (gratis) di https://aistudio.google.com/apikey dan simpan di `.env` (`LLM_API_KEY`)
 - [ ] Pastikan Nashwa sudah membaca `data/README.md` dan Fathiya sudah membaca `docs/api-contract.md` (keduanya sudah final)
 
 ### Fase 2 — Data (selesai 21 Nov)
@@ -82,29 +82,32 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 - [x] Serahkan ke Nashwa paling lambat Selasa 24 Nov
 
 ### Fase 3 — Build (23–28 Nov)
-- [ ] Skrip impor CSV ke Neo4j (bisa diulang dari nol)
-- [ ] Impor grup halte dan halte penghubung dari ontologi
-- [ ] Query rute kandidat (0, 1, 2 kali pindah)
-- [ ] Query halte terdekat
-- [ ] Query pencarian nama halte
-- [ ] Backend: `GET /health`, `GET /stops`, `POST /routes/search` dengan data contoh
-- [ ] Chatbot: ekstraksi parameter dari kalimat, uji dengan 10 contoh kalimat
-- [ ] Mode cadangan chatbot tanpa LLM
+- [x] Skrip impor CSV ke Neo4j (bisa diulang dari nol)
+- [ ] Impor grup halte dan halte penghubung dari ontologi (skrip sudah siap; tinggal tunggu file Nashwa di `ontology/inferred/`, lalu jalankan ulang impor)
+- [x] Query rute kandidat (0, 1, 2 kali pindah)
+- [x] Query halte terdekat
+- [x] Query pencarian nama halte
+- [x] Backend: `GET /health`, `GET /stops`, `POST /routes/search` (dengan data asli dan aturan sementara)
+- [ ] Jalankan skrip impor di Neo4j Desktop sendiri, cek hasilnya dengan `graph/queries/checks.cypher`
+- [x] Chatbot: ekstraksi parameter dari kalimat, uji dengan 10 contoh kalimat
+- [x] Mode cadangan chatbot tanpa LLM
+- [ ] Coba chatbot dengan API key Gemini asli (belum pernah diuji dengan Gemini sungguhan)
 
 ### Fase 4 — Integrasi (28 Nov – 1 Des)
 - [ ] Sambungkan modul aturan Fathiya ke backend
 - [ ] Sambungkan antarmuka ke backend
-- [ ] Sambungkan chatbot ke `POST /routes/search`
+- [x] Sambungkan chatbot ke pencarian rute (memakai fungsi pencarian yang sama dengan `POST /routes/search`)
 - [ ] Satu pencarian berjalan penuh dari antarmuka sampai hasil tampil
 
 ### Fase 5 — Uji dan perbaikan (1–3 Des)
-- [ ] Jalankan Q1–Q7 bersama Nashwa, perbaiki yang gagal
-- [ ] Tulis cara menjalankan proyek di README (bagian Getting started)
-- [ ] Gladi demo Kamis 3 Des
+- [ ] Jalankan Q1–Q10 bersama Nashwa, perbaiki yang gagal
+- [x] Tulis cara menjalankan proyek di README (bagian Getting started); bagian frontend ditambah setelah antarmuka di-merge
+- [ ] Gladi demo Kamis 3 Des, ikuti naskah di `docs/demo.md`
 
 ### Fase 6 — Final (4 Des)
 - [ ] Merge semua branch ke `main`, pastikan `main` bisa dijalankan dari nol
-- [ ] Siapkan data cadangan dan tangkapan layar kalau demo gagal
+- [x] Cadangan kalau Neo4j atau Gemini mati saat demo (graf di memori dan chatbot mode pola)
+- [ ] Siapkan tangkapan layar kalau demo gagal
 
 ## 4. Definisi selesai
 

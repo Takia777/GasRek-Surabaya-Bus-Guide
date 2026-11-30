@@ -81,11 +81,11 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 - [x] Serahkan ke Nashwa paling lambat Selasa 24 Nov
 
 ### Fase 3 — Build (23–28 Nov)
-- [ ] Aturan R1–R3 (tarif)
-- [ ] Aturan R4–R5 dan R12 (jam)
-- [ ] Aturan R6–R8 (pesan dan alternatif)
-- [ ] Aturan R9–R11 (filter)
-- [ ] Modul aturan bisa dipanggil dari Python, serahkan ke Naura paling lambat Jumat 27 Nov
+- [x] Aturan R1–R3 (tarif)
+- [x] Aturan R4–R5 dan R12 (jam)
+- [x] Aturan R6–R8 (pesan dan alternatif)
+- [x] Aturan R9–R11 (filter)
+- [x] Modul aturan bisa dipanggil dari Python, serahkan ke Naura paling lambat Jumat 27 Nov
 - [x] Form pencarian dengan saran nama halte
 - [x] Daftar hasil dan detail rute (dengan data tiruan)
 - [x] Peta jalur dengan Leaflet
