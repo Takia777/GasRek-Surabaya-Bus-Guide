@@ -1,0 +1,235 @@
+.search-card {
+  padding: 20px;
+  background: var(--surface-lowest);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-card);
+}
+
+.search-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.text-button {
+  padding: 4px 0;
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.clear-button {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 28px;
+  height: 28px;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--on-surface-variant);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.stop-input input[type='text'] {
+  padding-right: 44px;
+}
+
+.swap-button {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin: -8px auto 8px;
+  font-size: 18px;
+  color: var(--on-primary);
+  background: var(--primary);
+  border: 3px solid var(--surface-lowest);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.time-row {
+  display: flex;
+  gap: 8px;
+}
+
+.time-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.chip-button {
+  padding: 0 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--on-surface);
+  background: var(--surface-container);
+  border: none;
+  border-radius: var(--radius-control);
+  cursor: pointer;
+}
+
+.search-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 16px;
+}
+
+.field label,
+.field legend {
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+
+.field input[type='text'],
+.field input[type='time'],
+.field select {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  color: var(--on-surface);
+  background: var(--surface-low);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid var(--on-surface);
+  outline-offset: 1px;
+}
+
+/* Filter: three-way segmented control */
+.filter-group {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+
+.segmented {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  background: var(--surface-container);
+  border-radius: var(--radius-control);
+}
+
+.field .segment {
+  position: relative;
+  display: flex;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--on-surface);
+}
+
+.segment input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segment span {
+  flex: 1;
+  padding: 10px 8px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Black block that slides under the chosen option (3 equal columns, 4px gap) */
+.segmented-thumb {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: calc((100% - 16px) / 3);
+  background: var(--primary);
+  border-radius: 8px;
+  transform: translateX(calc(var(--index) * (100% + 4px)));
+  transition: transform 0.25s ease;
+}
+
+.segment input:checked + span {
+  color: var(--on-primary);
+}
+
+.segment span {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .segmented-thumb,
+  .segment span {
+    transition: none;
+  }
+}
+
+.segment input:focus-visible + span {
+  outline: 2px solid var(--on-surface);
+  outline-offset: 2px;
+}
+
+/* Stop suggestions */
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  max-height: 240px;
+  margin: 4px 0 0;
+  padding: 4px 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--surface-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 24px;
+}
+
+.suggestions li {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.suggestions li[role='option']:hover {
+  background: var(--surface-container);
+}
+
+.suggestions .suggestion-note {
+  color: var(--outline);
+  cursor: default;
+}
+
+.form-error {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--error);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 16px;
+}
