@@ -2,11 +2,12 @@
 
 Order of preference:
 1. rules/engine.py (Fathiya, Prolog through PySwip) when RULES_ENGINE=prolog
-2. rules/engine_fallback.py (Fathiya, Python) when RULES_ENGINE=python or Prolog fails
-3. backend/app/interim_rules.py, a temporary copy kept so the backend works before 27 Nov
+2. rules/engine_fallback.py (the same rules in Python) when RULES_ENGINE=python or Prolog cannot run
+3. backend/app/interim_rules.py, the backend's own temporary rules (RULES_ENGINE=interim)
 
-Every module exposes evaluate(payload) -> {"status", "message", "routes"};
-the payload is described in docs/api-contract.md ("Rules module").
+The rules modules expose evaluate(candidates, search_time, passenger_type, filter_name)
+as described in rules/README.md: the rules compute bus times from first/last departure and
+headway (R4, R5, R12), fares, status and filters. style tells search.py which input to build.
 """
 from __future__ import annotations
 
@@ -22,15 +23,16 @@ if str(ROOT) not in sys.path:
 
 def _load():
     order = {"prolog": ["rules.engine", "rules.engine_fallback"],
-             "python": ["rules.engine_fallback"], "interim": []}.get(settings.rules_engine, [])
+             "python": ["rules.engine_fallback"], "interim": []}.get(settings.rules_engine,
+                                                                     ["rules.engine", "rules.engine_fallback"])
     for name in order:
         try:
             mod = importlib.import_module(name)
             if hasattr(mod, "evaluate"):
-                return mod.evaluate, name
-        except Exception:
+                return mod.evaluate, name, "candidates"
+        except Exception:  # PySwip or SWI-Prolog missing
             continue
-    return interim_rules.evaluate, "interim"
+    return interim_rules.evaluate, "interim", "timetable"
 
 
-evaluate, engine_name = _load()
+evaluate, engine_name, style = _load()

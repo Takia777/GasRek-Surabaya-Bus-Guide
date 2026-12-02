@@ -44,7 +44,7 @@ def walk_minutes(meters: float) -> int:
 
 
 def _read(path: Path):
-    with open(path, encoding="utf-8", newline="") as f:
+    with open(path, encoding="utf-8-sig", newline="") as f:  # -sig: files saved by Excel/Windows start with a BOM
         return list(csv.DictReader(f))
 
 
@@ -65,6 +65,7 @@ class Network:
     trip_service: dict = field(default_factory=dict)
     trip_times: dict = field(default_factory=dict)   # trip -> {seq: minute}
     departures: dict = field(default_factory=dict)   # (route, dir, seq) -> sorted [(minute, trip)]
+    schedules: dict = field(default_factory=lambda: defaultdict(dict))  # (route, dir) -> {day_type: row}
 
     # ------------------------------------------------------------------ load
     @classmethod
@@ -74,6 +75,8 @@ class Network:
         net.operators = {r["operator_id"]: r["name"] for r in _read(p / "operators.csv")}
         net.routes = {r["route_id"]: r for r in _read(p / "routes.csv")}
         net.fares = _read(p / "fares.csv")
+        for r in _read(p / "schedules.csv"):
+            net.schedules[(r["route_id"], r["direction"])][r["day_type"]] = r
         for r in _read(p / "stops.csv"):
             r["lat"], r["lon"] = float(r["lat"]), float(r["lon"])
             r["route_list"] = [x for x in r["routes"].split(";") if x]
@@ -113,7 +116,7 @@ class Network:
         if (inferred / "stop_groups.csv").exists():
             groups = defaultdict(list)
             for r in _read(inferred / "stop_groups.csv"):
-                groups[r["group_id"]].append(r["stop_id"])
+                groups[r.get("stop_group_id") or r["group_id"]].append(r["stop_id"])
             self.transfer_source = "ontology/inferred/stop_groups.csv"
         if (inferred / "transfer_stops.csv").exists():
             self.transfer_stops = {r["stop_id"] for r in _read(inferred / "transfer_stops.csv")}

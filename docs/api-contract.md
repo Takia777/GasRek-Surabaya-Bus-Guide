@@ -83,7 +83,7 @@ Extra fields that the frontend may use: `walk_after_min` on each route (walk fro
 | `no_route` | "Tidak ada rute untuk tujuan tersebut" | empty | a stop object, or `null` |
 | `error` | description of the error | empty | `null` |
 
-With `filter` = `fastest` or `cheapest`, `routes` contains exactly one item. `fastest` = the route that arrives first (ties: shorter trip, then fewer transfers). `cheapest` = the lowest fare (ties: arrives first).
+With `filter` = `fastest` or `cheapest`, `routes` contains exactly one item. `fastest` = the shortest time from the chosen departure time to arrival, waiting included (ties: fewer transfers). `cheapest` = the lowest fare (ties: the faster route, then fewer transfers). Rules R9–R11 in `rules/README.md`.
 
 ### `POST /chat`
 
@@ -114,52 +114,10 @@ When a stop name is ambiguous, `needs_clarification` is `true` and `options` lis
 
 ## Rules module
 
-Called by the backend after the graph returns candidate paths and the backend has put real bus times on them from the timetable (rules R4 and R12 are therefore already applied to these times; the rules module may still keep its own R4 for routes without a timetable).
+Called by the backend after the graph returns candidate paths. Interface, input and output: [`rules/README.md`](../rules/README.md) ("Python interface"), function `evaluate(candidates, search_time, passenger_type, filter_name)`.
 
-The module exposes one function, in `rules/engine.py` (Prolog through PySwip) or `rules/engine_fallback.py` (Python):
-
-```python
-def evaluate(payload: dict) -> dict: ...
-```
-
-Input `payload`:
-
-```json
-{
-  "departure_time": "07:00",
-  "passenger_type": "student",
-  "filter": "all",
-  "has_candidate_paths": true,
-  "options": [
-    {
-      "id": 0,
-      "legs": [
-        { "route_id": "R2", "operator_id": "TSS", "departure_time": "07:16", "arrival_time": "07:25", "walk_before_min": 0 },
-        { "route_id": "FD7", "operator_id": "WW", "departure_time": "07:31", "arrival_time": "07:45", "walk_before_min": 2 }
-      ]
-    }
-  ],
-  "fares": [ { "operator_id": "SB", "passenger_type": "student", "amount": "2500", "transfer_window_min": "120" } ]
-}
-```
-
-- `has_candidate_paths` is `true` when the graph found a path, even if no bus is left today (used for R6 versus R7).
-- `fares` holds the rows of `data/processed/fares.csv` as text.
-
-Output:
-
-```json
-{
-  "status": "ok",
-  "message": null,
-  "routes": [
-    { "id": 0, "departure_time": "07:16", "arrival_time": "07:45", "duration_min": 29, "transfers": 1, "fare": 2500 }
-  ]
-}
-```
-
-- `id` points back to the option in the input; the backend fills in stops, distances and names.
-- `status` and `message` follow the table under `POST /routes/search`. With `filter` = `fastest` or `cheapest`, `routes` has exactly one item.
-- The backend adds `alternative_stop` when the status is `ended_today` or `no_route`.
-
-`backend/app/interim_rules.py` follows this same interface and can be used as a reference. It is removed once the rules module is merged.
+- The rules compute the bus times (R4, R5, R12 from first and last departure and headway), fares (R1–R3), status and message (R6, R7) and the filter (R9–R11).
+- `backend/app/search.py` (`rules_candidates`) turns the graph's candidate paths into the rules' input: first/last departure and headway for today's day type from `data/processed/schedules.csv`, minutes from the first stop (`board_offset_min`, `alight_offset_min`), walking minutes, distance and stops.
+- The backend picks `rules/engine.py` (Prolog through PySwip); if SWI-Prolog cannot run it uses `rules/engine_fallback.py`, the same rules written in Python. `GET /health` shows which one is active in `rules_engine`.
+- R8 (alternative stop) runs in the backend with the graph's nearest-stop query, within 1 km.
+- With `filter` = `all`, the backend removes repeated routes and routes that leave no later and arrive no earlier than another, keeps the earliest 8, and sorts them by departure.

@@ -16,7 +16,7 @@ Until the backend is ready, use mock data that follows [`docs/api-contract.md`](
 
 ## Status
 
-All five screens work with mock data and follow the Stitch design (phone and laptop). Not connected to the backend yet (Phase 4, integration).
+All five screens follow the Stitch design (phone and laptop) and are connected to the backend (`USE_MOCK = false`). Start the backend first (`scripts/start-backend.bat`).
 
 ## Run
 

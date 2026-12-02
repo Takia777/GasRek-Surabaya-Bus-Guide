@@ -4,7 +4,7 @@
 // Params: $origin, $destination, $limit
 MATCH (o:Stop {stop_id: $origin}), (d:Stop {stop_id: $destination})
 MATCH (o)-[w0:TRANSFER*0..1]-(b1:Stop)<-[s1:SERVES]-(r1:Route)-[e1:SERVES]->(a1:Stop)-[w9:TRANSFER*0..1]-(d)
-WHERE e1.direction = s1.direction AND e1.seq > s1.seq
+WHERE e1.direction = s1.direction AND e1.seq > s1.seq AND e1.cum_min > s1.cum_min
 WITH r1, s1, e1, b1, a1,
      reduce(x = 0, t IN w0 | x + t.walk_min) AS walk0,
      reduce(x = 0, t IN w9 | x + t.walk_min) AS walk_after

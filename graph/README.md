@@ -56,7 +56,7 @@ Until those files exist, the import uses `data/processed/stop_groups.csv`, and t
 ## How a search uses the graph
 
 1. The three candidate-path queries return route sequences: which bus, where to board, where to get off, and walking minutes. The search may start or end at any stop of the origin's or destination's group.
-2. Rules for sensible paths: never the same route in the same direction twice (going back on the same route in the other direction is allowed, which matters for one-way loops), a transfer point never returns to a place already passed, the 2 best transfer points per route combination are kept.
+2. Rules for sensible paths: never the same route in the same direction twice (the same route in the other direction is allowed, which matters for one-way loops), a later bus never stops at a place an earlier bus already went through (no doubling back), the 2 best transfer points per route combination are kept.
 3. Paths are ranked by a score (minutes on board and on foot + 10 per transfer). The score only orders candidates; real clock times come from the timetable in the backend.
 
 ## Assumptions

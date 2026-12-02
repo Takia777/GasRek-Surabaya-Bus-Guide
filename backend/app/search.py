@@ -9,9 +9,11 @@ from .config import settings
 from .data import Network, services_for, to_hhmm, to_min
 from . import rules_client
 
-TRANSFER_BUFFER_MIN = 1   # minimum time to change buses, on top of walking
+TRANSFER_BUFFER_MIN = 2   # minimum time to change buses, on top of walking
 ALTERNATIVES_PER_SIDE = 5
 DEPARTURES_PER_PATH = 4
+MAX_ROUTES = 8
+TRANSFER_PENALTY_MIN = 10
 PASSENGER_TYPES = {"general", "student", "elderly", "child", "disabled", "veteran"}
 FILTERS = {"all", "fastest", "cheapest"}
 
@@ -69,20 +71,91 @@ def _leg_out(net, leg):
     }
 
 
+def _schedule(net, route_id, direction, services):
+    """First/last departure and headway of one route direction for today's day type."""
+    day_type = "weekday" if "weekday" in services else "saturday" if "saturday" in services else "sunday"
+    rows = net.schedules.get((route_id, direction), {})
+    row = rows.get(day_type) or next(iter(rows.values()), None)
+    if row:
+        return row["first_departure"], row["last_departure"], float(row["headway_min"])
+    r = net.routes[route_id]
+    return r["first_departure"], r["last_departure"], float(r["headway_min"])
+
+
+def rules_candidates(net, cands, services):
+    """Graph candidates in the input format of rules/engine.py (see rules/README.md)."""
+    out = []
+    for cand in cands:
+        legs = []
+        for leg in cand["legs"]:
+            first, last, headway = _schedule(net, leg["route_id"], leg["direction"], services)
+            rows = net.leg_stops(leg["route_id"], leg["direction"], leg["board_seq"], leg["alight_seq"])
+            legs.append({
+                "route_id": leg["route_id"],
+                "operator": net.operators[net.routes[leg["route_id"]]["operator_id"]],
+                "direction": net.direction_label(leg["route_id"], leg["direction"]),
+                "first_departure": first, "last_departure": last, "headway_min": headway,
+                "board_stop": {"stop_id": leg["board_stop_id"], "name": net.stops[leg["board_stop_id"]]["name"]},
+                "alight_stop": {"stop_id": leg["alight_stop_id"], "name": net.stops[leg["alight_stop_id"]]["name"]},
+                "board_offset_min": rows[0]["cum_min"], "alight_offset_min": rows[-1]["cum_min"],
+                # changing buses takes at least TRANSFER_BUFFER_MIN on top of walking
+                "walk_min_from_previous": leg["walk_before_min"] + (TRANSFER_BUFFER_MIN if legs else 0),
+                "distance_km": round(rows[-1]["cum_km"] - rows[0]["cum_km"], 2),
+                "stops": [net.stop_public(r["stop_id"]) for r in rows],
+            })
+        out.append({"legs": legs, "walk_after_min": cand["walk_after_min"]})
+    return out
+
+
+def _tidy(routes, flt):
+    """'all' can hold one route per candidate path: drop repeats and slower copies, earliest first."""
+    if flt != "all":
+        return routes
+    best = {}
+    for r in routes:
+        key = (r["departure_time"], r["arrival_time"], r["transfers"])
+        if key not in best:
+            best[key] = r
+    routes = list(best.values())
+
+    def eff(r):  # arrival with 10 minutes added per transfer: an extra bus must save real time
+        return to_min(r["arrival_time"]) + TRANSFER_PENALTY_MIN * r["transfers"]
+
+    kept = [r for r in routes if not any(
+        k is not r and k["departure_time"] >= r["departure_time"] and eff(k) <= eff(r)
+        and k["transfers"] <= r["transfers"] + 1 and k["fare"] <= r["fare"]
+        and (k["departure_time"], k["arrival_time"], k["transfers"]) != (r["departure_time"], r["arrival_time"], r["transfers"])
+        for k in routes)]
+    kept.sort(key=lambda r: (r["departure_time"], r["arrival_time"], r["transfers"]))
+    return kept[:MAX_ROUTES]
+
+
 def run_search(net: Network, graph, req: dict, day: date | None = None, with_alternative=True) -> dict:
     validate(net, req)
     req = {"passenger_type": "general", "filter": "all", **req}
     services = services_for(day or today())
-    start = to_min(req["departure_time"])
-
     cands = graph.candidate_paths(req["origin_stop_id"], req["destination_stop_id"], settings.max_transfers)
-    # each path is timed for a few successive buses, so "all" lists the rest of today's departures
-    # and "fastest" can pick a later bus that is quicker
-    departures_per_path = DEPARTURES_PER_PATH
+
+    if rules_client.style == "candidates":
+        decided = rules_client.evaluate(rules_candidates(net, cands, services), req["departure_time"],
+                                        req["passenger_type"], req["filter"])
+        routes = _tidy(decided["routes"], req["filter"])
+    else:
+        routes, decided = _timetable_search(net, cands, req, services)
+
+    result = {"status": decided["status"], "message": decided["message"], "routes": routes, "alternative_stop": None}
+    if with_alternative and result["status"] in ("ended_today", "no_route"):
+        result["alternative_stop"] = find_alternative(net, graph, req, day)
+    return result
+
+
+def _timetable_search(net, cands, req, services):
+    """Interim path: real per-trip times from stop_times.csv, rules from interim_rules.py."""
+    start = to_min(req["departure_time"])
     timed = {}
     for cand in cands:
         t = start
-        for _ in range(departures_per_path):
+        for _ in range(DEPARTURES_PER_PATH):
             legs = time_candidate(net, cand, t, services)
             if not legs:
                 break
@@ -96,13 +169,11 @@ def run_search(net: Network, graph, req: dict, day: date | None = None, with_alt
             "departure_time": to_hhmm(l["dep"]), "arrival_time": to_hhmm(l["arr"]),
             "walk_before_min": l["walk_before_min"],
         } for l in legs]})
-
     decided = rules_client.evaluate({
         "departure_time": req["departure_time"], "passenger_type": req["passenger_type"],
         "filter": req["filter"], "has_candidate_paths": bool(cands),
         "options": options, "fares": net.fares,
     })
-
     legs_by_id = dict(enumerate(timed.values()))
     routes = []
     for r in decided["routes"]:
@@ -114,11 +185,7 @@ def run_search(net: Network, graph, req: dict, day: date | None = None, with_alt
             "distance_km": round(sum(l["distance_km"] for l in legs), 2),
             "walk_after_min": walk_after, "legs": legs,
         })
-
-    result = {"status": decided["status"], "message": decided["message"], "routes": routes, "alternative_stop": None}
-    if with_alternative and result["status"] in ("ended_today", "no_route"):
-        result["alternative_stop"] = find_alternative(net, graph, req, day)
-    return result
+    return routes, decided
 
 
 def find_alternative(net, graph, req, day):

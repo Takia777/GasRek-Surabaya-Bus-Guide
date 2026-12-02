@@ -62,33 +62,42 @@ class MemoryGraph:
 
         origin_group = net.stops[origin]["group_id"]
 
-        def extend(board_points, legs, used_routes, ride, visited_groups):
+        def group(stop_id):
+            return net.stops[stop_id]["group_id"]
+
+        def extend(board_points, legs, used_routes, ride, passed):
+            """passed = every stop group the earlier buses went through; a later bus may not
+            stop there again, so a path never doubles back (one-way loops stay possible)."""
             depth = len(legs)
             for b, walk_b in board_points.items():
-                if depth and net.stops[b]["group_id"] in visited_groups - {net.stops[legs[-1]["alight_stop_id"]]["group_id"]}:
-                    continue  # never go back to a place already passed
+                if depth and group(b) in passed - {group(legs[-1]["alight_stop_id"])}:
+                    continue
                 for r, d, bseq in net.serves.get(b, []):
                     if (r, d) in used_routes:  # the same route back the other way is allowed
                         continue
                     base = {"route_id": r, "direction": d, "board_stop_id": b,
                             "board_seq": bseq, "walk_before_min": walk_b}
                     for aseq, a, walk_a in dest_pos.get((r, d), []):
-                        if aseq > bseq:
+                        if (aseq > bseq and cum(r, d, aseq) > cum(r, d, bseq)
+                                and (not depth or group(a) not in passed)):
                             leg = dict(base, alight_stop_id=a, alight_seq=aseq)
                             t = ride + walk_b + cum(r, d, aseq) - cum(r, d, bseq)
                             cands.append({"legs": legs + [leg], "walk_after_min": walk_a,
                                           "score": t + walk_a + TRANSFER_PENALTY * depth})
                     if depth >= max_transfers:
                         continue
+                    this_leg = {group(b)}
                     for row in net.seq[(r, d)]:
-                        if (row["seq"] <= bseq or row["stop_id"] in dest_access
-                                or net.stops[row["stop_id"]]["group_id"] in visited_groups):
+                        if row["seq"] <= bseq:
+                            continue
+                        g = group(row["stop_id"])
+                        this_leg = this_leg | {g}
+                        if row["stop_id"] in dest_access or g in passed or row["cum_min"] <= cum(r, d, bseq):
                             continue
                         leg = dict(base, alight_stop_id=row["stop_id"], alight_seq=row["seq"])
                         t = ride + walk_b + row["cum_min"] - cum(r, d, bseq)
-                        nxt = net.access(row["stop_id"])
-                        extend(nxt, legs + [leg], used_routes | {(r, d)}, t,
-                               visited_groups | {net.stops[row["stop_id"]]["group_id"]})
+                        extend(net.access(row["stop_id"]), legs + [leg], used_routes | {(r, d)}, t,
+                               passed | this_leg)
 
         extend(net.access(origin), [], frozenset(), 0, frozenset({origin_group}))
         return _dedupe(cands, limit=limit)
