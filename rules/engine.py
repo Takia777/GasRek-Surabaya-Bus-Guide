@@ -91,10 +91,12 @@ def evaluate(candidates, search_time, passenger_type, filter_name="all"):
     sol = _first(f"search_status({len(candidates)}, {len(routes)}, S, M)")
     status, message = sol["S"], (None if sol["M"] == "none" else sol["M"])
 
-    # R9-R11: filter (routes are matched back by index)
+    # R9-R11: filter (routes are matched back by index).
+    # Duration for ranking = minutes from the search time to arrival (waiting included),
+    # so "fastest" never picks a bus that leaves much later just because its ride is shorter.
     if routes:
         terms = ", ".join(
-            f"r({i}, {r['duration_min']}, {r['transfers']}, {r['fare']})"
+            f"r({i}, {to_min(r['arrival_time']) - search_min}, {r['transfers']}, {r['fare']})"
             for i, r in enumerate(routes))
         sol = _first(f"filter_routes({filter_name}, [{terms}], S), "
                      f"findall(I, member(r(I,_,_,_), S), Ids)")

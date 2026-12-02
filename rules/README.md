@@ -24,7 +24,7 @@ Rules decide what the user sees: departure and arrival times, fares, which route
 | R6 | Routes exist but none left today → "Sisa rute hari ini sudah habis, tunggu besok" |
 | R7 | No route at all → "Tidak ada rute untuk tujuan tersebut" |
 | R8 | For R6 and R7, suggest the nearest stop with a route within 1 km, otherwise "tidak ada" |
-| R9 | Fastest filter → one route with the shortest duration |
+| R9 | Fastest filter → one route with the shortest duration, counted from the search time to arrival (waiting included) |
 | R10 | Cheapest filter → one route with the lowest fare; ties go to the faster route |
 | R11 | Equal duration → fewer transfers first |
 | R12 | Waiting time at a transfer stop comes from the next bus's schedule |
