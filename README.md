@@ -58,7 +58,7 @@ The passenger enters an **origin stop**, a **destination stop** and a **departur
 
 Additional behaviour:
 
-- **Fastest or cheapest filter.** When selected, only **one** route is shown: the one that arrives first or the one with the lowest fare.
+- **Fastest or cheapest filter.** When selected, only **one** route is shown: the quickest (counted from the chosen time to arrival, waiting included) or the one with the lowest fare.
 - **No more buses today.** If routes exist but all have finished for the day, the system shows *"Sisa rute hari ini sudah habis, tunggu besok"* (remaining routes for today have ended, please wait until tomorrow).
 - **No route.** If no route connects the two stops, the system shows *"Tidak ada rute untuk tujuan tersebut"* (no route available for that destination).
 - **Nearest alternative stop.** In both cases above, the system suggests the nearest alternative stop that does have a route, or says *"tidak ada"* (none) if there is none.
@@ -228,7 +228,7 @@ Duration: **2 weeks**, from **Friday 20 November 2026** to **Friday 4 December 2
 | Q1 | Trip that needs one transfer | Route with one transfer, correct transfer stop |
 | Q2 | Transfer stop between two routes | The shared stop is found (inferred by the ontology) |
 | Q3 | Search at a normal hour | All remaining routes today with times, duration and fare |
-| Q4 | Fastest filter | One route, the one that arrives first |
+| Q4 | Fastest filter | One route, the quickest from the chosen time to arrival |
 | Q5 | Cheapest filter | One route with the lowest fare |
 | Q6 | Search after the last bus | "Routes for today have ended" + nearest alternative stop |
 | Q7 | Destination with no route | "No route" + nearest alternative stop, or "none" |
