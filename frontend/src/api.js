@@ -1,8 +1,8 @@
 // Single place where the frontend talks to the backend (docs/api-contract.md).
-// While the backend is not ready, USE_MOCK stays true. Set it to false to call the real API.
+// USE_MOCK = true uses src/mock/ (no server needed); false calls the real backend.
 import { mockSearchStops, mockSearchRoutes, mockChat } from './mock/mockApi.js';
 
-const USE_MOCK = true;
+const USE_MOCK = false;
 const BASE_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:8000';
 
 async function request(path, options) {
