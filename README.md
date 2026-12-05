@@ -59,7 +59,7 @@ The passenger enters an **origin stop**, a **destination stop** and a **departur
 
 Additional behaviour:
 
-- **Fastest or cheapest filter.** When selected, only **one** route is shown: the one with the shortest duration or the lowest fare.
+- **Fastest or cheapest filter.** When selected, only **one** route is shown: the quickest (counted from the chosen time to arrival, waiting included) or the one with the lowest fare.
 - **No more buses today.** If routes exist but all have finished for the day, the system shows *"Sisa rute hari ini sudah habis, tunggu besok"* (remaining routes for today have ended, please wait until tomorrow).
 - **No route.** If no route connects the two stops, the system shows *"Tidak ada rute untuk tujuan tersebut"* (no route available for that destination).
 - **Nearest alternative stop.** In both cases above, the system suggests the nearest alternative stop that does have a route, or says *"tidak ada"* (none) if there is none.
@@ -161,7 +161,8 @@ GasRek-Surabaya-Bus-Guide/
 ├── docs/
 │   ├── architecture.md     Components and how they connect
 │   ├── api-contract.md     Requests and responses between components
-│   ├── test-scenarios.md   Test cases Q1–Q7 and their expected results
+│   ├── test-scenarios.md   Test cases Q1–Q10 and their expected results
+│   ├── demo.md             Demo script with real stops
 │   └── tasks/              Task sheet and checklist for each member
 │       ├── naura.md
 │       ├── nashwa.md
@@ -177,6 +178,7 @@ GasRek-Surabaya-Bus-Guide/
 ├── backend/                API that connects ontology, graph and rules
 ├── chatbot/                Chatbot: understanding questions, explaining answers
 ├── frontend/               Web interface
+├── scripts/                Double-click shortcuts for Windows (import, start, tests)
 └── tests/                  Automated and manual tests
 ```
 
@@ -218,7 +220,7 @@ Duration: **2 weeks**, from **Friday 20 November 2026** to **Friday 4 December 2
 | 5. Testing and fixes | Tue 1 – Thu 3 Dec | Q1–Q7 tested, bugs fixed, documentation written | All test scenarios pass or have a known reason |
 | 6. Final | Fri 4 Dec | Final check, demo rehearsal | Demo runs from start to finish without help |
 
-**Checkpoints:** short team check-in every 2 days (Sun 22, Tue 24, Thu 26, Sat 28 Nov, Mon 30 Nov, Wed 2 Dec), and a full demo run on Thu 3 Dec.
+**Checkpoints:** a full demo run on Thu 3 Dec.
 
 ## Test scenarios
 
@@ -227,7 +229,7 @@ Duration: **2 weeks**, from **Friday 20 November 2026** to **Friday 4 December 2
 | Q1 | Trip that needs one transfer | Route with one transfer, correct transfer stop |
 | Q2 | Transfer stop between two routes | The shared stop is found (inferred by the ontology) |
 | Q3 | Search at a normal hour | All remaining routes today with times, duration and fare |
-| Q4 | Fastest filter | One route with the shortest duration |
+| Q4 | Fastest filter | One route, the quickest from the chosen time to arrival |
 | Q5 | Cheapest filter | One route with the lowest fare |
 | Q6 | Search after the last bus | "Routes for today have ended" + nearest alternative stop |
 | Q7 | Destination with no route | "No route" + nearest alternative stop, or "none" |
