@@ -1,7 +1,9 @@
+
 # Tugas Nashwa Aulia Putri Diansyah (5025241064)
 
 **Peran:** penanggung jawab **data**, **ontologi (Protégé)**, **skenario uji**, dan **dokumentasi akhir**.
 **Batas waktu:** Jumat, 4 Desember 2026.
+**Pembaruan progres:** 5 Desember 2026. Pengembangan data dan ontology telah selesai pada tingkat implementasi. Pengujian sistem terintegrasi dan finalisasi bukti pengujian masih perlu diselesaikan.
 
 Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pada data yang kamu satukan dan istilah yang kamu definisikan di ontologi.
 
@@ -26,6 +28,20 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - Tulis sumber dan tanggal pengambilan untuk setiap rute.
 - **Wira Wiri punya rute paling banyak.** Kalau terlalu berat, minta bantuan untuk sebagian rute FD lewat grup.
 
+**Ringkasan dataset saat ini:**
+
+| Item | Jumlah |
+|---|---:|
+| Operators | 3 |
+| Routes | 16 |
+| Route directions | 32 |
+| Stops | 832 |
+| Stop visits in `route_stops.csv` | 1,201 |
+| StopGroups | 514 |
+| Scheduled trips | 1,870 |
+| Stop times | 72,756 |
+| Kecamatan covered | 29 of 31, plus Terminal Purabaya in Waru, Sidoarjo |
+
 **Pengecekan data wajib:**
 - tidak ada `stop_id` ganda,
 - setiap rute punya dua arah (kalau satu arah tidak tersedia, tulis alasannya di catatan),
@@ -45,34 +61,58 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 | `StopGroup` | Kumpulan halte di lokasi yang sama |
 | `TransferStop` | Halte tempat pindah bus (**hasil inferensi**) |
 | `Area` | Kecamatan atau wilayah |
-| `PassengerType` | Umum, pelajar, gratis (lansia, anak, disabilitas) |
+| `PassengerType` | Umum, pelajar, lansia, anak, disabilitas, veteran |
 | `Fare` | Tarif per operator dan jenis penumpang |
 
 **Properti minimal**
-- Objek: `operatedBy`, `servesStop`, `isServedBy` (kebalikan `servesStop`), `partOfGroup`, `locatedIn`, `hasFare`.
+
+- Objek: `operatedBy`, `servesStop`, `isServedBy` (kebalikan `servesStop`), `partOfGroup`, `hasStop` (kebalikan `partOfGroup`), `locatedIn`, `hasFare`, `forPassengerType`.
 - Data: `name`, `latitude`, `longitude`, `firstDeparture`, `lastDeparture`, `headwayMinutes`, `fareAmount`.
 
 **Inferensi yang harus terlihat hasilnya**
+
 1. `TransferStop` ≡ halte yang dilayani **minimal 2 rute**. Supaya reasoner bisa menghitung "minimal 2", semua individu rute harus dinyatakan **berbeda** (`AllDifferent` / *Different Individuals*).
-2. Halte dalam satu `StopGroup` dianggap satu tempat untuk perpindahan.
-3. (Opsional) Rute yang beroperasi sampai malam, misalnya `lastDeparture` ≥ 21.00, menjadi `NightRoute`.
+2. Halte dalam satu `StopGroup` dianggap satu lokasi untuk perpindahan. Hubungan anggota kelompok berasal dari dataset.
+3. Rute yang melayani seluruh halte dalam satu StopGroup dikumpulkan melalui Python saat proses ekspor. Kelompok yang dilayani minimal dua rute menjadi kandidat lokasi perpindahan berjalan kaki. Proses ini merupakan agregasi data, bukan inferensi class baru oleh HermiT.
+4. (Opsional) Rute yang beroperasi sampai malam, misalnya `lastDeparture` ≥ 21.00, menjadi `NightRoute`. Fitur ini tidak digunakan dalam implementasi saat ini.
 
 **Keluaran**
-- File ontologi di `ontology/gasrek.owl` (format RDF/XML atau Turtle).
-- Hasil inferensi diekspor ke CSV di `ontology/inferred/` (daftar halte penghubung dan grup halte) untuk diimpor Naura ke graf.
+
+- File ontologi di `ontology/gasrek.owl` (format RDF/XML).
+- Skrip population di `ontology/scripts/populate.py` untuk mengubah CSV menjadi individu dan hubungan dalam OWL.
+- Skrip reasoning dan ekspor di `ontology/scripts/export_inferred.py`.
+- `ontology/inferred/transfer_stops.csv`: 158 halte hasil inferensi `TransferStop`.
+- `ontology/inferred/stop_groups.csv`: 832 hubungan halte-kelompok, 514 StopGroup unik, dan 115 kandidat kelompok multi-rute.
 - Tangkapan layar hierarki kelas dan hasil reasoner untuk presentasi.
+
+**Hasil population ontology pada dataset saat ini**
+
+| Komponen | Jumlah |
+| --- | ---: |
+| Operator | 3 |
+| Route | 16 |
+| Stop | 832 |
+| StopGroup | 514 |
+| Area | 30 |
+| Fare | 18 |
+| PassengerType | 6 |
+| Relasi Route–Stop unik | 1.090 |
+| Named individuals | 1.419 |
+| Hasil inferensi TransferStop | 158 |
 
 ### 2.3 Skenario uji
 
 - Tulis Q1–Q7 di [`docs/test-scenarios.md`](../test-scenarios.md) dengan **halte nyata** dari data, jam masukan, dan hasil yang diharapkan.
+- Gunakan ID halte dari `data/processed/stops.csv` agar input sesuai dengan API.
 - Jalankan bersama Naura saat integrasi dan catat hasilnya: lulus, gagal, atau lulus dengan catatan.
+- Simpan tangkapan layar hasil pengujian sebagai bukti.
 
 ## 3. Checklist
 
 ### Fase 1 — Setup (20–22 Nov)
-- [ ] Clone repo lewat GitHub Desktop, buat branch `nashwa/data`
-- [ ] Instal Protégé 5.6
-- [ ] Baca format data di `data/README.md` dan bagikan ke Naura dan Fathiya sebelum mereka mulai mengumpulkan data
+- [x] Clone repo lewat GitHub Desktop, buat branch `nashwa/data`
+- [x] Instal Protégé 5.6
+- [x] Baca format data di `data/README.md` dan bagikan ke Naura dan Fathiya sebelum mereka mulai mengumpulkan data
 
 ### Fase 2 — Data (selesai 21 Nov)
 Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada lagi yang perlu dikumpulkan.
@@ -84,25 +124,28 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 - [x] Unggah `data/processed/` paling lambat Selasa 24 Nov
 
 ### Fase 3 — Build (23–28 Nov)
-- [ ] Buat kelas dan properti di Protégé
-- [ ] Isi individu dari data (bisa dibantu skrip Owlready2)
-- [ ] Nyatakan semua rute sebagai individu berbeda
-- [ ] Jalankan reasoner (HermiT), pastikan `TransferStop` terisi otomatis
-- [ ] Ekspor hasil inferensi ke `ontology/inferred/`, serahkan ke Naura paling lambat Kamis 26 Nov
-- [ ] Tulis `docs/test-scenarios.md` dengan halte nyata
+- [x] Buat kelas dan properti di Protégé
+- [x] Isi individu dari data menggunakan skrip Owlready2
+- [x] Nyatakan semua rute sebagai individu berbeda
+- [x] Jalankan reasoner (HermiT), pastikan `TransferStop` terisi otomatis
+- [x] Ekspor hasil inferensi ke `ontology/inferred/`, serahkan ke Naura paling lambat Kamis 26 Nov
+- [x] Tulis `docs/test-scenarios.md` dengan halte nyata dan expected result
 
 ### Fase 4 — Integrasi (28 Nov – 1 Des)
 - [ ] Cek hasil graf sesuai hasil ontologi (jumlah halte penghubung sama)
+- [ ] Pastikan `transfer_stops.csv` dan `stop_groups.csv` digunakan oleh proses impor Neo4j
 - [ ] Perbaiki data yang ketahuan salah saat integrasi
 
 ### Fase 5 — Uji dan dokumentasi (1–3 Des)
-- [ ] Jalankan Q1–Q7, catat hasil dan tangkapan layar
-- [ ] Lengkapi `data/README.md`: sumber, jumlah rute dan halte, keterbatasan data
-- [ ] Lengkapi `ontology/README.md`: diagram kelas, contoh inferensi
-- [ ] Rapikan README utama
+- [ ] Jalankan Q1–Q7 pada sistem terintegrasi, catat hasil dan tangkapan layar
+- [x] Lengkapi `data/README.md`: sumber, jumlah rute dan halte, keterbatasan data
+- [x] Lengkapi `ontology/README.md`: kelas, properties, contoh inferensi dan proses population
+- [x] Rapikan README utama dan penjelasan arsitektur ontology
+- [ ] Simpan tangkapan layar hierarki kelas, hasil HermiT dan pengujian
 
 ### Fase 6 — Final (4 Des)
 - [ ] Cek ulang semua dokumen dan tautan di repo
+- [ ] Pastikan hasil pengujian dan bukti integrasi tersedia di repo
 
 ## 4. Definisi selesai
 
@@ -115,4 +158,5 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 | Butuh dari | Apa | Kapan |
 | --- | --- | --- |
 | — | Data tiga operator | Sudah tersedia (21 Nov) |
-| Naura | Sistem terintegrasi untuk menjalankan Q1–Q7 | Selasa 1 Des |
+| Naura | Sistem terintegrasi untuk menjalankan Q1–Q7 | Perlu konfirmasi |
+| Naura | Neo4j menggunakan hasil ekspor ontology | Perlu konfirmasi |

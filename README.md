@@ -1,3 +1,4 @@
+
 # GasRek! — Surabaya Bus Guide
 
 > **Gas, Rek!** Tell us where you are and where you want to go. GasRek! tells you which bus to take, where to transfer, when it leaves, when you arrive, and how much it costs.
@@ -6,7 +7,7 @@ An open-source platform for finding public transportation routes, especially bus
 
 This project was created to fulfill the Final Project of the **Knowledge-Based Systems Engineering** course (*Rekayasa Sistem Berbasis Pengetahuan*), Department of Informatics, Institut Teknologi Sepuluh Nopember (ITS), 2026.
 
-> **Status:** planning and initial setup. Data, models and application code are being built (see [Timeline](#timeline)).
+> **Status:** Core implementation is available. The team is completing integration checks, testing and final documentation (see [Timeline](#timeline)).
 
 ---
 
@@ -70,13 +71,13 @@ Additional behaviour:
 
 She types: *"Dari Halte ITS ke Tunjungan, berangkat jam 15.00, saya pelajar."*
 
-GasRek! answers with every route still available today, for example: take bus A from ITS, get off and transfer at stop X, continue with bus B to Tunjungan. For each route it shows the departure and arrival times, duration, stops passed, distance and total student fare. If she asks for the fastest route, she gets one route only. If she asks at 21.30, she is told that today's routes have ended and is shown the nearest alternative stop.
+GasRek! answers with every route still available today, for example: take bus A from ITS, get off and transfer at stop X, continue by bus B to Tunjungan. For each route it shows the departure and arrival times, duration, stops passed, distance and total student fare. If she asks for the fastest route, she gets one route only. If she asks at 21.30, she is told that today's routes have ended and is shown the nearest alternative stop.
 
 ## Scope
 
 **In scope**
 
-- **Area:** the whole city of Surabaya.
+- **Area:** Surabaya. The current processed dataset covers 29 of 31 kecamatan, plus Terminal Purabaya in Waru, Sidoarjo.
 - **Operators (3):** Suroboyo Bus, Wira Wiri Suroboyo, Trans Semanggi Suroboyo.
 - **Knowledge:** operators, routes, stops in both directions, stop order, operating hours, headway, fares and fare rules, transfer stops, stop coordinates.
 - **Interface:** web application with a search form, results view and chatbot.
@@ -88,7 +89,7 @@ GasRek! answers with every route still available today, for example: take bus A 
 - Other operators and modes (DAMRI, trains, angkot, ride-hailing).
 - Exact per-stop timetables from the operator. Times are **estimated** from operating hours, headway and travel time between stops.
 
-**Data sources:** Moovit as the standard source for routes, stops, hours and headway; news articles for routes not available on Moovit; OpenStreetMap for stop coordinates; cross-checked against the official GOBIS app. Details are documented in [`data/README.md`](data/README.md) once the data is final.
+**Data sources:** Moovit as the standard source for routes, stops, hours and headway; news articles for routes not available on Moovit; OpenStreetMap for stop coordinates; cross-checked against the official GOBIS app. Details, dataset counts, processing methods and limitations are documented in [`data/README.md`](data/README.md).
 
 ## How it works: three knowledge representations
 
@@ -96,7 +97,7 @@ GasRek! uses three knowledge representations as three layers. Each one has its o
 
 | Representation | Tool | Role in GasRek! | Visible result |
 | --- | --- | --- | --- |
-| **Ontology** | OWL, built in Protégé | Defines the vocabulary: what an Operator, Route, Stop, Fare and Transfer Stop are, and how they relate. Acts as the schema of the data and infers new facts. | Transfer stops and stop groups are **inferred**, not typed by hand. Stops with different names at the same location are recognised as one place. |
+| **Ontology** | OWL, built in Protégé | Defines the vocabulary: what an Operator, Route, Stop, Fare and Transfer Stop are, and how they relate. Acts as the schema of the data and infers new facts. | `TransferStop` is inferred by HermiT. StopGroup membership comes from the dataset, while Python aggregates route membership to identify multi-route transfer candidates. |
 | **Graph** | Neo4j | Stores stops and the order in which routes visit them. Finds paths from origin to destination, including transfers, and finds the nearest stop by coordinates. | Candidate routes, stops passed, total distance, nearest alternative stop. |
 | **Rules** | SWI-Prolog (or a Python rule module) | Makes decisions that depend on time and conditions: fare calculation, hiding departed buses, end-of-service and no-route messages, choosing alternatives, fastest or cheapest filter. | Total fare, remaining routes only, "routes have ended" or "no route" messages, the single fastest or cheapest route. |
 
@@ -106,7 +107,7 @@ GasRek! uses three knowledge representations as three layers. Each one has its o
 
 1. The user asks through the form or the chatbot.
 2. The chatbot (if used) turns the sentence into origin, destination, time, passenger type and preference.
-3. The **graph** finds candidate routes, using the stop groups and transfer stops defined by the **ontology**.
+3. The **graph** finds candidate routes using `TransferStop` labels and `StopGroup` mappings exported through the ontology workflow.
 4. The **rules** compute times and fares, remove departed buses, apply the filter, and decide which message and alternative to show.
 5. The interface shows the result; the chatbot explains it in plain language.
 
@@ -120,7 +121,7 @@ flowchart LR
     FE --> API[Backend API]
     API --> G[(Graph<br/>Neo4j)]
     API --> R[Rules engine<br/>Prolog]
-    O[Ontology<br/>OWL / Protégé] -->|schema + inferred facts| G
+    O[Ontology<br/>OWL / Protégé] -->|schema + exported inferred facts| G
     D[Route data<br/>CSV] --> O
     D --> G
     R -->|fare, filter, messages| API
@@ -136,7 +137,7 @@ See [`docs/architecture.md`](docs/architecture.md) for details and [`docs/api-co
 | Part | Technology |
 | --- | --- |
 | Ontology | OWL 2, Protégé 5.6, HermiT reasoner, Owlready2 (Python) for populating and exporting inferred facts |
-| Graph database | Neo4j Desktop 5, Cypher, Graph Data Science library; data loaded from CSV |
+| Graph database | Neo4j Desktop 5, Cypher; data loaded from CSV |
 | Rules | SWI-Prolog 9 + PySwip |
 | Backend | Python 3.11, FastAPI |
 | Frontend | React (Vite), Leaflet with OpenStreetMap tiles |
@@ -246,10 +247,11 @@ Steps for Windows, from the repo folder. The `scripts/` folder has double-click 
 3. Start the database in Neo4j Desktop, then load the network: `python graph/import/import_graph.py --reset` (or double-click `scripts/import-graph.bat`).
 4. Start the API: `uvicorn backend.app.main:app --reload` (or `scripts/start-backend.bat`), then open http://127.0.0.1:8000/docs to try `GET /stops`, `POST /routes/search` and `POST /chat`.
 5. Run the tests: `python -m pytest tests -q` (or `scripts/run-tests.bat`). They need neither Neo4j nor a Gemini key.
+6. Start the frontend in a separate terminal: `cd frontend`, `npm install`, then `npm run dev`. See [`frontend/README.md`](frontend/README.md) for details.
 
 Without Neo4j the API uses its in-memory graph, and without a Gemini key the chatbot uses its pattern-based mode, so the system always runs. `GET /health` shows which parts are active.
 
-The frontend steps are added here when it is merged. Details per part: [`graph/`](graph/README.md), [`backend/`](backend/README.md), [`chatbot/`](chatbot/README.md).
+Details per part: [`graph/`](graph/README.md), [`backend/`](backend/README.md), [`chatbot/`](chatbot/README.md), and [`frontend/`](frontend/README.md).
 
 ## Contributing
 
