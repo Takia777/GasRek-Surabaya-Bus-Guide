@@ -1,3 +1,4 @@
+
 # Ontology
 
 Owner: Nashwa. Task sheet: [`docs/tasks/nashwa.md`](../docs/tasks/nashwa.md).
@@ -180,3 +181,46 @@ This script loads the populated ontology, executes HermiT reasoning, extracts in
 ## 11. Integration
 
 The ontology and inference outputs are used as knowledge sources for the GasRek system. The exported CSV files can be integrated into Neo4j to support transfer point identification and bus route planning.
+
+The graph importer uses the ontology export files when they are available:
+- `transfer_stops.csv` supplies the `TransferStop` label for stop nodes.
+- `stop_groups.csv` supplies StopGroup membership and aggregated route information for walking-transfer candidates.
+
+If the ontology export files are not available, the graph importer can use the processed StopGroup dataset as a fallback. The active source can be checked through the backend `GET /health` endpoint using the `transfer_source` field.
+
+## 12. Validation
+
+The ontology export results are validated against the processed transportation datasets.
+
+The validation checks include:
+
+- Every exported `TransferStop` exists in `data/processed/stops.csv`.
+- Every exported `TransferStop` is served by at least two different routes in `data/processed/route_stops.csv`.
+- The exported route IDs and route counts match the source route-stop relationships.
+- Every source stop has exactly one corresponding StopGroup mapping.
+- StopGroup IDs match the source `group_id` values.
+- Aggregated group routes match the routes serving all member stops.
+- Multi-route group flags match the number of distinct routes serving each group.
+
+### Current validation snapshot
+
+| Validation item | Result |
+|---|---:|
+| TransferStop individuals | 158 |
+| StopGroup mappings | 832 |
+| Unique StopGroups | 514 |
+| Multi-route StopGroup candidates | 115 |
+| Duplicate stop IDs in exports | 0 |
+| Missing stop-to-group mappings | 0 |
+
+Automated validation is implemented in:
+
+`tests/ontology/test_ontology_outputs.py`
+
+Run the tests from the repository root:
+
+```bash
+python -m pytest tests/ontology -q
+```
+
+These tests validate the exported CSV files against the source datasets. They do not replace the HermiT reasoning process or live Neo4j integration testing.
