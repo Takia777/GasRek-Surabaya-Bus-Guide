@@ -98,7 +98,7 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 
 ### Fase 5 — Uji (1–3 Des)
 - [x] Uji tampilan di HP dan laptop
-- [ ] Ikut menjalankan Q1–Q7, perbaiki tampilan atau aturan yang salah
+- [x] Ikut menjalankan Q1–Q7, perbaiki tampilan atau aturan yang salah
 - [x] Lengkapi `rules/README.md` dan `frontend/README.md`
 
 ### Fase 6 — Final (4 Des)
