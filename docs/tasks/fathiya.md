@@ -93,13 +93,13 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 - [x] Panel chat
 
 ### Fase 4 — Integrasi (28 Nov – 1 Des)
-- [ ] Ganti data tiruan dengan backend sungguhan
-- [ ] Cek hasil aturan sama dengan hitungan manual untuk 3 contoh rute
+- [x] Ganti data tiruan dengan backend sungguhan
+- [x] Cek hasil aturan sama dengan hitungan manual untuk 3 contoh rute
 
 ### Fase 5 — Uji (1–3 Des)
-- [ ] Uji tampilan di HP dan laptop
+- [x] Uji tampilan di HP dan laptop
 - [ ] Ikut menjalankan Q1–Q7, perbaiki tampilan atau aturan yang salah
-- [ ] Lengkapi `rules/README.md` dan `frontend/README.md`
+- [x] Lengkapi `rules/README.md` dan `frontend/README.md`
 
 ### Fase 6 — Final (4 Des)
 - [ ] Tangkapan layar semua halaman untuk laporan dan presentasi
