@@ -1,0 +1,887 @@
+moovit_stop_id,legacy_stop_id,legacy_name,raw_name,legacy_group_id
+1050464263,STP0514,Gembong Sawahan A,Gembong Sawahan A,GRP0341
+1050464264,STP0107,Gembong Tebasan,Gembong Tebasan,GRP0087
+1050464265,STP0108,Gembong Tebasan A,Gembong Tebasan A,GRP0087
+1050464266,STP0197,Pengadilan Tinggi A,Pengadilan Tinggi A,GRP0156
+1050464268,STP0106,GSJA Eben Haezer,Gsja Eben Haezer,GRP0086
+1050464269,STP0128,Legundi A,Legundi A,GRP0103
+1050464270,STP0195,PMI Sumatera A,Pmi Sumatera A,GRP0154
+1050464271,STP0682,Kantor Pajak Dinoyo A,Kantor Pajak Dinoyo A,GRP0433
+1050464272,STP0694,Universitas Widya Mandala A,Universitas Widya Mandala A,GRP0439
+1050464273,STP0761,Superindo Margorejo A,Superindo Margorejo A,GRP0475
+1050464274,STP0753,Plaza Marina A,Plaza Marina A,GRP0471
+1050464275,STP0709,Simpang Tenggilis Barat A,Simpang Tenggilis Barat A,GRP0448
+1050464276,STP0706,RSIA Kendangsari A,Rsia Kendangsari A,GRP0446
+1050464277,STP0517,ITC,Itc,GRP0343
+1050464278,STP0515,Gembong Sawahan B,Gembong Sawahan B,GRP0341
+1050464279,STP0137,RS Mata Undaan B,Rs Mata Undaan B,GRP0108
+1050464280,STP0123,Kamboja,Kamboja,GRP0086
+1050464281,STP0134,Pandan,Pandan,GRP0081
+1050464282,STP0129,Legundi B,Legundi B,GRP0103
+1050464283,STP0197,Pengadilan Tinggi A,Pengadilan Tinggi B,GRP0156
+1050464284,STP0195,PMI Sumatera A,Pmi Sumatera B,GRP0154
+1050464285,STP0672,Dinoyo A,Dinoyo B,GRP0426
+1050464286,STP0810,Progo A,Progo B,GRP0503
+1050464287,STP0770,Darmokali 2a,Darmokali 2b,GRP0480
+1050464288,STP0769,Darmokali 1b,Darmokali 1b,GRP0480
+1050464289,STP0750,Margorejo 2,Margorejo 2,GRP0468
+1050464290,STP0761,Superindo Margorejo A,Superindo Margorejo B,GRP0475
+1050464291,STP0753,Plaza Marina A,Plaza Marina B,GRP0471
+1050464292,STP0749,Kendangsari B,Kendangsari B,GRP0467
+1050464293,STP0700,Kantor Pos Kendangsari B,Kantor Pos Kendangsari B,GRP0442
+1050464294,STP0705,RS Royal,Rs Royal,GRP0445
+1050464295,STP0165,Jawa,Jawa,GRP0130
+1050464296,STP0099,BKR Pelajar,Bkr Pelajar,GRP0081
+1050512105,STP0823,Stasiun Wonokromo A,Stasiun Wonokromo A,GRP0511
+1050512106,STP0816,SDN Ngagel A,Sdn Ngagel A,GRP0507
+1050512107,STP0820,SPBU Ngagel A,Spbu Ngagel A,GRP0509
+1050512108,STP0802,Novotel A,Novotel A,GRP0499
+1050512109,STP0520,Polsek Simokerto A,Polsek Simokerto A,GRP0345
+1050522847,STP0380,Pasar Atom,Pasar Atom,GRP0263
+1084664212,STP0519,Kenjeran Rangkah,Kenjeran Rangkah,GRP0344
+1093796587,STP0093,Simpang Menanggal,Simpang Menanggal,GRP0075
+1093796588,STP0089,SWK Dukuh Menanggal,Swk Dukuh Menanggal,GRP0073
+1093796589,STP0079,Kantor Dinas Perhubungan Jawa Timur,Kantor Dinas Perhubungan Jawa Timur,GRP0064
+1093796590,STP0076,Gayungsari Barat,Gayungsari Barat,GRP0061
+1093796591,STP0080,Kantor Dpw Pkb Jatim,Kantor Dpw Pkb Jatim,GRP0065
+1093796592,STP0077,Gayungsari Timur,Gayungsari Timur,GRP0062
+1093796593,STP0078,Gpt Kristus Menanggal,Gpt Kristus Menanggal,GRP0063
+1093796594,STP0088,SMPN 22,Smpn 22,GRP0072
+1093796595,STP0090,SWK Gayungan,Swk Gayungan,GRP0072
+1093808691,STP0260,Masjid Al Akbar Surabaya,Masjid Al Akbar Surabaya,GRP0196
+1093808692,STP0265,Pasar Rakyat Jambangan,Pasar Rakyat Jambangan,GRP0196
+1093808693,STP0264,Pasar Pagesangan B,Pasar Pagesangan B,GRP0198
+1093808694,STP0262,Pagesangan Indah B,Pagesangan Indah B,GRP0197
+1093808695,STP0261,Pagesangan Indah A,Pagesangan Indah A,GRP0197
+1093808696,STP0263,Pasar Pagesangan A,Pasar Pagesangan A,GRP0198
+1093808697,STP0258,Kebonsari Tengah A,Kebonsari Tengah A,GRP0195
+1093808698,STP0259,Kebonsari Tengah B,Kebonsari Tengah B,GRP0195
+1093808699,STP0268,SD Darul Ulum A,Sd Darul Ulum A,GRP0200
+1093808700,STP0268,SD Darul Ulum A,Sd Darul Ulum B,GRP0200
+1093808701,STP0257,Jambangan Kebon Agung Asri A,Jambangan Kebon Agung Asri A,GRP0194
+1093808702,STP0257,Jambangan Kebon Agung Asri A,Jambangan Kebon Agung Asri B,GRP0194
+1093808703,STP0256,Jambangan Indah B,Jambangan Indah B,GRP0193
+1093808704,STP0255,Jambangan Indah A,Jambangan Indah A,GRP0193
+1093808705,STP0271,Universitas Merdeka A,Universitas Merdeka B,GRP0202
+1093808706,STP0267,Puri Kencana B,Puri Kencana B,GRP0199
+1093808707,STP0271,Universitas Merdeka A,Universitas Merdeka A,GRP0202
+1093808708,STP0266,Puri Kencana A,Puri Kencana A,GRP0199
+1093808709,STP0269,SMP Baitussalam A,Smp Baitussalam A,GRP0201
+1093808710,STP0270,SMP Baitussalam B,Smp Baitussalam B,GRP0201
+1093808711,STP0092,Sekolah Al Falah Ketintang B,Sekolah Al Falah Ketintang B,GRP0074
+1093808712,STP0791,Ketintang Tengah A,Ketintang Tengah A,GRP0493
+1093808713,STP0091,Sekolah Al Falah Ketintang A,Sekolah Al Falah Ketintang A,GRP0074
+1093808714,STP0085,SDN Ketintang 1 A,Sdn Ketintang 1 B,GRP0069
+1093808715,STP0085,SDN Ketintang 1 A,Sdn Ketintang 1 A,GRP0069
+1093808716,STP0096,Telkom University A,Telkom University A,GRP0078
+1093808717,STP0082,Ketintang Timur Ptt,Ketintang Timur Ptt,GRP0066
+1093808718,STP0818,SMPN 32,Smpn 32,GRP0508
+1093808719,STP0786,Jetis Kulon A,Jetis Kulon A,GRP0489
+1093808720,STP0096,Telkom University A,Telkom University B,GRP0078
+1093808721,STP0787,Jetis Kulon B,Jetis Kulon B,GRP0489
+1093808722,STP0791,Ketintang Tengah A,Ketintang Tengah B,GRP0493
+1093808723,STP0766,Ciliwung A,Ciliwung B,GRP0478
+1093816983,STP0822,Simpang Adityawarman B,Simpang Adityawarman B,GRP0510
+1093816984,STP0624,Simpang Darmo Baru Barat B,Simpang Darmo Baru Barat B,GRP0397
+1093816985,STP0599,Darmo Permai Timur A,Darmo Permai Timur A,GRP0037
+1093816986,STP0047,Darmo Permai Timur B,Darmo Permai Timur B,GRP0037
+1093816987,STP0623,Simpang Darmo Baru Barat A,Simpang Darmo Baru Barat A,GRP0397
+1093816988,STP0611,Kejaksaan Negeri Surabaya B,Kejaksaan Negeri Surabaya B,GRP0391
+1093816989,STP0625,Sukomanunggal Jaya A,Sukomanunggal Jaya A,GRP0398
+1093816990,STP0610,Kejaksaan Negeri Surabaya A,Kejaksaan Negeri Surabaya A,GRP0391
+1093816991,STP0619,Satelit Utara A,Satelit Utara A,GRP0395
+1093816992,STP0618,Satelit Indah B,Satelit Indah B,GRP0394
+1093816993,STP0626,Sukomanunggal Jaya B,Sukomanunggal Jaya B,GRP0398
+1093816994,STP0617,Satelit Indah A,Satelit Indah A,GRP0394
+1093816995,STP0620,Satelit Utara B,Satelit Utara B,GRP0395
+1093816996,STP0655,Darmo Indah Timur A,Darmo Indah Timur A,GRP0416
+1093816997,STP0660,Karangpoh A,Karangpoh A,GRP0419
+1093816998,STP0657,Kantor Imigrasi Tanjung Perak A,Kantor Imigrasi Tanjung Perak A,GRP0417
+1093816999,STP0479,SMKN 13 B,Smkn 13 B,GRP0322
+1093817000,STP0478,SMKN 13 A,Smkn 13 A,GRP0322
+1093817001,STP0480,SMPN 47 A,Smpn 47 A,GRP0323
+1093817002,STP0480,SMPN 47 A,Smpn 47 B,GRP0323
+1093932219,STP0654,Bibis B,Bibis B,GRP0415
+1093932220,STP0086,SDN Menanggal 601,Sdn Menanggal 601,GRP0070
+1093932221,STP0087,SMAN 15,Sman 15,GRP0071
+1095421843,STP0452,Bukit Golf A,Bukit Golf A,GRP0306
+1095421844,STP0456,Ciputra Hospital B,Ciputra Hospital B,GRP0308
+1095421845,STP0455,Ciputra Hospital A,Ciputra Hospital A,GRP0308
+1095421846,STP0453,Bukit Golf B,Bukit Golf B,GRP0306
+1095421847,STP0465,Made A,Made A,GRP0314
+1117298350,STP0525,Apartemen Dian Sukolilo Regency,Apartemen Dian Sukolilo Regency,GRP0347
+1117298351,STP0550,Keputih Tegal Timur 2a,Keputih Tegal Timur 2a,GRP0361
+1117298352,STP0550,Keputih Tegal Timur 2a,Keputih Tegal Timur 2b,GRP0361
+1117298353,STP0585,Simpang Keputih Tegal Timur,Simpang Keputih Tegal Timur,GRP0379
+1117298354,STP0549,Keputih Tegal Timur 1b,Keputih Tegal Timur 1b,GRP0360
+1117298355,STP0529,Bumi Marina Emas B,Bumi Marina Emas B,GRP0349
+1117298356,STP0548,Keputih Tegal Timur 1a,Keputih Tegal Timur 1a,GRP0360
+1117298357,STP0562,Medical Center ITS,Medical Center Its,GRP0368
+1117298358,STP0547,Keputih Makam B,Keputih Makam B,GRP0359
+1117298359,STP0531,Convention Hall ARH,Convention Hall Arh,GRP0351
+1117298360,STP0597,Vita School B,Vita School B,GRP0384
+1117298361,STP0572,Puskesmas Klampis Ngasem,Puskesmas Klampis Ngasem,GRP0358
+1117298362,STP0552,Klampis Jaya B,Klampis Jaya B,GRP0362
+1117298363,STP0533,GIKI 3 B,Giki 3 B,GRP0352
+1117298364,STP0639,Pasar Pacar Keling,Pasar Pacar Keling,GRP0406
+1117298365,STP0178,Manyar Kertoarjo B,Manyar Kertoarjo B,GRP0140
+1117298366,STP0651,Tambang Boyo,Tambang Boyo,GRP0413
+1117298367,STP0642,Rangkah B,Rangkah B,GRP0408
+1117298368,STP0646,SWK Kapas Krampung,Swk Kapas Krampung,GRP0407
+1117298369,STP0546,Keputih Makam A,Keputih Makam A,GRP0359
+1117298370,STP0595,Universitas Hang Tuah,Universitas Hang Tuah,GRP0368
+1117298371,STP0596,Vita School A,Vita School A,GRP0384
+1117298372,STP0594,Unipra,Unipra,GRP0351
+1117298373,STP0545,ITATS 2,Itats 2,GRP0358
+1117298374,STP0565,Narotama A,Narotama A,GRP0370
+1117298375,STP0532,GIKI 3 A,Giki 3 A,GRP0352
+1117298376,STP0551,Klampis Jaya A,Klampis Jaya A,GRP0362
+1117298377,STP0359,Manyar Kertoarjo A,Manyar Kertoarjo A,GRP0140
+1117298378,STP0198,Politeknik Kesehatan A,Politeknik Kesehatan A,GRP0157
+1117298379,STP0630,Indrakila,Indrakila,GRP0401
+1117298380,STP0631,Indrakila 2,Indrakila 2,GRP0401
+1117298381,STP0637,Mardi Putera A,Mardi Putera A,GRP0405
+1117298382,STP0640,Ploso,Ploso,GRP0407
+1117298383,STP0634,Karang Empat Besar A,Karang Empat Besar A,GRP0404
+1117298384,STP0641,Rangkah A,Rangkah A,GRP0408
+1117298385,STP0524,RSUD Dr. Mohammad Sowandhi,Rsud Dr. Mohammad Sowandhi,GRP0342
+1117298386,STP0516,Graha Adyatma,Graha Adyatma,GRP0342
+1141142,STP0427,Penjaringan Asri 1,Penjaringan Asri 1,GRP0280
+1141226,STP0433,RSUD Eka Candrarini,Rsud Eka Candrarini,GRP0294
+1151245036,STP0211,Simpang Barata Jaya 2,Simpang Barata Jaya 2,GRP0166
+1151245037,STP0210,Simpang Barata Jaya 1,Simpang Barata Jaya 1,GRP0165
+1151245038,STP0163,Hotel Narita Barata Jaya,Hotel Narita Barata Jaya,GRP0128
+1151245039,STP0175,Manyar 2 A,Manyar 2 A,GRP0137
+1151245040,STP0194,Nginden Kota A,Nginden Kota A,GRP0153
+1151245041,STP0559,Manyar 2 B,Manyar 2 B,GRP0137
+1151245042,STP0216,Taman Flora A,Taman Flora A,GRP0170
+1151245043,STP0573,STIESIA A,Stiesia A,GRP0373
+1151245044,STP0560,Manyar Indah A,Manyar Indah B,GRP0367
+1151245045,STP0574,STIESIA B,Stiesia B,GRP0373
+1151245046,STP0526,Apartemen Puncak Kertajaya A,Apartemen Puncak Kertajaya A,GRP0348
+1151245047,STP0560,Manyar Indah A,Manyar Indah A,GRP0367
+1151245048,STP0527,Apartemen Puncak Kertajaya B,Apartemen Puncak Kertajaya B,GRP0348
+1151245049,STP0377,Wisma Permai B,Wisma Permai B,GRP0262
+1151245050,STP0372,Sutorejo Indah B,Sutorejo Indah B,GRP0260
+1151245051,STP0371,Sutorejo Indah A,Sutorejo Indah A,GRP0260
+1151245052,STP0376,Wisma Permai A,Wisma Permai A,GRP0262
+1151245053,STP0374,Universitas Widya Kartika A,Universitas Widya Kartika A,GRP0261
+1151248064,STP0042,Sukolilo Lor,Sukolilo Lor,GRP0033
+1151248065,STP0040,SD Muhammadiyah 9,Sd Muhammadiyah 9,GRP0031
+1151248066,STP0045,THP Kenjeran Utara B,Thp Kenjeran Utara B,GRP0035
+1151248067,STP0043,THP Kenjeran,Thp Kenjeran,GRP0034
+1162371,STP0016,RS Bdh,Rs Bdh,GRP0009
+1162372,STP0013,Kendung A,Kendung A,GRP0007
+1162373,STP0468,Ngemplak A,Ngemplak A,GRP0316
+1162374,STP0470,Pasar Modern Citraland A,Pasar Modern Citraland A,GRP0318
+1184651296,STP0335,Airlangga Convention Center,Airlangga Convention Center,GRP0242
+1184651297,STP0336,Dharmahusada Regency,Dharmahusada Regency,GRP0243
+1184651298,STP0373,UNAIR C,Unair C,GRP0258
+1184651299,STP0212,Simpang Dharmahusada Utara 1,Simpang Dharmahusada Utara 1,GRP0167
+1184651300,STP0221,Waron Hospital,Waron Hospital,GRP0173
+1184651302,STP0368,SMA Hidayatul Ummah 1,Sma Hidayatul Ummah 1,GRP0259
+1184651304,STP0208,SWK Dharmahusada,Swk Dharmahusada,GRP0163
+1184651305,STP0213,Simpang Dharmahusada Utara 2,Simpang Dharmahusada Utara 2,GRP0167
+1184651306,STP0169,Kalijudan Indah 2,Kalijudan Indah 2,GRP0133
+1184651412,STP0184,Mojokidul 2,Mojokidul 2,GRP0145
+1184651413,STP0698,Kantor Pertamina 2,Kantor Pertamina 2,GRP0441
+1190524875,STP0703,Prapen Indah Timur 1,Prapen Indah Timur 1,GRP0444
+1190524876,STP0370,Sutorejo Barat,Sutorejo Barat,GRP0243
+194127848,STP0499,Kedung Doro A,Kedung Doro A,GRP0331
+194128083,STP0396,Sumberejo A,Sumberejo A,GRP0273
+194128084,STP0396,Sumberejo A,Sumberejo B,GRP0273
+194128085,STP0397,Sumberejo Makmur 1 A,Sumberejo Makmur 1 A,GRP0274
+194128086,STP0397,Sumberejo Makmur 1 A,Sumberejo Makmur 1 B,GRP0274
+194128087,STP0398,Sumberejo Makmur 2 A,Sumberejo Makmur 2 A,GRP0275
+194128088,STP0398,Sumberejo Makmur 2 A,Sumberejo Makmur 2 B,GRP0275
+194128089,STP0390,Puskesmas Sumberejo A,Puskesmas Sumberejo A,GRP0270
+194128090,STP0391,Puskesmas Sumberejo B,Puskesmas Sumberejo B,GRP0270
+194128091,STP0386,Griya Surabaya Asri,Griya Surabaya Asri,GRP0267
+194128092,STP0426,Pasar Wisata Penjaringan Sari A,Pasar Wisata Penjaringan Sari A,GRP0291
+194128093,STP0426,Pasar Wisata Penjaringan Sari A,Pasar Wisata Penjaringan Sari B,GRP0291
+194128094,STP0448,Wisma Penjaringan Sari A,Wisma Penjaringan Sari A,GRP0304
+194128095,STP0450,YKP Pandugo A,Ykp Pandugo A,GRP0305
+194128096,STP0451,YKP Pandugo B,Ykp Pandugo B,GRP0305
+194128097,STP0423,Medokan Asri Utara A,Medokan Asri Utara A,GRP0289
+194128098,STP0424,Medokan Asri Utara B,Medokan Asri Utara B,GRP0289
+194128099,STP0428,Penjaringan Asri 1 A,Penjaringan Asri 1 A,GRP0292
+194128100,STP0429,Penjaringan Asri 1 B,Penjaringan Asri 1 B,GRP0292
+194128101,STP0430,Penjaringan Asri 2 A,Penjaringan Asri 2 A,GRP0293
+194128102,STP0431,Penjaringan Asri 2 B,Penjaringan Asri 2 B,GRP0293
+194128103,STP0420,Medokan Asri Barat B,Medokan Asri Barat B,GRP0287
+194128104,STP0419,Medokan Asri Barat A,Medokan Asri Barat A,GRP0287
+194128105,STP0436,Rungkut Asri Timur A,Rungkut Asri Timur A,GRP0297
+194128106,STP0404,Gunung Anyar Jaya A,Gunung Anyar Jaya A,GRP0178
+194128107,STP0447,Wiguna A,Wiguna A,GRP0303
+194128108,STP0251,Wiguna Tengah A,Wiguna Tengah B,GRP0192
+194128109,STP0247,Taman Wiguna Timur A,Taman Wiguna Timur A,GRP0190
+194128110,STP0248,Taman Wiguna Timur B,Taman Wiguna Timur B,GRP0190
+194128111,STP0238,Kelurahan Gunung Anyar Tambak A,Kelurahan Gunung Anyar Tambak A,GRP0184
+194128112,STP0239,Kelurahan Gunung Anyar Tambak B,Kelurahan Gunung Anyar Tambak B,GRP0184
+194128113,STP0223,Central Park A,Central Park A,GRP0175
+194128114,STP0223,Central Park A,Central Park B,GRP0175
+194128115,STP0222,Bumi Pratama Asri A,Bumi Pratama Asri A,GRP0174
+194128116,STP0222,Bumi Pratama Asri A,Bumi Pratama Asri B,GRP0174
+194128117,STP0243,Poltekpel,Poltekpel,GRP0187
+194128118,STP0245,SMPN 62,Smpn 62,GRP0187
+194128119,STP0226,Gapercy A,Gapercy A,GRP0177
+194128120,STP0227,Gapercy B,Gapercy B,GRP0177
+194128121,STP0230,Gunung Anyar Tambak A,Gunung Anyar Tambak A,GRP0180
+194128122,STP0231,Gunung Anyar Tambak B,Gunung Anyar Tambak B,GRP0180
+194128123,STP0254,Wiguna Timur B,Wiguna Timur B,GRP0190
+194128124,STP0253,Wiguna Timur A,Wiguna Timur A,GRP0184
+194128125,STP0403,Graha YKP B,Graha Ykp B,GRP0278
+194128126,STP0402,Graha YKP A,Graha Ykp A,GRP0278
+194128127,STP0251,Wiguna Tengah A,Wiguna Tengah A,GRP0192
+194128128,STP0240,MERR Gunung Anyar,Merr Gunung Anyar,GRP0185
+194128129,STP0034,Stasiun Pasar Turi,Stasiun Pasar Turi,GRP0026
+194128144,STP0442,SWK Penjaringan Sari B,Swk Penjaringan Sari B,GRP0300
+194128145,STP0441,SWK Penjaringan Sari A,Swk Penjaringan Sari A,GRP0300
+194128146,STP0405,Gunung Anyar Sawah A,Gunung Anyar Sawah A,GRP0179
+194128147,STP0229,Gunung Anyar Sawah B,Gunung Anyar Sawah B,GRP0179
+194128148,STP0422,Medokan Asri Timur B,Medokan Asri Timur B,GRP0288
+194128149,STP0421,Medokan Asri Timur A,Medokan Asri Timur A,GRP0288
+194128150,STP0242,Pesona Alam Gunung Anyar B,Pesona Alam Gunung Anyar B,GRP0186
+194128151,STP0241,Pesona Alam Gunung Anyar A,Pesona Alam Gunung Anyar A,GRP0186
+194128152,STP0225,Evergreen B,Evergreen B,GRP0176
+194128153,STP0224,Evergreen A,Evergreen A,GRP0176
+194128154,STP0233,Gunung Asri B,Gunung Asri B,GRP0181
+194128155,STP0232,Gunung Asri A,Gunung Asri A,GRP0181
+194128156,STP0252,Wiguna Timur 2,Wiguna Timur 2,GRP0184
+194128157,STP0432,Puri Jimbaran A,Puri Jimbaran A,GRP0188
+194128158,STP0244,Puri Jimbaran B,Puri Jimbaran B,GRP0188
+194128159,STP0228,Gunung Anyar Jaya B,Gunung Anyar Jaya B,GRP0178
+194128160,STP0440,SWK Gunung Anyar A,Swk Gunung Anyar A,GRP0189
+33524705,STP0206,SMKN 5,Smkn 5,GRP0162
+33524706,STP0199,Politeknik Kesehatan B,Politeknik Kesehatan B,GRP0157
+33524708,STP0168,Kalidami B,Kalidami B,GRP0132
+33524710,STP0350,Halte Samsat Manyar,Halte Samsat Manyar,GRP0245
+33524712,STP0173,Kertajaya Masjid A,Kertajaya Masjid A,GRP0136
+33524713,STP0771,Flores A,Flores A,GRP0122
+33524714,STP0214,Sumbawa,Sumbawa,GRP0168
+33524724,STP0821,Simpang Adityawarman A,Simpang Adityawarman A,GRP0510
+33524729,STP0788,KBS,Kbs,GRP0490
+33524730,STP0766,Ciliwung A,Ciliwung A,GRP0478
+33524738,STP0174,Kertajaya Masjid B,Kertajaya Masjid B,GRP0136
+33524742,STP0652,Universitas Airlangga Kampus A,Universitas Airlangga Kampus A,GRP0414
+33524743,STP0207,SMKN 5 Surabaya,Smkn 5 Surabaya,GRP0162
+33524745,STP0768,Darmokali 1,Darmokali 1,GRP0480
+33524751,STP0633,Kalasan,Kalasan,GRP0403
+33524754,STP0369,SMA Hidayatul Ummah 2,Sma Hidayatul Ummah 2,GRP0259
+33524756,STP0375,Universitas Widya Kartika B,Universitas Widya Kartika B,GRP0261
+33524757,STP0364,Mulyosari Mapan B,Mulyosari Mapan B,GRP0256
+33524759,STP0363,Mulyosari Mapan A,Mulyosari Mapan A,GRP0256
+33524760,STP0830,UPA Jiwa,Upa Jiwa,GRP0477
+33524761,STP0800,Ngagel 1a,Ngagel 1a,GRP0498
+33524765,STP0279,Jembatan Merah,Jembatan Merah,GRP0210
+33524768,STP0277,Halte Tugu Pahlawan,Halte Tugu Pahlawan,GRP0208
+33524770,STP0019,Gemblongan,Gemblongan,GRP0012
+33524771,STP0103,Cak Durasim B,Cak Durasim B,GRP0018
+33524774,STP0121,Jaksa Agung Suprapto,Jaksa Agung Suprapto,GRP0097
+33524777,STP0204,Ruko Gubeng 2,Ruko Gubeng 2,GRP0161
+33524778,STP0152,Biliton 2,Biliton 2,GRP0120
+33524779,STP0366,Pasar Manyar,Pasar Manyar,GRP0142
+33524780,STP0356,Manyar Airdas B,Manyar Airdas B,GRP0138
+33524781,STP0561,Manyar Medical Centre B,Manyar Medical Centre B,GRP0141
+33524783,STP0558,Manyar,Manyar,GRP0366
+33524784,STP0219,Terminal Bratang,Terminal Bratang,GRP0172
+33524785,STP0196,Pegadaian Bratang Binangun,Pegadaian Bratang Binangun,GRP0155
+33524786,STP0203,Ruko Barata Jaya,Ruko Barata Jaya,GRP0160
+33524788,STP0220,UBAYA Ngagel,Ubaya Ngagel,GRP0164
+33524790,STP0176,Manyar Airdas A,Manyar Airdas A,GRP0138
+33524791,STP0205,Ruko Gubeng A,Ruko Gubeng A,GRP0161
+33524793,STP0124,Kantor Dinas Pendidikan,Kantor Dinas Pendidikan,GRP0099
+33524794,STP0102,Cak Durasim A,Cak Durasim A,GRP0018
+33524796,STP0026,Museum Dr. Soetomo,Museum Dr. Soetomo,GRP0019
+33524797,STP0023,Halte Pasar Turi,Halte Pasar Turi,GRP0016
+33524798,STP0275,Halte Masjid Kemayoran,Halte Masjid Kemayoran,GRP0206
+33524802,STP0170,Karang Menjangan A,Karang Menjangan A,GRP0134
+33524803,STP0171,Karang Menjangan B,Karang Menjangan B,GRP0134
+33524804,STP0160,Halte Lapangan Hockey,Halte Lapangan Hockey,GRP0126
+33524831,STP0114,Halte Basuki Rahmat,Halte Basuki Rahmat,GRP0091
+33524832,STP0676,Halte Kaliasin,Halte Kaliasin,GRP0085
+33524840,STP0669,Terminal Balongsari,Terminal Balongsari,GRP0415
+33524844,STP0127,Ketabang Ngemplak,Ketabang Ngemplak,GRP0102
+33524845,STP0112,Gubernur Suryo,Gubernur Suryo,GRP0090
+33524857,STP0523,RS Adi Husada Kapasari B,Rs Adi Husada Kapasari B,GRP0346
+33524863,STP0181,Manyar Tirtoyoso B,Manyar Tirtoyoso B,GRP0143
+33524876,STP0755,RSI Jemursari,Rsi Jemursari,GRP0472
+33524877,STP0711,Tenggilis Barat A,Tenggilis Barat A,GRP0449
+33524880,STP0193,Nginden A,Nginden A,GRP0152
+33524881,STP0708,SMAN 16,Sman 16,GRP0447
+33524882,STP0712,Tenggilis Barat B,Tenggilis Barat B,GRP0449
+33524883,STP0754,RSI Jemursari,Rsi Jemursari,GRP0472
+33524892,STP0686,Kupang Krajan B,Kupang Krajan B,GRP0332
+33524893,STP0691,Simpang Kartini,Simpang Kartini,GRP0437
+33524894,STP0683,Kantor Pajak Dinoyo B,Kantor Pajak Dinoyo B,GRP0433
+33524895,STP0672,Dinoyo A,Dinoyo A,GRP0426
+33524898,STP0500,Kupang Krajan A,Kupang Krajan A,GRP0332
+33524916,STP0604,Halte Putat Gede 1,Halte Putat Gede 1,GRP0388
+33524917,STP0066,Halte Taman Makam Pahlawan 1,Halte Taman Makam Pahlawan 1,GRP0052
+33524918,STP0494,Halte Darmo Park 1,Halte Darmo Park 1,GRP0040
+33524921,STP0050,Halte Darmo Park 2,Halte Darmo Park 2,GRP0040
+33524923,STP0065,Halte Taman Makam Pahlawan,Halte Taman Makam Pahlawan,GRP0051
+33524929,STP0487,Terminal Manukan,Terminal Manukan,GRP0326
+33524930,STP0518,Jalan Kenjeran 120,Jalan Kenjeran 120,GRP0344
+33524935,STP0116,Halte Panglima Sudirman,Halte Panglima Sudirman,GRP0083
+33524940,STP0674,Gozco,Gozco,GRP0428
+33524949,STP0535,Halte ITS,Halte Its,GRP0350
+33524953,STP0164,"Jalan Dharmawangsa, 152e","Jalan Dharmawangsa, 152e",GRP0129
+33524955,STP0188,Ngagel Jaya Selatan,Ngagel Jaya Selatan,GRP0148
+33524957,STP0826,TMP Ngagel 2,Tmp Ngagel 2,GRP0169
+33524959,STP0819,SPBU Ngagel,Spbu Ngagel,GRP0509
+33524960,STP0824,Stasiun Wonokromo B,Stasiun Wonokromo B,GRP0511
+33524964,STP0751,Margorejo Indah A,Margorejo Indah B,GRP0469
+33524965,STP0710,Simpang Tenggilis Barat B,Simpang Tenggilis Barat B,GRP0448
+33524966,STP0707,RSIA Kendangsari B,Rsia Kendangsari B,GRP0446
+33524967,STP0702,Kendangsari Industri B,Kendangsari Industri B,GRP0443
+33524973,STP0437,Rungkut Asri Timur B,Rungkut Asri Timur B,GRP0297
+33524977,STP0246,SWK Gunung Anyar B,Swk Gunung Anyar B,GRP0189
+33524985,STP0701,Kendangsari Industri A,Kendangsari Industri A,GRP0443
+33524986,STP0699,Kantor Pos Kendangsari A,Kantor Pos Kendangsari A,GRP0442
+33524987,STP0748,Kendangsari A,Kendangsari A,GRP0467
+33524988,STP0747,Kantor Pertamina 1,Kantor Pertamina 1,GRP0441
+33524990,STP0751,Margorejo Indah A,Margorejo Indah A,GRP0469
+33524991,STP0752,Maspion Square,Maspion Square,GRP0470
+33525005,STP0005,Pkb Tandes 1,Pkb Tandes 1,GRP0003
+33525007,STP0009,Tambak Sarioso A,Tambak Sarioso A,GRP0005
+33525010,STP0017,Terminal Osowilangun,Terminal Osowilangun,GRP0010
+33525012,STP0010,Tambak Sarioso B,Tambak Sarioso B,GRP0005
+33525014,STP0006,Pkb Tandes 2,Pkb Tandes 2,GRP0003
+33525024,STP0379,Hotel Berlian International,Hotel Berlian International,GRP0209
+33525032,STP0039,Pantai Batu Batu Kenjeran B,Pantai Batu Batu Kenjeran B,GRP0030
+33525034,STP0528,Bumi Marina Emas A,Bumi Marina Emas A,GRP0349
+33525049,STP0589,Terminal Keputih,Terminal Keputih,GRP0381
+33525062,STP0151,Biliton 1,Biliton 1,GRP0119
+33525066,STP0400,Universitas Wijaya Putra A,Universitas Wijaya Putra A,GRP0277
+33525068,STP0399,Terminal Benowo,Terminal Benowo,GRP0276
+33525072,STP0278,Hotel Berlian International,Hotel Berlian International,GRP0209
+33525074,STP0097,Terminal Menanggal,Terminal Menanggal,GRP0079
+33525087,STP0074,Terminal Dukuh Kupang,Terminal Dukuh Kupang,GRP0059
+33525120,STP0503,Pakis Tirtosari,Pakis Tirtosari,GRP0334
+33525123,STP0477,RSIA Lontar B,Rsia Lontar B,GRP0321
+33525131,STP0762,Amir Hamzah A,Amir Hamzah A,GRP0424
+33525132,STP0696,W R. Supratman A,W R. Supratman B,GRP0440
+33525184,STP0811,RSI A.Yani,Rsi A.Yani,GRP0504
+33525214,STP0554,MERR Semampir A,Merr Semampir A,GRP0364
+33525215,STP0581,Semolowaru Masjid A,Semolowaru Masjid A,GRP0377
+33525217,STP0578,Semolowaru B,Semolowaru B,GRP0375
+33525222,STP0563,Medokan Semampir A,Medokan Semampir A,GRP0369
+33525240,STP0071,Pasar Modern Darmo Permai B,Pasar Modern Darmo Permai B,GRP0056
+33525249,STP0509,Simo Katrungan Kidul A,Simo Katrungan Kidul A,GRP0337
+33525259,STP0567,Nginden B,Nginden B,GRP0152
+33525263,STP0704,Prapen Indah Timur 2,Prapen Indah Timur 2,GRP0444
+33525271,STP0759,Sidosermo Indah,Sidosermo Indah,GRP0447
+33525274,STP0805,Pasar Krukah,Pasar Krukah,GRP0148
+33525298,STP0041,Shelter Bulak,Shelter Bulak,GRP0032
+33525312,STP0020,Graha Bunda Paud,Graha Bunda Paud,GRP0013
+33525317,STP0643,SDN Pacar Kembang 1 A,Sdn Pacar Kembang 1 A,GRP0409
+33525320,STP0104,Embong Kemiri,Embong Kemiri,GRP0084
+33525335,STP0635,Karang Empat Besar B,Karang Empat Besar B,GRP0404
+33525350,STP0713,Terminal Purabaya,Terminal Purabaya,GRP0450
+33525351,STP0281,Torawitan,Torawitan,GRP0212
+33525352,STP0118,Halte Siola,Halte Siola,GRP0094
+33525359,STP0385,Torawitan,Torawitan,GRP0212
+33525369,STP0785,Jembatan Rolak B,Jembatan Rolak B,GRP0488
+33525399,STP0657,Kantor Imigrasi Tanjung Perak A,Kantor Imigrasi Tanjung Perak B,GRP0417
+33525405,STP0656,Darmo Indah Timur B,Darmo Indah Timur B,GRP0416
+33525414,STP0522,RS Adi Husada Kapasari A,Rs Adi Husada Kapasari A,GRP0346
+33525453,STP0777,Halte Joyoboyo 1,Halte Joyoboyo 1,GRP0484
+33525454,STP0784,Jembatan Rolak A,Jembatan Rolak A,GRP0488
+33525456,STP0725,Jarsongo A,Jarsongo A,GRP0454
+33525463,STP0736,Royal Residence B,Royal Residence B,GRP0460
+33525469,STP0287,Babatan Indah,Babatan Indah,GRP0217
+33525472,STP0306,Lidah Kulon A,Lidah Kulon A,GRP0227
+33525473,STP0331,Wisma Lidah Kulon 2 B,Wisma Lidah Kulon 2 B,GRP0241
+33525474,STP0296,Gkri Calvary B,Gkri Calvary B,GRP0221
+33525482,STP0069,Jogoloyo B,Jogoloyo B,GRP0054
+33525503,STP0645,SMAN 4 Surabaya,Sman 4 Surabaya,GRP0410
+33525521,STP0592,UNTAG A,Untag A,GRP0383
+33525526,STP0449,Wisma Penjaringan Sari B,Wisma Penjaringan Sari B,GRP0304
+33525532,STP0593,UNTAG B,Untag B,GRP0383
+33525545,STP0125,Kayoon 1 A,Kayoon 1 B,GRP0100
+33525553,STP0146,Yos Sudarso,Yos Sudarso,GRP0115
+33525554,STP0145,Wuni,Wuni,GRP0114
+33525555,STP0136,RS Mata Undaan A,Rs Mata Undaan A,GRP0108
+33525561,STP0566,Narotama B,Narotama B,GRP0370
+33525562,STP0179,Manyar Medical Centre A,Manyar Medical Centre A,GRP0141
+35432931,STP0044,THP Kenjeran Utara A,Thp Kenjeran Utara A,GRP0035
+35432932,STP0038,Pantai Batu Batu Kenjeran A,Pantai Batu Batu Kenjeran A,GRP0030
+35481222,STP0094,Siwalankerto 1,Siwalankerto 1,GRP0076
+35481224,STP0095,Taman Pelangi,Taman Pelangi,GRP0077
+35481225,STP0098,Ubhara,Ubhara,GRP0080
+35481226,STP0083,Pusvetma,Pusvetma,GRP0067
+35481227,STP0790,Ketintang Royal Plaza,Ketintang Royal Plaza,GRP0492
+35481228,STP0829,Terminal Intermoda Joyoboyo,Terminal Intermoda Joyoboyo,GRP0484
+35481229,STP0798,Museum BI,Museum Bi,GRP0497
+35481230,STP0688,Rumah Sakit Darmo,Rumah Sakit Darmo,GRP0435
+35481231,STP0677,Halte Pandegiling 1,Halte Pandegiling 1,GRP0430
+35481234,STP0675,Halte Embong Malang,Halte Embong Malang,GRP0429
+35481235,STP0022,Halte Blauran,Halte Blauran,GRP0015
+35481236,STP0028,Pirngadi,Pirngadi,GRP0021
+35481240,STP0276,Halte Rajawali,Halte Rajawali,GRP0207
+35481242,STP0282,Veteran,Veteran,GRP0213
+35481244,STP0021,Halte Alun Alun Contong,Halte Alun Alun Contong,GRP0014
+35481246,STP0120,Halte Tunjungan,Halte Tunjungan,GRP0096
+35481247,STP0139,Simpang Dukuh,Simpang Dukuh,GRP0110
+35481249,STP0119,Halte Sono Kembang,Halte Sono Kembang,GRP0095
+35481250,STP0695,Urip Sumoharjo 2,Urip Sumoharjo 2,GRP0113
+35481251,STP0679,Halte Santa Maria,Halte Santa Maria,GRP0428
+35481253,STP0767,Darmo,Darmo,GRP0479
+35481254,STP0795,Marmoyo,Marmoyo,GRP0494
+35481255,STP0778,Halte Joyoboyo 2,Halte Joyoboyo 2,GRP0484
+35481256,STP0782,Halte RSAL,Halte Rsal,GRP0487
+35481257,STP0744,Halte Margorejo,Halte Margorejo,GRP0465
+35481258,STP0746,Halte Wonocolo,Halte Wonocolo,GRP0466
+35481259,STP0745,Halte UINSA,Halte Uinsa,GRP0080
+35481260,STP0760,Siwalankerto 2,Siwalankerto 2,GRP0076
+35481261,STP0081,Kerto Menanggal,Kerto Menanggal,GRP0060
+36804692,STP0493,Butulan B,Butulan B,GRP0330
+36804698,STP0665,Samsat Tandes 1,Samsat Tandes 1,GRP0422
+36804705,STP0659,Kantor Kelurahan Banjar Sugihan B,Kantor Kelurahan Banjar Sugihan B,GRP0418
+36804707,STP0015,Polsek Benowo B,Polsek Benowo B,GRP0008
+36804710,STP0012,Kantor Kelurahan Kandangan B,Kantor Kelurahan Kandangan B,GRP0006
+36804714,STP0401,Universitas Wijaya Putra B,Universitas Wijaya Putra B,GRP0277
+36804717,STP0389,Kantor Kecamatan Pakal B,Kantor Kecamatan Pakal B,GRP0269
+36804718,STP0388,Kantor Kecamatan Pakal A,Kantor Kecamatan Pakal A,GRP0269
+36804720,STP0395,Stasiun Benowo B,Stasiun Benowo B,GRP0272
+36804725,STP0394,Stasiun Benowo A,Stasiun Benowo A,GRP0272
+36804729,STP0014,Polsek Benowo A,Polsek Benowo A,GRP0008
+36804731,STP0011,Kantor Kelurahan Kandangan A,Kantor Kelurahan Kandangan A,GRP0006
+36804732,STP0658,Kantor Kelurahan Banjar Sugihan A,Kantor Kelurahan Banjar Sugihan A,GRP0418
+36804736,STP0653,Bibis A,Bibis A,GRP0415
+36804738,STP0666,Samsat Tandes 2,Samsat Tandes 2,GRP0422
+36804744,STP0492,Butulan A,Butulan A,GRP0330
+36804746,STP0670,Bank Danamon Diponegoro,Bank Danamon Diponegoro,GRP0424
+36804760,STP0274,Halte Indrapura,Halte Indrapura,GRP0205
+36804761,STP0661,Karangpoh B,Karangpoh B,GRP0419
+36804775,STP0144,Urip Sumoharjo 1,Urip Sumoharjo 1,GRP0113
+36804778,STP0141,Sono Kembang 2,Sono Kembang 2,GRP0095
+36804782,STP0202,Raya Gubeng,Raya Gubeng,GRP0159
+36804783,STP0218,Taman Lansia Surabaya,Taman Lansia Surabaya,GRP0171
+36804784,STP0649,Sumatera A,Sumatera A,GRP0118
+36804787,STP0183,Mojokidul 1,Mojokidul 1,GRP0145
+36804790,STP0172,Kedung Tarukan 2,Kedung Tarukan 2,GRP0135
+36804791,STP0652,Universitas Airlangga Kampus A,Universitas Airlangga Kampus A,GRP0414
+36804795,STP0825,Sulawesi,Sulawesi,GRP0512
+36804799,STP0690,Sawunggaling,Sawunggaling,GRP0434
+36804834,STP0510,Simo Katrungan Kidul B,Simo Katrungan Kidul B,GRP0337
+37481421,STP0075,Dukuh Menanggal,Dukuh Menanggal,GRP0060
+37481422,STP0347,Halte Mulyorejo 2,Halte Mulyorejo 2,GRP0250
+37481423,STP0353,Halte UNAIR 2,Halte Unair 2,GRP0252
+37481424,STP0344,Halte Kertajaya Indah,Halte Kertajaya Indah,GRP0249
+37481425,STP0538,Halte RS Haji 2,Halte Rs Haji 2,GRP0355
+37481426,STP0338,Halte Galaxy 2,Halte Galaxy 2,GRP0244
+37481427,STP0536,Halte Kopertis,Halte Kopertis,GRP0354
+37481428,STP0544,Halte Univ. Katolik Darma Cendekia,Halte Univ. Katolik Darma Cendekia,GRP0353
+37481429,STP0542,Halte Semolowaru 2,Halte Semolowaru 2,GRP0357
+37481430,STP0540,Halte Semampir B,Halte Semampir B,GRP0356
+37481431,STP0411,Halte Stikom (Dinamika),Halte Stikom (Dinamika),GRP0282
+37481432,STP0407,Halte Pandugo 2,Halte Pandugo 2,GRP0279
+37481433,STP0408,Halte Penjaringan Asri,Halte Penjaringan Asri,GRP0280
+37481434,STP0410,Halte Rungkut Madya 2,Halte Rungkut Madya 2,GRP0281
+37481436,STP0237,Halte Gunung Anyar Timur 2,Halte Gunung Anyar Timur 2,GRP0183
+37481437,STP0343,Halte Kalijudan 2,Halte Kalijudan 2,GRP0248
+37481438,STP0349,Halte RSIA 2,Halte Rsia 2,GRP0251
+37492960,STP0236,Halte Gunung Anyar Timur 1,Halte Gunung Anyar Timur 1,GRP0183
+37523556,STP0084,RS Bhayangkara,Rs Bhayangkara,GRP0068
+37523557,STP0297,Halte UNESA,Halte Unesa,GRP0222
+37523558,STP0537,Halte RS Haji 1,Halte Rs Haji 1,GRP0355
+37523559,STP0352,Halte UNAIR 1,Halte Unair 1,GRP0252
+37523560,STP0337,Halte Galaxy 1,Halte Galaxy 1,GRP0244
+37523561,STP0341,Halte KONI MERR,Halte Koni Merr,GRP0247
+37523562,STP0539,Halte SMPN 19,Halte Smpn 19,GRP0354
+37523563,STP0534,Halte ITATS,Halte Itats,GRP0353
+37523564,STP0541,Halte Semolowaru 1,Halte Semolowaru 1,GRP0357
+37523565,STP0543,Halte Sentra UKM MERR A,Halte Sentra Ukm Merr A,GRP0356
+37523567,STP0406,Halte Pandugo 1,Halte Pandugo 1,GRP0279
+37523568,STP0409,Halte Rungkut Madya 1,Halte Rungkut Madya 1,GRP0281
+37523569,STP0162,Halte UNAIR B,Halte Unair B,GRP0124
+37523570,STP0161,Halte RSUD Dr Soetomo,Halte Rsud Dr Soetomo,GRP0127
+37523571,STP0340,Halte KONI 1,Halte Koni 1,GRP0246
+37523572,STP0342,Halte Kalijudan 1,Halte Kalijudan 1,GRP0248
+37523573,STP0348,Halte RSIA 1,Halte Rsia 1,GRP0251
+37523574,STP0346,Halte Mulyorejo 1,Halte Mulyorejo 1,GRP0250
+37523575,STP0051,Halte Darmo Permai 1,Halte Darmo Permai 1,GRP0041
+37523576,STP0061,Halte Patung Kuda 1,Halte Patung Kuda 1,GRP0049
+37523577,STP0113,Halte Balai Kota,Halte Balai Kota,GRP0082
+37523578,STP0115,Halte Grand City,Halte Grand City,GRP0092
+37523579,STP0775,Halte Bengawan 1,Halte Bengawan 1,GRP0483
+37523580,STP0505,Park & Ride Mayjend Sungkono,Park & Ride Mayjend Sungkono,GRP0048
+37523581,STP0497,Halte Gedung Juang 45,Halte Gedung Juang 45,GRP0055
+37523582,STP0058,Halte Graha Family,Halte Graha Family,GRP0046
+37523583,STP0724,Halte PTC,Halte PTC,GRP0039
+37523584,STP0067,Halte Yono Suwoyo 1,Halte Yono Suwoyo 1,GRP0053
+37523585,STP0068,Halte Yono Suwoyo 2,Halte Yono Suwoyo 2,GRP0053
+37523586,STP0605,Halte Putat Gede 2,Halte Putat Gede 2,GRP0388
+37523587,STP0774,Halte Adityawarman,Halte Adityawarman,GRP0482
+37523588,STP0779,Halte KPU,Halte Kpu,GRP0485
+37523589,STP0776,Halte Bengawan 2,Halte Bengawan 2,GRP0483
+37523590,STP0117,Halte Pemuda,Halte Pemuda,GRP0093
+37523591,STP0159,Halte Kertajaya 2,Halte Kertajaya 2,GRP0125
+37523592,STP0339,Halte Gramedia,Halte Gramedia,GRP0245
+37523593,STP0743,Halte Jemur Ngawinan,Halte Jemur Ngawinan,GRP0464
+37523594,STP0781,Halte Kutai 2,Halte Kutai 2,GRP0486
+37523595,STP0063,Halte Pradah Kali Kendal,Halte Pradah Kali Kendal,GRP0041
+37523596,STP0062,Halte Patung Kuda 2,Halte Patung Kuda 2,GRP0049
+37523597,STP0345,Halte Klampis,Halte Klampis,GRP0246
+37523598,STP0158,Halte Kertajaya 1,Halte Kertajaya 1,GRP0125
+37523599,STP0629,Halte Moestopo,Halte Moestopo,GRP0400
+37523600,STP0780,Halte Kutai 1,Halte Kutai 1,GRP0486
+37788717,STP0035,Halte Kenjeran,Halte Kenjeran,GRP0027
+37788718,STP0351,Halte Superindo,Halte Superindo,GRP0027
+37788719,STP0036,Halte Kenpark,Halte Kenpark,GRP0028
+45041156,STP0727,Kecamatan Wiyung 1,Kecamatan Wiyung 1,GRP0455
+45041157,STP0729,Keramat,Keramat,GRP0456
+45041158,STP0741,Universitas Wijaya Putra,Universitas Wijaya Putra,GRP0456
+45041159,STP0719,Gemol 2,Gemol 2,GRP0452
+45041160,STP0718,Gemol 1,Gemol 1,GRP0452
+45041161,STP0731,Mastrip 2,Mastrip 2,GRP0457
+45041162,STP0730,Mastrip 1,Mastrip 1,GRP0457
+45041163,STP0272,Gogor 1,Gogor 1,GRP0203
+45041164,STP0720,Gogor 2,Gogor 2,GRP0203
+45041165,STP0803,Pasar Ikan 1,Pasar Ikan 1,GRP0500
+45041166,STP0804,Pasar Ikan 2,Pasar Ikan 2,GRP0500
+45041167,STP0815,Rusun Gunung Sari 2,Rusun Gunung Sari 2,GRP0506
+45041168,STP0814,Rusun Gunung Sari 1,Rusun Gunung Sari 1,GRP0506
+45041169,STP0285,Babatan 1,Babatan 2,GRP0215
+45041170,STP0285,Babatan 1,Babatan 1,GRP0215
+45041171,STP0723,Griya Babatan Mukti 2,Griya Babatan Mukti 2,GRP0453
+45041172,STP0722,Griya Babatan Mukti 1,Griya Babatan Mukti 1,GRP0453
+45041173,STP0717,Dukuh Karangan,Dukuh Karangan,GRP0451
+45041174,STP0721,Graha Sampoerna Indah,Graha Sampoerna Indah,GRP0451
+45041175,STP0733,Pondok Rosan 2,Pondok Rosan 2,GRP0458
+45041176,STP0732,Pondok Rosan 1,Pondok Rosan 1,GRP0458
+45041177,STP0740,Taman Mozaik 2,Taman Mozaik 2,GRP0462
+45041178,STP0739,Taman Mozaik 1,Taman Mozaik 1,GRP0462
+45041179,STP0728,Kecamatan Wiyung 2,Kecamatan Wiyung 2,GRP0455
+45527009,STP0570,PENS 1,Pens 1,GRP0372
+45527010,STP0571,PENS 2,Pens 2,GRP0372
+45527011,STP0355,Laguna,Laguna,GRP0254
+45527012,STP0530,Bundaran ITS,Bundaran Its,GRP0350
+45527013,STP0358,Manyar Kerta Adi,Manyar Kerta Adi,GRP0249
+45527014,STP0049,Graha Family Barat,Graha Family Barat,GRP0039
+45527015,STP0715,Bukit Darmo Boulevard,Bukit Darmo Boulevard,GRP0046
+45527016,STP0716,Bundaran UNESA,Bundaran Unesa,GRP0222
+45527017,STP0328,Villa Bukit Mas 2,Villa Bukit Mas 2,GRP0239
+45527018,STP0327,Villa Bukit Mas 1,Villa Bukit Mas 1,GRP0239
+45527019,STP0316,SMPN 28 2,Smpn 28 2,GRP0233
+45527020,STP0315,SMPN 28 1,Smpn 28 1,GRP0233
+45527021,STP0311,Prambanan Residence A,Prambanan Residence A,GRP0231
+45527022,STP0783,Indragiri,Indragiri,GRP0485
+45527024,STP0157,Gubeng Airlangga,Gubeng Airlangga,GRP0124
+45527025,STP0070,Mayjend Sungkono,Mayjend Sungkono,GRP0055
+46112333,STP0612,Pasar Modern Darmo Permai 1,Pasar Modern Darmo Permai 1,GRP0385
+46161516,STP0002,Margomulyo 2,Margomulyo 2,GRP0001
+46463091,STP0756,Raya Jemursari 1,Raya Jemursari 1,GRP0473
+46991925,STP0673,Embong Malang 2,Embong Malang 2,GRP0427
+46991927,STP0678,Halte Pandegiling 2,Halte Pandegiling 2,GRP0430
+46991929,STP0757,Raya Jemursari 2,Raya Jemursari 2,GRP0473
+46991946,STP0482,Sentra Taman Gapura B,Sentra Taman Gapura B,GRP0324
+46991947,STP0461,Kalijaran B,Kalijaran B,GRP0311
+46991948,STP0485,Taman Puspa Raya B,Taman Puspa Raya B,GRP0325
+46991949,STP0469,Pakuwon Indah A,Pakuwon Indah B,GRP0317
+46991950,STP0664,Polsekta Tandes A,Polsekta Tandes B,GRP0421
+46991951,STP0048,Darmo Permai Utara A,Darmo Permai Utara B,GRP0038
+46991952,STP0457,Dukuh Bulu A,Dukuh Bulu B,GRP0309
+46991953,STP0734,Pradah Indah A,Pradah Indah A,GRP0459
+46991954,STP0734,Pradah Indah A,Pradah Indah B,GRP0459
+46991956,STP0471,Pasar Modern Citraland B,Pasar Modern Citraland B,GRP0318
+46991957,STP0817,SDN Ngagel B,Sdn Ngagel B,GRP0507
+46991976,STP0434,Rektorat UPN A,Rektorat Upn B,GRP0295
+46991977,STP0434,Rektorat UPN A,Rektorat Upn A,GRP0295
+46992006,STP0187,Ngagel Jaya Barat,Ngagel Jaya Barat,GRP0147
+46992007,STP0793,Krukah Tengah,Krukah Tengah,GRP0147
+46992008,STP0564,Medokan Semampir B,Medokan Semampir B,GRP0369
+46992009,STP0418,MI Al Bukhori B,Mi Al Bukhori B,GRP0286
+46992010,STP0417,MI Al Bukhori A,Mi Al Bukhori A,GRP0286
+46992011,STP0425,Pasar Sinar Baru A,Pasar Sinar Baru B,GRP0290
+46992012,STP0425,Pasar Sinar Baru A,Pasar Sinar Baru A,GRP0290
+46992013,STP0444,Simpang Kedung Asem B,Simpang Kedung Asem B,GRP0301
+46992014,STP0443,Simpang Kedung Asem A,Simpang Kedung Asem A,GRP0301
+46992015,STP0413,Kedung Asem Masjid B,Kedung Asem Masjid B,GRP0283
+46992016,STP0412,Kedung Asem Masjid A,Kedung Asem Masjid A,GRP0283
+46992017,STP0438,SD Islam Yamassa A,Sd Islam Yamassa B,GRP0298
+46992018,STP0438,SD Islam Yamassa A,Sd Islam Yamassa A,GRP0298
+46992019,STP0414,Kedung Baruk Gang Patung A,Kedung Baruk Gang Patung A,GRP0284
+46992020,STP0414,Kedung Baruk Gang Patung A,Kedung Baruk Gang Patung B,GRP0284
+46992021,STP0416,Kedung Baruk Masjid B,Kedung Baruk Masjid B,GRP0285
+46992022,STP0415,Kedung Baruk Masjid A,Kedung Baruk Masjid A,GRP0285
+46992023,STP0439,SDN Kedung Baruk A,Sdn Kedung Baruk A,GRP0299
+46992024,STP0439,SDN Kedung Baruk A,Sdn Kedung Baruk B,GRP0299
+46992025,STP0446,Simpang Kedung Baruk B,Simpang Kedung Baruk B,GRP0302
+46992026,STP0445,Simpang Kedung Baruk A,Simpang Kedung Baruk A,GRP0302
+46992027,STP0435,Ruko Kedung Baruk,Ruko Kedung Baruk,GRP0296
+46992028,STP0555,MERR Semampir B,Merr Semampir B,GRP0364
+46992029,STP0591,Terowongan Medokan B,Terowongan Medokan B,GRP0382
+46992036,STP0590,Terowongan Medokan A,Terowongan Medokan A,GRP0382
+46992037,STP0576,Semampir Tengah B,Semampir Tengah B,GRP0374
+46992038,STP0575,Semampir Tengah A,Semampir Tengah A,GRP0374
+46992039,STP0582,Semolowaru Masjid B,Semolowaru Masjid B,GRP0377
+46992040,STP0584,Semolowaru Tengah B,Semolowaru Tengah B,GRP0378
+46992041,STP0583,Semolowaru Tengah A,Semolowaru Tengah A,GRP0378
+46992042,STP0587,Simpang Semolowaru B,Simpang Semolowaru B,GRP0380
+46992043,STP0586,Simpang Semolowaru A,Simpang Semolowaru A,GRP0380
+46992044,STP0579,Semolowaru Elok A,Semolowaru Elok A,GRP0376
+46992045,STP0580,Semolowaru Elok B,Semolowaru Elok B,GRP0376
+46992046,STP0577,Semolowaru A,Semolowaru A,GRP0375
+46992047,STP0569,Nginden Semolo B,Nginden Semolo B,GRP0371
+46992048,STP0568,Nginden Semolo A,Nginden Semolo A,GRP0371
+46992049,STP0556,Makam Pumpungan A,Makam Pumpungan A,GRP0365
+46992050,STP0557,Makam Pumpungan B,Makam Pumpungan B,GRP0365
+46992051,STP0588,Taman Flora,Taman Flora,GRP0170
+46992052,STP0182,Maybank Bratang Binangun,Maybank Bratang Binangun,GRP0144
+46992053,STP0192,Ngagel Madya B,Ngagel Madya B,GRP0151
+46992054,STP0191,Ngagel Madya A,Ngagel Madya A,GRP0151
+46992055,STP0794,Krukah Timur,Krukah Timur,GRP0121
+46992056,STP0153,Bilka,Bilka,GRP0121
+46992057,STP0215,TMP Ngagel 1,Tmp Ngagel 1,GRP0169
+46992058,STP0802,Novotel A,Novotel B,GRP0499
+46992059,STP0801,Ngagel 1b,Ngagel 1b,GRP0498
+46992060,STP0812,Ratna,Ratna,GRP0505
+46992061,STP0765,Bung Tomo,Bung Tomo,GRP0477
+46992062,STP0796,Marvell,Marvell,GRP0495
+46992063,STP0799,Ngagel 1a,Ngagel 1a,GRP0498
+46992064,STP0810,Progo A,Progo A,GRP0503
+46992065,STP0770,Darmokali 2a,Darmokali 2a,GRP0480
+46992075,STP0393,Singgapur B,Singgapur B,GRP0271
+46992076,STP0392,Singgapur A,Singgapur A,GRP0271
+46992077,STP0511,Sindoro,Sindoro,GRP0338
+46992078,STP0697,Wonorejo B,Wonorejo B,GRP0340
+46992079,STP0513,Wonorejo A,Wonorejo A,GRP0340
+46992080,STP0687,Pasar Kembang B,Pasar Kembang B,GRP0335
+46992081,STP0506,Pasar Kembang A,Pasar Kembang A,GRP0335
+46992082,STP0621,Simo Jawar A,Simo Jawar A,GRP0396
+46992083,STP0622,Simo Jawar B,Simo Jawar B,GRP0396
+46992084,STP0627,Tanjungsari A,Tanjungsari A,GRP0399
+46992087,STP0662,Manukan Kulon A,Manukan Kulon A,GRP0420
+46992088,STP0663,Manukan Kulon B,Manukan Kulon B,GRP0420
+46992089,STP0685,Kedung Doro B,Kedung Doro B,GRP0331
+46992090,STP0138,SMPN 3,Smpn 3,GRP0109
+46992091,STP0105,Embong Wungu,Embong Wungu,GRP0085
+46992092,STP0684,Kartini,Kartini,GRP0434
+46992093,STP0692,Teuku Umar A,Teuku Umar A,GRP0438
+46992094,STP0693,Teuku Umar B,Teuku Umar B,GRP0438
+46992095,STP0689,SD Kristen Petra,Sd Kristen Petra,GRP0436
+46992096,STP0680,Imam Bonjol,Imam Bonjol,GRP0431
+46992097,STP0696,W R. Supratman A,W R. Supratman A,GRP0440
+46992098,STP0681,Ir. Anwari,Ir. Anwari,GRP0432
+46992099,STP0792,Khairil Anwar,Khairil Anwar,GRP0424
+46992100,STP0813,Ronggowarsito,Ronggowarsito,GRP0437
+46992101,STP0764,Banyu Urip Wetan,Banyu Urip Wetan,GRP0476
+46992102,STP0789,Kembang Kuning,Kembang Kuning,GRP0491
+46992103,STP0797,Masijd Rahmat,Masijd Rahmat,GRP0496
+46992104,STP0763,Amir Hamzah B,Amir Hamzah B,GRP0424
+46992105,STP0809,Prapanca B,Prapanca B,GRP0502
+46992106,STP0808,Prapanca A,Prapanca A,GRP0502
+46992107,STP0806,Pasar Pakis A,Pasar Pakis A,GRP0501
+46992108,STP0807,Pasar Pakis B,Pasar Pakis B,GRP0501
+46992109,STP0502,Pakis Gunung B,Pakis Gunung B,GRP0333
+46992110,STP0501,Pakis Gunung A,Pakis Gunung A,GRP0333
+46992111,STP0512,Wonokitri Besar A,Wonokitri Besar A,GRP0339
+46992112,STP0512,Wonokitri Besar A,Wonokitri Besar B,GRP0339
+46992113,STP0507,SMP Gema 45 A,Smp Gema 45 A,GRP0336
+46992114,STP0508,SMP Gema 45 B,Smp Gema 45 B,GRP0336
+46992115,STP0491,Bintang Diponggo B,Bintang Diponggo B,GRP0329
+46992116,STP0490,Bintang Diponggo A,Bintang Diponggo A,GRP0329
+46992118,STP0463,Lontar 2a,Lontar 2a,GRP0313
+46992119,STP0462,Lontar 1a,Lontar 1b,GRP0312
+46992120,STP0462,Lontar 1a,Lontar 1a,GRP0312
+46992121,STP0473,Patung Burung B,Patung Burung B,GRP0319
+46992122,STP0472,Patung Burung A,Patung Burung A,GRP0319
+46992123,STP0458,Gbi Gwalk B,Gbi Gwalk B,GRP0310
+46992125,STP0459,Gwalk B,Gwalk B,GRP0220
+46992127,STP0488,UC Loop,UC Loop,GRP0327
+46992128,STP0489,Universitas Ciputra,Universitas Ciputra,GRP0328
+46992130,STP0466,Made B,Made B,GRP0314
+46992131,STP0330,Widya Kencana B,Widya Kencana B,GRP0240
+46992132,STP0329,Widya Kencana A,Widya Kencana A,GRP0240
+46992133,STP0309,Niaga Gapura B,Niaga Gapura B,GRP0229
+46992134,STP0308,Niaga Gapura A,Niaga Gapura A,GRP0229
+46992135,STP0318,Sekolah Ciputra B,Sekolah Ciputra B,GRP0234
+46992136,STP0317,Sekolah Ciputra A,Sekolah Ciputra A,GRP0234
+46992137,STP0324,Telaga Utama 2a,Telaga Utama 2a,GRP0237
+46992138,STP0325,Telaga Utama 2b,Telaga Utama 2b,GRP0237
+46992139,STP0486,Telaga Utama 1a,Telaga Utama 1a,GRP0237
+46992140,STP0323,Telaga Utama 1b,Telaga Utama 1b,GRP0237
+46992141,STP0474,Patung Kubus A,Patung Kubus A,GRP0320
+46992142,STP0475,Patung Kubus B,Patung Kubus B,GRP0320
+46992143,STP0481,Sentra Taman Gapura A,Sentra Taman Gapura A,GRP0324
+46992144,STP0460,Kalijaran A,Kalijaran A,GRP0311
+46992145,STP0484,Taman Puspa Raya A,Taman Puspa Raya A,GRP0325
+46992146,STP0464,Lontar 2b,Lontar 2b,GRP0313
+46992152,STP0598,Darmo Permai III A,Darmo Permai III A,GRP0385
+46992153,STP0614,Puncak Permai I B,Puncak Permai I B,GRP0392
+46992155,STP0664,Polsekta Tandes A,Polsekta Tandes A,GRP0421
+46992156,STP0048,Darmo Permai Utara A,Darmo Permai Utara A,GRP0038
+46992157,STP0073,Simpang Darmo Permai Selatan B,Simpang Darmo Permai Selatan B,GRP0058
+46992158,STP0483,Simpang Darmo Permai Selatan A,Simpang Darmo Permai Selatan A,GRP0058
+46992159,STP0457,Dukuh Bulu A,Dukuh Bulu A,GRP0309
+46992160,STP0046,Bulu Jaya A,Bulu Jaya B,GRP0036
+46992161,STP0046,Bulu Jaya A,Bulu Jaya A,GRP0036
+46992162,STP0469,Pakuwon Indah A,Pakuwon Indah A,GRP0317
+46992163,STP0476,RSIA Lontar A,Rsia Lontar A,GRP0321
+46992164,STP0467,Molin A,Molin B,GRP0315
+46992165,STP0467,Molin A,Molin A,GRP0315
+46992166,STP0140,Slamet,Slamet,GRP0092
+46992167,STP0101,Bambu Runcing,Bambu Runcing,GRP0083
+46992168,STP0133,PMI,Pmi,GRP0106
+46992169,STP0125,Kayoon 1 A,Kayoon 1 A,GRP0100
+46992170,STP0126,Kayoon 2 A,Kayoon 2 A,GRP0101
+46992171,STP0126,Kayoon 2 A,Kayoon 2b,GRP0101
+46992172,STP0130,Monkasel,Monkasel,GRP0104
+46992173,STP0142,Taman Apsari,Taman Apsari,GRP0111
+46992174,STP0273,Barunawati,Barunawati,GRP0204
+46992177,STP0378,Halte Perak Timur,Halte Perak Timur,GRP0204
+46992178,STP0185,Ngagel Jaya 1,Ngagel Jaya 1,GRP0146
+46992179,STP0186,Ngagel Jaya 2,Ngagel Jaya 2,GRP0146
+46992180,STP0209,Sentra Kuliner RMI,Sentra Kuliner Rmi,GRP0164
+46992181,STP0742,Dinas Kesehatan,Dinas Kesehatan,GRP0463
+46992182,STP0742,Dinas Kesehatan,Dinas Kesehatan,GRP0463
+46992183,STP0758,Raya Jemursari 2,Raya Jemursari 2,GRP0474
+46992184,STP0758,Raya Jemursari 2,Raya Jemursari 2,GRP0474
+46992185,STP0156,Gedung Pamulangan 2,Gedung Pamulangan 2,GRP0123
+46992186,STP0155,Gedung Pamulangan 1,Gedung Pamulangan 1,GRP0123
+46992187,STP0367,RS UNAIR,Rs Unair,GRP0258
+46992191,STP0147,BPJS Dharmahusada,Bpjs Dharmahusada,GRP0116
+46992192,STP0636,Kedung Tarukan 1,Kedung Tarukan 1,GRP0135
+46992193,STP0360,Manyar Tirtoyoso A,Manyar Tirtoyoso A,GRP0143
+46992194,STP0201,Puskesmas Pucang Sewu 2,Puskesmas Pucang Sewu 2,GRP0158
+46992195,STP0200,Puskesmas Pucang Sewu 1,Puskesmas Pucang Sewu 1,GRP0158
+46992196,STP0671,Basuki Rahmat 2,Basuki Rahmat 2,GRP0425
+589388966,STP0250,UINSA Kampus 2 Stop 2,Uinsa Kampus 2 Stop 2,GRP0191
+589388967,STP0249,UINSA Kampus 2 Stop 1,Uinsa Kampus 2 Stop 1,GRP0191
+593802636,STP0600,Halte Ikado,Halte Ikado,GRP0386
+593802639,STP0496,Halte Dukuh Kupang Barat A,Halte Dukuh Kupang Barat A,GRP0045
+593802642,STP0052,Halte Dharma Mulya A,Halte Dharma Mulya A,GRP0042
+595132085,STP0235,Halte Gunung Anyar Lor 2,Halte Gunung Anyar Lor 2,GRP0182
+595132086,STP0234,Halte Gunung Anyar Lor 1,Halte Gunung Anyar Lor 1,GRP0182
+646857,STP0387,Jembatan Cinta,Jembatan Cinta,GRP0268
+649999572,STP0504,Pakis Tirtosari A,Pakis Tirtosari A,GRP0334
+652595205,STP0628,Tanjungsari B,Tanjungsari B,GRP0399
+660924156,STP0064,Halte Puskesmas Dukuh Kupang A,Halte Puskesmas Dukuh Kupang A,GRP0050
+660924157,STP0601,Halte Ikado B,Halte Ikado B,GRP0386
+660924158,STP0607,Halte Sekolah Kristen Kalam Kudus B,Halte Sekolah Kristen Kalam Kudus B,GRP0389
+660924159,STP0609,Halte Simo Hilir B,Halte Simo Hilir B,GRP0390
+660924160,STP0603,Halte Kupang Jaya B,Halte Kupang Jaya B,GRP0387
+660924161,STP0057,Halte Dukuh Kupang Barat B,Halte Dukuh Kupang Barat B,GRP0045
+660924162,STP0053,Halte Dharma Mulya B,Halte Dharma Mulya B,GRP0042
+660924163,STP0056,Halte Dukuh Kupang Barat 2b,Halte Dukuh Kupang Barat 2b,GRP0044
+660924164,STP0064,Halte Puskesmas Dukuh Kupang A,Halte  Puskesmas Dukuh Kupang B,GRP0050
+660924165,STP0054,Halte Dukuh Kupang B,Halte Dukuh Kupang B,GRP0043
+660924166,STP0059,Halte Islamic Center B,Halte Islamic Center B,GRP0047
+660924167,STP0060,Halte Park And Ride Mayjen Sungkono B,Halte Park And Ride Mayjen Sungkono B,GRP0048
+665732789,STP0167,Kalibokor Selatan B,Kalibokor Selatan B,GRP0131
+668382447,STP0319,Sepat Lidah Kulon 1a,Sepat Lidah Kulon 1a,GRP0235
+701185421,STP0294,G Walk A,G Walk A,GRP0220
+701185422,STP0293,G - Walk 2a,G - Walk 2a,GRP0220
+701185423,STP0454,Bundaran G - Walk A,Bundaran G - Walk A,GRP0307
+701185424,STP0606,Halte Sekolah Kristen Kalam Kudus A,Halte Sekolah Kristen Kalam Kudus A,GRP0389
+701185425,STP0608,Halte Simo Hilir A,Halte  Simo Hilir A,GRP0390
+701185426,STP0602,Halte Kupang Jaya A,Halte Kupang Jaya A,GRP0387
+701185427,STP0055,Halte Dukuh Kupang Barat 2a,Halte  Dukuh Kupang Barat 2a,GRP0044
+701185428,STP0495,Halte Dukuh Kupang A,Halte Dukuh Kupang A,GRP0043
+701185429,STP0498,Halte Islamic Center A,Halte Islamic Center A,GRP0047
+708430125,STP0037,Kantor Kelurahan Sukolilo Baru A,Kantor Kelurahan Sukolilo Baru A,GRP0029
+712848970,STP0280,Terminal Kasuari,Terminal Kasuari,GRP0211
+712848972,STP0381,Pasar Atom Mall,Pasar Atom Mall,GRP0264
+712848975,STP0521,Polsek Simokerto B,Polsek Simokerto B,GRP0345
+712872977,STP0135,RS Adi Husada Undaan A,Rs Adi Husada Undaan A,GRP0107
+712872981,STP0644,SDN Pacar Kembang 1 B,Sdn Pacar Kembang 1 B,GRP0409
+712872982,STP0638,Mardi Putera B,Mardi Putera B,GRP0405
+712872985,STP0553,LPMK Keputih A,Lpmk Keputih B,GRP0363
+712886688,STP0553,LPMK Keputih A,Lpmk Keputih A,GRP0363
+712886692,STP0647,Simpang Kalasan,Simpang Kalasan,GRP0411
+712886693,STP0632,Jolotundo,Jolotundo,GRP0402
+729584026,STP0383,Pelindo Place 1,Pelindo Place 1,GRP0266
+729584027,STP0382,Pelabuhan Tanjung Perak,Pelabuhan Tanjung Perak,GRP0265
+743994612,STP0384,Pelindo Place 2,Pelindo Place 2,GRP0266
+87804943,STP0615,Puncak Permai Utara,Puncak Permai Utara,GRP0393
+87804987,STP0616,Ruko Darmo Permai A,Ruko Darmo Permai A,GRP0057
+87804988,STP0072,Ruko Darmo Permai B,Ruko Darmo Permai B,GRP0057
+87804989,STP0613,Pasar Modern Darmo Permai A,Pasar Modern Darmo Permai A,GRP0056
+87805027,STP0365,Pakuwon City Mall,Pakuwon City Mall,GRP0257
+87805028,STP0354,Kejawan Putih Tambak,Kejawan Putih Tambak,GRP0253
+87805029,STP0667,Sentong Asri 1,Sentong Asri 1,GRP0423
+87805030,STP0668,Sentong Asri 2,Sentong Asri 2,GRP0423
+87805031,STP0003,Margomulyo Indah 1,Margomulyo Indah 1,GRP0002
+87805032,STP0004,Margomulyo Indah 2,Margomulyo Indah 2,GRP0002
+87805033,STP0001,Margomulyo 1,Margomulyo 1,GRP0001
+87805034,STP0007,Simpang Margomulyo 1,Simpang Margomulyo 1,GRP0004
+87805035,STP0008,Simpang Margomulyo 2,Simpang Margomulyo 2,GRP0004
+87805036,STP0831,Waringin A,Waringin A,GRP0514
+87805037,STP0827,Taman Ronggolawe A,Taman Ronggolawe A,GRP0513
+87805038,STP0832,Waringin B,Waringin B,GRP0514
+87805039,STP0828,Taman Ronggolawe B,Taman Ronggolawe B,GRP0513
+87805040,STP0773,Gajah Mada B,Gajah Mada B,GRP0481
+87805041,STP0772,Gajah Mada A,Gajah Mada A,GRP0481
+87805042,STP0726,Jarsongo B,Jarsongo B,GRP0454
+87805043,STP0735,Royal Residence A,Royal Residence A,GRP0460
+87805044,STP0286,Babatan Gang Musholla A,Babatan Gang Musholla A,GRP0216
+87805045,STP0714,Babatan Gang Musholla B,Babatan Gang Musholla B,GRP0216
+87805046,STP0288,Babatan Indah,Babatan Indah,GRP0217
+87805047,STP0304,Lembah Harapan A,Lembah Harapan A,GRP0226
+87805048,STP0305,Lembah Harapan B,Lembah Harapan B,GRP0226
+87805049,STP0307,Lidah Wetan B,Lidah Wetan B,GRP0228
+87805050,STP0312,Prambanan Residence B,Prambanan Residence B,GRP0231
+87805051,STP0291,Bank Jatim Lidah Kulon A,Bank Jatim Lidah Kulon A,GRP0219
+87805052,STP0292,Bank Jatim Lidah Kulon B,Bank Jatim Lidah Kulon B,GRP0219
+87805053,STP0306,Lidah Kulon A,Lidah Kulon B,GRP0227
+87805054,STP0322,Sepat Lidah Kulon B,Sepat Lidah Kulon B,GRP0235
+87805055,STP0313,SDN Lidah Kulon 1 A,Sdn Lidah Kulon 1 A,GRP0232
+87805056,STP0314,SDN Lidah Kulon 1 B,Sdn Lidah Kulon 1 B,GRP0232
+87805057,STP0320,Sepat Lidah Kulon 2 A,Sepat Lidah Kulon 2 A,GRP0236
+87805058,STP0321,Sepat Lidah Kulon 2 B,Sepat Lidah Kulon 2 B,GRP0236
+87805059,STP0283,BRI Lakarsantri A,Bri Lakarsantri A,GRP0214
+87805060,STP0284,BRI Lakarsantri B,Bri Lakarsantri B,GRP0214
+87805061,STP0300,Kantor Kelurahan Jeruk A,Kantor Kelurahan Jeruk A,GRP0224
+87805062,STP0301,Kantor Kelurahan Jeruk B,Kantor Kelurahan Jeruk B,GRP0224
+87805063,STP0298,Jeruk A,Jeruk A,GRP0223
+87805064,STP0299,Jeruk B,Jeruk B,GRP0223
+87805065,STP0289,Banjar Melati A,Banjar Melati A,GRP0218
+87805066,STP0290,Banjar Melati B,Banjar Melati B,GRP0218
+87805067,STP0302,Lakarsantri A,Lakarsantri A,GRP0225
+87805068,STP0303,Lakarsantri B,Lakarsantri B,GRP0225
+87805069,STP0310,Pmk Lakarsantri,Pmk Lakarsantri,GRP0230
+87805070,STP0333,Wisma Lidah Kulon A,Wisma Lidah Kulon A,GRP0235
+87805071,STP0334,Wisma Lidah Kulon B,Wisma Lidah Kulon B,GRP0241
+87805072,STP0295,Gkri Calvary A,Gkri Calvary A,GRP0221
+87805073,STP0332,Wisma Lidah Kulon A,Wisma Lidah Kulon A,GRP0241
+87805074,STP0737,SWK Wiyung A,Swk Wiyung A,GRP0461
+87805075,STP0738,SWK Wiyung B,Swk Wiyung B,GRP0461
+87805076,STP0326,Terminal Lidah Kulon,Terminal Lidah Kulon,GRP0238
+87805077,STP0189,Ngagel Jaya Tengah A,Ngagel Jaya Tengah A,GRP0149
+87805078,STP0189,Ngagel Jaya Tengah A,Ngagel Jaya Tengah B,GRP0149
+87805079,STP0190,Ngagel Jaya Utara A,Ngagel Jaya Utara A,GRP0150
+87805080,STP0190,Ngagel Jaya Utara A,Ngagel Jaya Utara B,GRP0150
+87805081,STP0166,Kalibokor Selatan A,Kalibokor Selatan A,GRP0131
+87805082,STP0361,Menur A,Menur A,GRP0255
+87805083,STP0362,Menur B,Menur B,GRP0255
+87805084,STP0177,Manyar Dukuh A,Manyar Dukuh A,GRP0139
+87805085,STP0357,Manyar Dukuh B,Manyar Dukuh B,GRP0139
+87805086,STP0180,Manyar Sabrangan,Manyar Sabrangan,GRP0142
+87805087,STP0148,BTPN Kertajaya A,Btpn Kertajaya A,GRP0117
+87805088,STP0149,BTPN Kertajaya B,Btpn Kertajaya B,GRP0117
+87805089,STP0154,Flores B,Flores B,GRP0122
+87805090,STP0217,Taman Lansia B,Taman Lansia B,GRP0171
+87805091,STP0650,Sumatera B,Sumatera B,GRP0118
+87805092,STP0150,Banda A,Banda A,GRP0118
+87805093,STP0150,Banda A,Banda B,GRP0118
+87805094,STP0648,Stasiun Gubeng Baru,Stasiun Gubeng Baru,GRP0412
+87805095,STP0100,Balai Kota B,Balai Kota B,GRP0082
+87805096,STP0122,Jimerto,Jimerto,GRP0098
+87805098,STP0143,Taman Prestasi,Taman Prestasi,GRP0112
+87805099,STP0111,Gondosuli,Gondosuli,GRP0089
+87805100,STP0109,Genteng Kali A,Genteng Kali A,GRP0088
+87805101,STP0110,Genteng Kali B,Genteng Kali B,GRP0088
+87805102,STP0131,Mpp Siola A,Mpp Siola A,GRP0018
+87805103,STP0025,Mpp Siola B,Mpp Siola B,GRP0018
+87805105,STP0029,Pirngadi A,Pirngadi A,GRP0021
+87805106,STP0031,SMKN 7,Smkn 7,GRP0023
+87805107,STP0033,Semarang,Semarang,GRP0025
+87805108,STP0030,Raden Saleh,Raden Saleh,GRP0022
+87805109,STP0032,SMPN 43,Smpn 43,GRP0024
+87805110,STP0024,Koblen,Koblen,GRP0017
+87805111,STP0027,Penghela,Penghela,GRP0020
+87805112,STP0018,Carikan,Carikan,GRP0011
+87805113,STP0132,Ngemplak,Ngemplak,GRP0105

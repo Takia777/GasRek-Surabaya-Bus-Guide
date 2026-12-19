@@ -5,6 +5,7 @@ RAW = json.load(open("data/raw/moovit/moovit_lines.json", encoding="utf-8"))
 KEC = RAW["kec"]
 LINES = RAW["lines"]
 OUT = "data/processed/"
+LEGACY_MAP_FILE = "data/raw/legacy_stop_id_map.csv"
 os.makedirs(OUT, exist_ok=True)
 RETRIEVED = "2026-11-21"
 
@@ -54,6 +55,23 @@ def base_key(n):
     return s.strip()
 
 
+def identity_key(value):
+    return re.sub(r"[^a-z0-9]", "", str(value).lower())
+
+
+with open(LEGACY_MAP_FILE, encoding="utf-8-sig", newline="") as f:
+    legacy_rows = list(csv.DictReader(f))
+if len(legacy_rows) != 886:
+    raise ValueError(f"Expected 886 legacy raw-ID mappings, got {len(legacy_rows)}")
+legacy_by_raw = {str(x["moovit_stop_id"]): x for x in legacy_rows}
+if len(legacy_by_raw) != len(legacy_rows):
+    raise ValueError("Duplicate raw Moovit IDs in legacy mapping")
+legacy_stop_ids = {x["legacy_stop_id"] for x in legacy_rows}
+legacy_group_ids = {x["legacy_group_id"] for x in legacy_rows}
+if len(legacy_stop_ids) != 832 or len(legacy_group_ids) != 514:
+    raise ValueError("Legacy Stop/StopGroup baseline counts do not match 832/514")
+
+
 def hav(a, b):
     R = 6371.0088
     la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
@@ -72,11 +90,12 @@ routes = sorted(by_route, key=lambda r: ROUTE_ORDER.index(r) if r in ROUTE_ORDER
 raw = {}
 for g in kept:
     for sid, name, lat, lng in g["stops"]:
+        sid = str(sid)
         raw.setdefault(sid, {"ids": [sid], "names": collections.Counter(), "pts": []})
         raw[sid]["names"][name] += 1
         raw[sid]["pts"].append((lat, lng))
 
-# ---- merge duplicate stops: same base name within 60 m, or any name within 15 m ----
+# ---- merge only same-identity duplicate raw stops; keep A/B identities separate ----
 parent = {k: k for k in raw}
 def find(x):
     while parent[x] != x:
@@ -92,7 +111,7 @@ nm = {k: raw[k]["names"].most_common(1)[0][0] for k in ids}
 for i, a in enumerate(ids):
     for b in ids[i + 1:]:
         d = hav(pos[a], pos[b]) * 1000
-        if d <= 15 or (d <= 60 and base_key(nm[a]) == base_key(nm[b]) and nm[a].lower() == nm[b].lower()):
+        if nm[a].strip().casefold() == nm[b].strip().casefold() and (d <= 15 or (d <= 60 and base_key(nm[a]) == base_key(nm[b]))):
             union(a, b)
 
 clusters = collections.defaultdict(list)
@@ -117,11 +136,39 @@ for root, members in clusters.items():
 
 merged.sort(key=lambda s: (s["area"], s["name"], s["lat"]))
 member_to_stop = {}
-for i, s in enumerate(merged, 1):
-    s["stop_id"] = f"STP{i:04d}"
+anchor_to_cluster = {}
+for s in merged:
+    anchors = set()
+    for raw_id in s["members"]:
+        row = legacy_by_raw.get(str(raw_id))
+        if row and identity_key(row["raw_name"]) == identity_key(row["legacy_name"]):
+            anchors.add(row["legacy_stop_id"])
+    if len(anchors) > 1:
+        raise ValueError(f"Cluster contains multiple legacy Stop IDs: {sorted(anchors)}")
+    s["legacy_stop_id"] = next(iter(anchors), None)
+    if s["legacy_stop_id"]:
+        if s["legacy_stop_id"] in anchor_to_cluster:
+            raise ValueError(f"Legacy Stop ID assigned to multiple clusters: {s['legacy_stop_id']}")
+        anchor_to_cluster[s["legacy_stop_id"]] = s
+if set(anchor_to_cluster) != legacy_stop_ids:
+    missing = sorted(legacy_stop_ids - set(anchor_to_cluster))
+    raise ValueError(f"Legacy identity anchors incomplete ({len(missing)}): {missing[:20]}")
+used_stop_ids = set(legacy_stop_ids)
+next_stop_number = 1
+for s in merged:
+    if s["legacy_stop_id"]:
+        s["stop_id"] = s["legacy_stop_id"]
+    else:
+        while f"STP{next_stop_number:04d}" in used_stop_ids:
+            next_stop_number += 1
+        s["stop_id"] = f"STP{next_stop_number:04d}"
+        used_stop_ids.add(s["stop_id"])
+        next_stop_number += 1
     for m in s["members"]:
         member_to_stop[m] = s["stop_id"]
 stop_by_id = {s["stop_id"]: s for s in merged}
+if len(stop_by_id) != len(merged) or len(merged) != 883:
+    raise ValueError(f"Stop ID collision or unexpected Stop count: {len(merged)}")
 
 # ---- stop groups: within 100 m, or within 250 m with the same base name ----
 sids = [s["stop_id"] for s in merged]
@@ -164,7 +211,7 @@ for r in routes:
     all_first, all_last, hws, durs = [], [], [], []
     for di, g in enumerate(dirs):
         direction = "outbound" if di == 0 else "inbound"
-        seq_ids = [member_to_stop[s[0]] for s in g["stops"]]
+        seq_ids = [member_to_stop[str(s[0])] for s in g["stops"]]
         pts = [(stop_by_id[x]["lat"], stop_by_id[x]["lon"]) for x in seq_ids]
         seg = [0.0] + [hav(pts[i - 1], pts[i]) * 1.3 for i in range(1, len(pts))]  # road factor 1.3
         total = sum(seg)
@@ -184,16 +231,16 @@ for r in routes:
         wd = days.get("Mon") or g["deps"][0]
         all_first.append(wd[1]); all_last.append(wd[2]); hws.append(parse_hw(wd[3]) or fallback_hw)
         if dur: durs.append(dur)
-    first_names = [stop_by_id[member_to_stop[dirs[0]["stops"][0][0]]]["name"],
-                   stop_by_id[member_to_stop[dirs[0]["stops"][-1][0]]]["name"]]
+    first_names = [stop_by_id[member_to_stop[str(dirs[0]["stops"][0][0])]]["name"],
+                   stop_by_id[member_to_stop[str(dirs[0]["stops"][-1][0])]]["name"]]
     route_rows.append([r, op, dirs[0]["title"] or " - ".join(first_names), min(all_first), max(all_last),
                        round(sum(hws) / len(hws), 1), round(sum(durs) / len(durs)) if durs else "",
                        "Moovit", RETRIEVED, NOTES.get(r, ""), dirs[0]["url"]])
 
-# ---- write files ----
+# ---- stage files; validate everything before writing ----
+OUTPUTS = {}
 def w(name, header, rows):
-    with open(OUT + name, "w", newline="", encoding="utf-8") as f:
-        wr = csv.writer(f); wr.writerow(header); wr.writerows(rows)
+    OUTPUTS[name] = (header, rows)
 
 w("operators.csv", ["operator_id", "name"], OPERATORS)
 w("routes.csv", ["route_id", "operator_id", "name", "first_departure", "last_departure", "headway_min",
@@ -205,8 +252,15 @@ w("route_stops.csv", ["route_id", "direction", "seq", "stop_id", "stop_name", "d
 
 group_of = {}
 grows = []
-for i, (root, mem) in enumerate(sorted(groups.items(), key=lambda kv: stop_by_id[kv[1][0]]["stop_id"]), 1):
-    gid = f"GRP{i:04d}"
+assigned_legacy_groups = set()
+for root, mem in sorted(groups.items(), key=lambda kv: stop_by_id[kv[1][0]]["stop_id"]):
+    legacy_candidates = {legacy_by_raw[str(raw_id)]["legacy_group_id"] for sid in mem for raw_id in stop_by_id[sid]["members"] if str(raw_id) in legacy_by_raw}
+    if len(legacy_candidates) != 1:
+        raise ValueError(f"StopGroup maps to {len(legacy_candidates)} legacy groups: {sorted(legacy_candidates)}")
+    gid = next(iter(legacy_candidates))
+    if gid in assigned_legacy_groups:
+        raise ValueError(f"Legacy StopGroup split into multiple new groups: {gid}")
+    assigned_legacy_groups.add(gid)
     lat = sum(stop_by_id[m]["lat"] for m in mem) / len(mem); lon = sum(stop_by_id[m]["lon"] for m in mem) / len(mem)
     rts = sorted(set().union(*[stop_routes[m] for m in mem]), key=lambda r: ROUTE_ORDER.index(r))
     names = collections.Counter(base_key(stop_by_id[m]["name"]) for m in mem)
@@ -244,7 +298,30 @@ w("fares.csv", ["operator_id", "passenger_type", "label", "amount", "transfer_wi
 
 w("excluded_routes.csv", ["route_id", "operator_id", "reason"], [[k, "TSS", v] for k, v in EXCLUDED.items()])
 
+# Validate generated dataset before touching any existing CSV.
+if len(assigned_legacy_groups) != 514 or assigned_legacy_groups != legacy_group_ids:
+    raise ValueError("Legacy StopGroup mapping was not preserved")
+if len(srows) != 883 or len({r[0] for r in srows}) != 883:
+    raise ValueError("Expected 883 unique Stop IDs")
+if len(rs_rows) != 1201 or any(r[3] not in stop_by_id for r in rs_rows):
+    raise ValueError("Route-stop references are incomplete or invalid")
+if any(r[0] not in group_of for r in srows):
+    raise ValueError("A Stop has no valid StopGroup")
+if any(g[5] > 250 for g in grows):
+    raise ValueError("A StopGroup exceeds 250 m diameter")
+if len(sched_rows) != 96 or len(route_rows) != 16:
+    raise ValueError("Unexpected route/schedule output counts")
+
+for name, (header, rows) in OUTPUTS.items():
+    tmp = OUT + name + ".tmp"
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f); writer.writerow(header); writer.writerows(rows)
+for name in OUTPUTS:
+    os.replace(OUT + name + ".tmp", OUT + name)
+
 print("routes", len(route_rows), "directions", len(sched_rows) // 3, "route_stops", len(rs_rows),
       "stops", len(srows), "groups", len(grows), "transfer groups", sum(1 for g in grows if g[-1] >= 2))
+print("legacy Stop IDs preserved", len(anchor_to_cluster), "new Stop IDs", sum(1 for s in merged if not s["legacy_stop_id"]))
+print("legacy StopGroups preserved", len(assigned_legacy_groups))
 print("merged stops", sum(1 for s in merged if len(s["members"])>1), "max spread", round(max(s["spread"] for s in merged)))
 print("largest groups", sorted(grows, key=lambda g: -g[5])[:5])
