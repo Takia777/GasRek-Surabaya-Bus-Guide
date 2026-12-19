@@ -49,6 +49,20 @@ def to_number(value):
         return None
 
 
+def replace_data_value(individual, prop, value):
+    """Replace an existing data-property value instead of appending it."""
+    if value is None or value == "":
+        return
+
+    attribute = prop.python_name
+    current = getattr(individual, attribute, None)
+    if isinstance(current, list):
+        current.clear()
+        current.append(value)
+    else:
+        setattr(individual, attribute, value)
+
+
 def set_data_value(individual, prop, value):
     """Assign a data-property value using its Python attribute safely.
 
@@ -235,7 +249,7 @@ def main():
             individual = Stop(safe_name(stop_id))
             stop_name = clean(row.get("name"))
             if stop_name:
-                set_data_value(individual, name_prop, stop_name)
+                replace_data_value(individual, name_prop, stop_name)
 
             lat = to_number(row.get("lat"))
             lon = to_number(row.get("lon"))

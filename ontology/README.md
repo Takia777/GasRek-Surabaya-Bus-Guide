@@ -1,226 +1,187 @@
-
-# Ontology
+# GasRek! Ontology
 
 Owner: Nashwa. Task sheet: [`docs/tasks/nashwa.md`](../docs/tasks/nashwa.md).
 
 ## 1. Overview
 
-The GasRek Ontology represents public transportation knowledge in Surabaya using Web Ontology Language (OWL). It describes the relationships between transportation operators, bus routes, bus stops, stop groups, areas, fares, and passenger types.
+The GasRek! ontology represents Surabaya's public transportation network using an OWL-based knowledge model.
 
-The ontology is developed using Protégé and populated with transportation data from CSV files using Python and Owlready2. HermiT Reasoner is used to infer bus stops that can serve as transfer points based on their route connections.
+It describes transportation operators, routes, individual stops, geographical stop groups, administrative areas, passenger categories, and fare information.
 
-## 2. Ontology Classes
+The ontology is populated from the processed datasets in `data/processed/` and classified using the HermiT reasoner.
 
-The ontology consists of eight main classes:
+## 2. Ontology Statistics
 
-| Class | Description |
-|---|---|
-| Operator | Represents public transportation operators. |
-| Route | Represents available bus routes. |
-| Stop | Represents individual bus stops. |
-| StopGroup | Represents groups of bus stops within the same location. |
-| TransferStop | A subclass of Stop representing stops served by at least two different routes. |
-| Area | Represents geographical areas or districts. |
-| Fare | Represents transportation fare information. |
-| PassengerType | Represents passenger categories. |
+The current ontology dataset contains:
 
-`TransferStop` is defined as a subclass of `Stop` and is classified automatically through reasoning.
-
-## 3. Object Properties
-
-The ontology uses eight object properties to describe relationships between individuals.
-
-| Object Property | Domain | Range |
-|---|---|---|
-| operatedBy | Route | Operator |
-| servesStop | Route | Stop |
-| isServedBy | Stop | Route |
-| partOfGroup | Stop | StopGroup |
-| hasStop | StopGroup | Stop |
-| locatedIn | Stop | Area |
-| hasFare | Operator | Fare |
-| forPassengerType | Fare | PassengerType |
-
-Inverse property relationships:
-- `servesStop` and `isServedBy`
-- `partOfGroup` and `hasStop`
-
-## 4. Data Properties
-
-The ontology contains seven data properties:
-
-| Data Property | Domain | Data Type |
-|---|---|---|
-| name | General | xsd:string |
-| latitude | Stop | xsd:decimal |
-| longitude | Stop | xsd:decimal |
-| firstDeparture | Route | xsd:string |
-| lastDeparture | Route | xsd:string |
-| headwayMinutes | Route | xsd:decimal |
-| fareAmount | Fare | xsd:decimal |
-
-## 5. Knowledge Population
-
-Transportation data is collected and stored in CSV files under `data/processed/`.
-
-Python and Owlready2 are used to convert the CSV datasets into ontology individuals and relationships.
-
-The population process includes:
-- Creating transportation operator individuals.
-- Creating bus route individuals.
-- Creating bus stop individuals.
-- Creating stop group and area individuals.
-- Creating fare and passenger type individuals.
-- Establishing relationships between routes, stops, operators, and stop groups.
-- Declaring route individuals as different individuals for correct cardinality reasoning.
-
-### Population Results
-
-| Entity | Number of Individuals |
+| Component | Count |
 |---|---:|
 | Operators | 3 |
 | Routes | 16 |
-| Stops | 832 |
+| Individual Stops | 883 |
 | StopGroups | 514 |
 | Areas | 30 |
-| Fares | 18 |
 | PassengerTypes | 6 |
-| Unique Route-Stop Relationships | 1,090 |
+| Fares | 18 |
+| Unique Route-Stop relationships | 1,141 |
+| Inferred TransferStops | 158 |
+| Multi-route StopGroup candidates | 115 |
 
-Total: **1,419 named individuals.**
+The dataset revision separates 51 previously merged stop identities while preserving all 832 legacy Stop IDs.
 
-## 6. Knowledge Reasoning
+## 3. Main Ontology Classes
 
-HermiT Reasoner is used to classify individuals based on the ontology's logical definitions.
-
-The main inference rule is:
-
-`TransferStop ≡ Stop and (isServedBy min 2 Route)`
-
-This means that a bus stop is classified as a `TransferStop` if it is served by at least two different bus routes. All route individuals are declared different to ensure that the minimum cardinality restriction works correctly.
-
-### Inference Results
-
-The HermiT reasoning process successfully identified:
-
-- 158 individuals classified as `TransferStop`.
-
-These inferred individuals represent bus stops that can serve as transfer points between different routes.
-
-## 7. Stop Group Processing
-
-Stop groups are used to represent bus stops located within the same geographical location.
-
-The `stop_groups.csv` output contains:
-- 832 stop-to-stop-group mappings.
-- 514 unique stop groups.
-- 115 multi-route stop group candidates.
-
-These candidates are identified by aggregating the routes serving individual stops within the same stop group.
-
-**Note:** The 115 multi-route stop groups are generated through Python data processing, not through a separate OWL class inference. The ontology retains eight classes.
-
-## 8. Output Files
-
-The inference export process generates two CSV files:
-
-| File | Description |
+| Class | Description |
 |---|---|
-| `transfer_stops.csv` | Contains stops inferred as `TransferStop` by HermiT. |
-| `stop_groups.csv` | Contains stop-to-group mappings and aggregated route information for transfer analysis. |
+| `Operator` | Public transportation service operators. |
+| `Route` | Individual bus routes operated by an operator. |
+| `Stop` | An individual physical bus stop with its own Stop ID. |
+| `StopGroup` | A geographical group containing nearby individual stops. |
+| `TransferStop` | A stop classified as a transfer location by the reasoner. |
+| `Area` | Administrative area associated with a stop. |
+| `Fare` | Fare information associated with an operator. |
+| `PassengerType` | Passenger categories used in fare classification. |
 
-These outputs are intended to support integration with the Neo4j graph database.
+## 4. Object Properties
 
-## 9. Project Structure
+| Property | Domain | Range | Description |
+|---|---|---|---|
+| `operatedBy` | Route | Operator | Associates a route with its operator. |
+| `servesStop` | Route | Stop | Connects a route to a stop it serves. |
+| `isServedBy` | Stop | Route | Identifies routes serving a stop. |
+| `partOfGroup` | Stop | StopGroup | Assigns an individual stop to a geographical group. |
+| `hasStop` | StopGroup | Stop | Lists the stops belonging to a group. |
+| `locatedIn` | Stop | Area | Associates a stop with its administrative area. |
+| `hasFare` | Operator | Fare | Associates an operator with fare information. |
+| `forPassengerType` | Fare | PassengerType | Specifies the passenger category for a fare. |
 
-```text
-ontology/
-├── gasrek.owl
-├── README.md
-├── requirements.txt
-│
-├── scripts/
-│   ├── populate.py
-│   └── export_inferred.py
-│
-├── inferred/
-│   ├── transfer_stops.csv
-│   └── stop_groups.csv
-│
-└── images/
-```
+## 5. Stop and StopGroup Modelling
 
-## 10. How to Run
+The ontology distinguishes between an individual stop and its geographical group.
 
-Run the following commands from the project root directory.
+A `Stop` represents one individual physical stop and has a unique Stop ID.
 
-### Install Dependencies
+A `StopGroup` represents a geographical collection of nearby stops that may support walking transfers.
+
+For example, two stops located on opposite sides of a road can have separate Stop IDs while belonging to the same StopGroup.
+
+This model preserves individual stop identities while allowing the system to identify potential transfer locations.
+
+### Current Stop Dataset
+
+| Item | Count |
+|---|---:|
+| Legacy Stop IDs preserved | 832 |
+| Newly separated Stop IDs | 51 |
+| Total individual Stops | 883 |
+| StopGroups | 514 |
+
+The mapping between original Moovit stop identifiers and legacy Stop IDs is stored in:
+
+`data/raw/legacy_stop_id_map.csv`
+
+## 6. TransferStop Classification
+
+The `TransferStop` class is used to identify stops satisfying the ontology's transfer-related classification conditions.
+
+The HermiT reasoner evaluates the ontology axioms and infers class membership.
+
+Current classification snapshot:
+
+| Result | Count |
+|---|---:|
+| Inferred TransferStops | 158 |
+| Multi-route StopGroup candidates | 115 |
+
+A multi-route StopGroup candidate is a geographical group served by multiple routes. It indicates a potential walking-transfer opportunity and does not necessarily represent a formally designated interchange facility.
+
+The exported `stop_groups.csv` is a mapping and aggregation dataset for integration with the graph component. It is not itself an inferred `TransferStopGroup` class export.
+
+## 7. Ontology Directory Structure
+
+| File or Directory | Description |
+|---|---|
+| `gasrek.owl` | Main OWL ontology containing populated individuals and relationships. |
+| `scripts/populate.py` | Reads processed CSV files and populates ontology individuals. |
+| `scripts/export_inferred.py` | Runs HermiT and exports classified results. |
+| `inferred/transfer_stops.csv` | Exported TransferStop classification results. |
+| `inferred/stop_groups.csv` | Stop-to-StopGroup mapping and route aggregation for graph integration. |
+
+## 8. Population and Inference Workflow
+
+Run the following commands from the repository root.
+
+### Step 1 — Generate processed datasets
 
 ```bash
-pip install -r ontology/requirements.txt
+python data/scripts/build_db.py
+python data/scripts/build_times.py
 ```
 
-### Step 1: Populate the Ontology
+### Step 2 — Populate the ontology
 
 ```bash
 python ontology/scripts/populate.py
 ```
 
-This script converts transportation CSV datasets into OWL individuals and relationships.
+The population script reads processed datasets and creates or updates the corresponding OWL individuals and relationships.
 
-### Step 2: Run Reasoning and Export Results
+### Step 3 — Run HermiT and export inferred data
 
 ```bash
 python ontology/scripts/export_inferred.py
 ```
 
-This script loads the populated ontology, executes HermiT reasoning, extracts inferred `TransferStop` individuals, and generates the CSV outputs in `ontology/inferred/`.
+This process:
+1. Loads `gasrek.owl`.
+2. Runs the HermiT reasoner.
+3. Retrieves inferred `TransferStop` individuals.
+4. Generates StopGroup mapping data.
+5. Writes the results into `ontology/inferred/`.
 
-**Requirements:** Python, Owlready2, and Java Runtime Environment.
+Java Runtime Environment is required to execute HermiT.
 
-## 11. Integration
+## 9. Validation
 
-The ontology and inference outputs are used as knowledge sources for the GasRek system. The exported CSV files can be integrated into Neo4j to support transfer point identification and bus route planning.
+The ontology output is checked through automated tests.
 
-The graph importer uses the ontology export files when they are available:
-- `transfer_stops.csv` supplies the `TransferStop` label for stop nodes.
-- `stop_groups.csv` supplies StopGroup membership and aggregated route information for walking-transfer candidates.
-
-If the ontology export files are not available, the graph importer can use the processed StopGroup dataset as a fallback. The active source can be checked through the backend `GET /health` endpoint using the `transfer_source` field.
-
-## 12. Validation
-
-The ontology export results are validated against the processed transportation datasets.
-
-The validation checks include:
-
-- Every exported `TransferStop` exists in `data/processed/stops.csv`.
-- Every exported `TransferStop` is served by at least two different routes in `data/processed/route_stops.csv`.
-- The exported route IDs and route counts match the source route-stop relationships.
-- Every source stop has exactly one corresponding StopGroup mapping.
-- StopGroup IDs match the source `group_id` values.
-- Aggregated group routes match the routes serving all member stops.
-- Multi-route group flags match the number of distinct routes serving each group.
-
-### Current validation snapshot
-
-| Validation item | Result |
-|---|---:|
-| TransferStop individuals | 158 |
-| StopGroup mappings | 832 |
-| Unique StopGroups | 514 |
-| Multi-route StopGroup candidates | 115 |
-| Duplicate stop IDs in exports | 0 |
-| Missing stop-to-group mappings | 0 |
-
-Automated validation is implemented in:
-
-`tests/ontology/test_ontology_outputs.py`
-
-Run the tests from the repository root:
+Run:
 
 ```bash
 python -m pytest tests/ontology -q
 ```
 
-These tests validate the exported CSV files against the source datasets. They do not replace the HermiT reasoning process or live Neo4j integration testing.
+The current ontology validation snapshot reports:
+
+| Validation | Result |
+|---|---:|
+| Ontology tests | 3 passed |
+| Source Stops | 883 |
+| Exported Stop mappings | 883 |
+| Duplicate exported Stop IDs | 0 |
+| Stop name mismatches | 0 |
+| StopGroup count | 514 |
+| HermiT inferred TransferStops | 158 |
+
+These results represent the validated local dataset snapshot.
+
+## 10. Integration with the Graph Component
+
+The ontology exports two datasets for downstream integration:
+
+- `transfer_stops.csv`
+- `stop_groups.csv`
+
+The graph component can use individual Stop IDs, geographical StopGroup relationships, route coverage, and inferred transfer classifications.
+
+Following the separation of 51 stop identities, graph integration must use the updated dataset containing 883 individual Stops.
+
+The graph dataset and its automated tests must be synchronized with the updated Stop count and identifiers before the integrated system can be considered fully validated.
+
+## 11. Limitations
+
+- TransferStop classification depends on the ontology axioms and available route relationships.
+- A multi-route StopGroup is a potential transfer location, not necessarily an officially designated interchange.
+- Walking distance and pedestrian accessibility require additional geographical validation.
+- The ontology represents a dataset snapshot and does not provide real-time vehicle positions.
+- The exported mapping files must be regenerated whenever the processed stop or route relationships change.
