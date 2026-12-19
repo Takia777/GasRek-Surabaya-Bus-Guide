@@ -1,165 +1,262 @@
 # Data
 
-Route, stop, timetable and fare data for the 3 operators of GasRek!: **Suroboyo Bus**, **Wira Wiri Suroboyo** and **Trans Semanggi Suroboyo**, covering the whole of Surabaya. Snapshot taken on **21 November 2026**.
+This directory contains route, stop, timetable, and fare datasets for the three public transportation operators in Surabaya: **Suroboyo Bus**, **Wira Wiri Suroboyo**, and **Trans Semanggi Suroboyo**. The dataset snapshot is dated **21 November 2026**.
 
-## At a glance
+## 1. Dataset Overview
 
 | Item | Count |
-| --- | --- |
+|---|---:|
 | Operators | 3 |
-| Routes | 16 (Suroboyo Bus 4, Wira Wiri 11, Trans Semanggi 1) |
-| Route directions | 32 (every route has both directions) |
-| Stops | 832, all with coordinates |
-| Stop visits along routes (`route_stops.csv`) | 1,201 |
-| Stop groups (stops at one location) | 514 |
-| Stop groups served by 2 or more routes | 115 |
-| Scheduled trips (`trips.csv`) | 1,870 |
-| Stop times, one per trip and stop (`stop_times.csv`) | 72,756 |
-| Kecamatan covered | 29 of Surabaya's 31 (no stops in Semampir and Kenjeran), plus Terminal Purabaya in Waru, Sidoarjo |
+| Routes | 16 |
+| Route directions | 32 |
+| Individual stops | 883 |
+| Legacy Stop IDs preserved | 832 |
+| Newly separated Stop IDs | 51 |
+| Stop visits in `route_stops.csv` | 1,201 |
+| StopGroups | 514 |
+| Multi-route StopGroup candidates | 115 |
+| Scheduled trips | 1,870 |
+| Stop-time records | 72,756 |
+| Kecamatan covered | 29 of 31 in Surabaya, plus Terminal Purabaya in Waru, Sidoarjo |
+
+### Routes by Operator
 
 | Operator | Routes |
-| --- | --- |
+|---|---|
 | Suroboyo Bus | R1, R4, R5, SBT |
 | Wira Wiri Suroboyo | FD2, FD3, FD4, FD5, FD6, FD7, FD8, FD9, FD10, FD11, FD12 |
 | Trans Semanggi Suroboyo | R2 (also known as K2L) |
 
-## Sources
+## 2. Stop Identity and StopGroup
+
+The dataset distinguishes between an individual stop and a geographical stop group.
+
+- **Stop ID (`stop_id`)** identifies one individual bus stop.
+- **StopGroup ID (`group_id`)** identifies a geographical group of nearby stops that can be considered a potential walking-transfer location.
+
+Stops with different identities, such as opposite sides of a road (A/B), retain separate Stop IDs even when they belong to the same StopGroup.
+
+The dataset revision separated 51 previously merged stop identities while preserving all 832 legacy Stop IDs and their original identities.
+
+| Component | Previous | Current |
+|---|---:|---:|
+| Individual Stops | 832 | 883 |
+| StopGroups | 514 | 514 |
+| Newly separated Stops | 0 | 51 |
+
+The original Moovit identifiers are retained in the `moovit_stop_ids` field. The mapping between original Moovit IDs and legacy Stop IDs is documented in `raw/legacy_stop_id_map.csv`.
+
+This mapping helps preserve existing references when the stop dataset is regenerated.
+
+### StopGroup Rules
+
+Nearby stops may belong to the same StopGroup when they satisfy the geographical grouping criteria implemented in `scripts/build_db.py`.
+
+A StopGroup can contain multiple individual stops. Its membership is recorded in `processed/stop_groups.csv`.
+
+A group served by multiple routes is a candidate for walking transfer. The current dataset contains 115 multi-route StopGroup candidates.
+
+## 3. Data Sources
 
 | Data | Source |
-| --- | --- |
-| Routes, stop order, both directions, stop coordinates, timetable of every trip at every stop | Moovit, Surabaya (metro 4524), agencies Suroboyo Bus, Feeder Wira Wiri Suroboyo, Trans Semanggi Suroboyo |
-| Kecamatan of each stop | OpenStreetMap administrative boundaries (admin level 6), point-in-polygon |
-| Fares and transfer rule | News sources listed in [`raw/fares.md`](raw/fares.md) |
-| Route status (K3L replaced, K2L = R2) | detikJatim and Wikipedia, see `excluded_routes.csv` |
+|---|---|
+| Routes, directions, stop order, stop coordinates, and timetables | Moovit, Surabaya (metro 4524) |
+| Kecamatan of each stop | OpenStreetMap administrative boundaries (administrative level 6) |
+| Fare information | Sources listed in `raw/fares.md` |
+| Route status and exclusions | Sources documented in `processed/excluded_routes.csv` |
 
-## Folders
+## 4. Directory Structure
 
-| Folder | Content |
-| --- | --- |
-| `raw/moovit/` | Data exactly as taken from Moovit (stops, coordinates, schedules, kecamatan) and trip durations |
-| `raw/fares.md` | Fare rules with sources |
-| `scripts/build_db.py`, `scripts/build_times.py` | Rebuild `processed/` from `raw/`. Run from the repository root: `python data/scripts/build_db.py`, then `python data/scripts/build_times.py` |
-| `processed/` | Clean data used by the ontology and the graph |
+| Directory/File | Description |
+|---|---|
+| `raw/moovit/` | Original Moovit route, stop, coordinate, timetable, and duration data |
+| `raw/fares.md` | Fare information and references |
+| `raw/legacy_stop_id_map.csv` | Mapping of 886 raw Moovit IDs to 832 legacy Stop IDs and StopGroups |
+| `scripts/build_db.py` | Builds the processed route, stop, and StopGroup datasets |
+| `scripts/build_times.py` | Builds trip and stop-time datasets |
+| `processed/` | Clean datasets used by the ontology and graph components |
 
-## Files in `processed/`
+## 5. Processed Files
 
 ### `operators.csv`
 
 | Column | Description |
-| --- | --- |
-| `operator_id` | `SB`, `WW`, `TSS` |
+|---|---|
+| `operator_id` | Operator code: `SB`, `WW`, or `TSS` |
 | `name` | Operator name |
 
-### `routes.csv` (one row per route)
+### `routes.csv`
+
+One row per route.
 
 | Column | Description |
-| --- | --- |
-| `route_id` | Route code, e.g. `FD11` |
-| `operator_id` | From `operators.csv` |
+|---|---|
+| `route_id` | Route identifier |
+| `operator_id` | Operator reference |
 | `name` | Route name |
-| `first_departure`, `last_departure` | Earliest and latest weekday departure over both directions (`HH:MM`) |
-| `headway_min` | Average weekday headway over both directions |
+| `first_departure`, `last_departure` | Earliest and latest departure |
+| `headway_min` | Average headway in minutes |
 | `trip_duration_min` | Average one-way trip duration |
-| `source`, `retrieved_on`, `source_url` | Where and when the data was taken |
-| `notes` | Anything unusual about the route |
+| `source`, `retrieved_on`, `source_url` | Data source and retrieval date |
+| `notes` | Additional route information |
 
-### `schedules.csv` (one row per route, direction and day type)
+### `schedules.csv`
+
+One row per route, direction, and day type.
 
 | Column | Description |
-| --- | --- |
-| `route_id` | From `routes.csv` |
+|---|---|
+| `route_id` | Route identifier |
 | `direction` | `outbound` or `inbound` |
-| `headsign` | Destination shown for this direction |
-| `day_type` | `weekday`, `saturday`, `sunday` |
-| `first_departure`, `last_departure` | `HH:MM` |
-| `headway_min` | Minutes between buses; a range on Moovit (e.g. 128–136) is stored as its average |
-| `trip_duration_min` | Trip duration from Moovit |
-| `distance_km` | Estimated length of this direction |
+| `headsign` | Direction destination |
+| `day_type` | `weekday`, `saturday`, or `sunday` |
+| `first_departure`, `last_departure` | Departure time range |
+| `headway_min` | Average interval between buses |
+| `trip_duration_min` | Scheduled journey duration |
+| `distance_km` | Estimated route distance |
 | `stop_count` | Number of stops |
-| `trip_count` | Number of trips that day |
+| `trip_count` | Number of scheduled trips |
 
-### `trips.csv` (one row per scheduled trip)
+### `trips.csv`
+
+One row per scheduled trip.
 
 | Column | Description |
-| --- | --- |
-| `trip_id` | e.g. `FD7-O-DAI-012` = FD7, outbound, daily timetable, 12th trip |
+|---|---|
+| `trip_id` | Unique trip identifier |
 | `route_id`, `direction` | Route and direction |
-| `service` | Days the trip runs: `daily`, or for SBT `weekday`, `weekend`, `saturday`, `sunday` |
-| `departure_time`, `arrival_time` | At the first and last stop |
-| `duration_min`, `stop_count` | Trip length |
+| `service` | Operating day category |
+| `departure_time`, `arrival_time` | First-stop and last-stop time |
+| `duration_min`, `stop_count` | Trip duration and number of stops |
 
-### `stop_times.csv` (one row per trip and stop)
+Trip IDs are unique across services. For example, SBT weekday and weekend trips use different identifiers.
+
+### `stop_times.csv`
+
+One row per trip and stop.
 
 | Column | Description |
-| --- | --- |
-| `trip_id`, `route_id`, `direction`, `service` | Trip |
-| `seq`, `stop_id`, `stop_name` | Stop and its position on the route |
-| `time` | Time the bus is at this stop (`HH:MM`) |
-| `is_estimated` | `0` = from the Moovit timetable; `1` = calculated (see below) |
+|---|---|
+| `trip_id` | Trip reference |
+| `route_id`, `direction`, `service` | Route, direction, and service |
+| `seq` | Stop sequence |
+| `stop_id`, `stop_name` | Individual stop reference and name |
+| `time` | Scheduled arrival time |
+| `is_estimated` | `0` = sourced time; `1` = estimated time |
 
 ### `stops.csv`
 
 | Column | Description |
-| --- | --- |
-| `stop_id` | Unique ID, `STP0001` … |
-| `name` | Stop name as shown to users (typos and abbreviations fixed, e.g. `Teminal` → `Terminal`, `Its` → `ITS`) |
-| `aliases` | Other names for the same stop, separated by `;` |
-| `group_id` | Stop group from `stop_groups.csv` |
-| `lat`, `lon` | Coordinates (WGS84) |
+|---|---|
+| `stop_id` | Unique Stop ID, e.g. `STP0001` |
+| `name` | Standardized stop name |
+| `aliases` | Alternative names |
+| `group_id` | StopGroup reference |
+| `lat`, `lon` | WGS84 coordinates |
 | `area` | Kecamatan |
-| `coord_status` | `ok` = one Moovit point; `averaged` = several Moovit points for the same stop, averaged |
-| `moovit_stop_ids` | Original Moovit stop IDs |
-| `routes` | Routes that stop here |
+| `coord_status` | Coordinate status |
+| `moovit_stop_ids` | Original Moovit stop identifiers |
+| `routes` | Routes serving the stop |
 
 ### `route_stops.csv`
 
 | Column | Description |
-| --- | --- |
+|---|---|
 | `route_id`, `direction` | Route and direction |
-| `seq` | Order of the stop, starting at 1 |
-| `stop_id`, `stop_name` | Stop |
-| `distance_from_prev_km` | Estimated road distance from the previous stop |
-| `travel_min_from_prev` | Estimated travel time from the previous stop |
+| `seq` | Stop order |
+| `stop_id`, `stop_name` | Stop reference |
+| `distance_from_prev_km` | Estimated distance from previous stop |
+| `travel_min_from_prev` | Estimated travel time from previous stop |
 
 ### `stop_groups.csv`
 
 | Column | Description |
-| --- | --- |
-| `group_id` | `GRP0001` … |
-| `name` | Short name of the group |
-| `lat`, `lon` | Average of the stops in the group |
-| `stop_count`, `diameter_m` | Number of stops and largest distance between two of them |
-| `stop_ids` | Stops in the group |
+|---|---|
+| `group_id` | Unique StopGroup identifier |
+| `name` | Group name |
+| `lat`, `lon` | Group coordinates |
+| `stop_count`, `diameter_m` | Number of stops and group diameter |
+| `stop_ids` | Member Stop IDs |
 | `routes`, `route_count` | Routes serving the group |
 
 ### `fares.csv`
 
 | Column | Description |
-| --- | --- |
-| `operator_id` | From `operators.csv` |
-| `passenger_type` | `general`, `student`, `elderly`, `child`, `disabled`, `veteran` |
-| `label` | Name in Indonesian |
-| `amount` | Rupiah |
-| `transfer_window_min` | Minutes in which a transfer needs no new payment |
-| `conditions` | Requirement, e.g. minimum age |
-| `source` | Where the rule came from |
+|---|---|
+| `operator_id` | Operator reference |
+| `passenger_type` | Passenger category |
+| `label` | Passenger category label |
+| `amount` | Fare in Indonesian rupiah |
+| `transfer_window_min` | Transfer validity period |
+| `conditions` | Fare conditions |
+| `source` | Information source |
 
 ### `excluded_routes.csv`
 
-Routes shown on Moovit but left out, with the reason: **K3L** (replaced by FD12) and **K2L** (same corridor as R2).
+Contains routes excluded from the active dataset and the reason for exclusion, including K3L and K2L.
 
-## How the data was processed
+## 6. Data Processing Pipeline
 
-1. **Stops.** Every Moovit stop is kept. Stops with the same name within 60 m, or any two stops within 15 m, are treated as one stop; their coordinates are **averaged** and the other names kept as aliases (54 stops).
-2. **Stop groups.** Stops within 100 m of each other, or within 250 m with the same base name (e.g. `Halte ITS` and `Bundaran ITS`, both sides of a road), form one group, with no group wider than 250 m. Groups are where passengers can change buses on foot. Which groups count as **transfer stops** is decided by the ontology, not here.
-3. **Distances.** Straight-line distance between consecutive stops × 1.3 to approximate road distance.
-4. **Timetables.** Every trip's time at every stop comes from Moovit's schedule tables. `schedules.csv` (hours, headway, duration, trip count) and `routes.csv` are computed from these trips.
-5. **Travel times.** `travel_min_from_prev` in `route_stops.csv` is the average over all trips.
-6. **Gaps in the timetable.** Two directions miss some stops in Moovit's table: FD4 towards Kota Lama (29 of 43 stops, after Terminal Intermoda Joyoboyo) and R5 towards Terminal Benowo (4 of 41 stops, the loop at Terminal Benowo). Their times are calculated from the trip's own speed and the distance, and marked `is_estimated = 1`.
+Run commands from the repository root.
 
-## Known limitations
+```bash
+python data/scripts/build_db.py
+python data/scripts/build_times.py
+```
 
-- Timetables are the planned schedule; real buses can be early or late. Times at 33 stop positions (FD4 to Kota Lama, R5 loop at Benowo) are calculated.
-- Fares come from news sources and a journal article; promotional fares are not modelled.
-- R5 (Terminal Benowo – Tunjungan) is listed under Suroboyo Bus on Moovit; some sources call it Wira Wiri FD01. It is kept once, as R5.
-- FD3's weekend extension to Gunung Anyar Mangrove Park is reported in the news but not on Moovit, so it is not included.
+The first script generates operators, routes, stops, StopGroups, route-stop relationships, schedules, and fares.
+
+The second script generates scheduled trips and stop-time records.
+
+The legacy mapping file `raw/legacy_stop_id_map.csv` is required by the revised stop-building process to preserve existing Stop IDs and StopGroup IDs.
+
+The mapping-generation utility `scripts/create_legacy_stop_map.py` is intended for controlled maintenance using the legacy baseline. It should not be regenerated without the corresponding baseline dataset.
+
+### Processing Rules
+
+1. Raw Moovit stops are identified using their original source IDs.
+2. Stops with distinct identities are retained as individual Stop records.
+3. Duplicate source records representing the same stop identity may be merged.
+4. Stop IDs are allocated using legacy identity mapping rather than alphabetical order alone.
+5. StopGroups are generated using geographical proximity and the grouping rules in `build_db.py`.
+6. Consecutive-stop distances are calculated using straight-line distance multiplied by a road-distance factor of 1.3.
+7. Timetable data is processed into individual trips and stop-time records.
+8. Missing timetable positions are estimated and marked with `is_estimated = 1`.
+
+## 7. Validation
+
+The processed dataset is checked for:
+
+- Unique Stop IDs.
+- Preserved legacy Stop identities.
+- Valid StopGroup references.
+- Valid route-stop references.
+- Consistent stop names between master stops and route-stop records.
+- Unique trip IDs across services.
+- Complete trip-to-stop-time references.
+- Consistent schedule and timetable structure.
+- StopGroup diameter within the configured maximum.
+
+The current dataset validation snapshot includes:
+
+| Validation | Result |
+|---|---:|
+| Stops | 883 |
+| Legacy Stop IDs preserved | 832 |
+| Newly separated Stop IDs | 51 |
+| StopGroups | 514 |
+| Route-stop visits | 1,201 |
+| Scheduled trips | 1,870 |
+| Stop-time records | 72,756 |
+| Duplicate Stop IDs | 0 |
+| Missing StopGroup mappings | 0 |
+| Route-stop name mismatches | 0 |
+
+## 8. Known Limitations
+
+- Timetables represent planned schedules, not real-time vehicle positions.
+- Some stop times are estimated where source timetable positions are missing.
+- Distances are approximated using a road-distance factor.
+- Fare information is based on published sources and may not reflect temporary promotions.
+- R5 is listed under Suroboyo Bus by Moovit, although some sources refer to it as Wira Wiri FD01.
+- The reported FD3 weekend extension to Gunung Anyar Mangrove Park is not included because it is absent from the Moovit dataset.
