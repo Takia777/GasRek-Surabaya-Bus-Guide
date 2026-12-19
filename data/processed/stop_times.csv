@@ -11977,592 +11977,592 @@ R5-I-DAI-073,R5,inbound,daily,20,STP0511,Sindoro,20:33,0
 R5-I-DAI-073,R5,inbound,daily,21,STP0138,SMPN 3,20:34,0
 R5-I-DAI-073,R5,inbound,daily,22,STP0118,Halte Siola,20:35,0
 R5-I-DAI-073,R5,inbound,daily,23,STP0120,Halte Tunjungan,20:35,0
-SBT-O-WEE-001,SBT,outbound,weekday,1,STP0028,Pirngadi,07:15,0
-SBT-O-WEE-001,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,07:15,0
-SBT-O-WEE-001,SBT,outbound,weekday,3,STP0118,Halte Siola,07:17,0
-SBT-O-WEE-001,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,07:18,0
-SBT-O-WEE-001,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,07:19,0
-SBT-O-WEE-001,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,07:21,0
-SBT-O-WEE-001,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,07:22,0
-SBT-O-WEE-001,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,07:23,0
-SBT-O-WEE-001,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,07:25,0
-SBT-O-WEE-001,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,07:26,0
-SBT-O-WEE-001,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,07:28,0
-SBT-O-WEE-001,SBT,outbound,weekday,12,STP0767,Darmo,07:30,0
-SBT-O-WEE-001,SBT,outbound,weekday,13,STP0795,Marmoyo,07:32,0
-SBT-O-WEE-001,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,07:33,0
-SBT-O-WEE-001,SBT,outbound,weekday,15,STP0782,Halte RSAL,07:35,0
-SBT-O-WEE-001,SBT,outbound,weekday,16,STP0744,Halte Margorejo,07:37,0
-SBT-O-WEE-001,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,07:39,0
-SBT-O-WEE-001,SBT,outbound,weekday,18,STP0745,Halte UINSA,07:40,0
-SBT-O-WEE-001,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,07:43,0
-SBT-O-WEE-001,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,07:45,0
-SBT-O-WEE-001,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,07:47,0
-SBT-O-WEE-001,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,07:50,0
-SBT-O-WEE-002,SBT,outbound,weekday,1,STP0028,Pirngadi,09:30,0
-SBT-O-WEE-002,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,09:30,0
-SBT-O-WEE-002,SBT,outbound,weekday,3,STP0118,Halte Siola,09:32,0
-SBT-O-WEE-002,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,09:33,0
-SBT-O-WEE-002,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,09:34,0
-SBT-O-WEE-002,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,09:36,0
-SBT-O-WEE-002,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,09:37,0
-SBT-O-WEE-002,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,09:38,0
-SBT-O-WEE-002,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,09:40,0
-SBT-O-WEE-002,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,09:41,0
-SBT-O-WEE-002,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,09:43,0
-SBT-O-WEE-002,SBT,outbound,weekday,12,STP0767,Darmo,09:45,0
-SBT-O-WEE-002,SBT,outbound,weekday,13,STP0795,Marmoyo,09:47,0
-SBT-O-WEE-002,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,09:48,0
-SBT-O-WEE-002,SBT,outbound,weekday,15,STP0782,Halte RSAL,09:50,0
-SBT-O-WEE-002,SBT,outbound,weekday,16,STP0744,Halte Margorejo,09:52,0
-SBT-O-WEE-002,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,09:54,0
-SBT-O-WEE-002,SBT,outbound,weekday,18,STP0745,Halte UINSA,09:55,0
-SBT-O-WEE-002,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,09:58,0
-SBT-O-WEE-002,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,10:00,0
-SBT-O-WEE-002,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,10:02,0
-SBT-O-WEE-002,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,10:04,0
-SBT-O-WEE-003,SBT,outbound,weekday,1,STP0028,Pirngadi,11:45,0
-SBT-O-WEE-003,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,11:45,0
-SBT-O-WEE-003,SBT,outbound,weekday,3,STP0118,Halte Siola,11:47,0
-SBT-O-WEE-003,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,11:47,0
-SBT-O-WEE-003,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,11:49,0
-SBT-O-WEE-003,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,11:50,0
-SBT-O-WEE-003,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,11:50,0
-SBT-O-WEE-003,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,11:51,0
-SBT-O-WEE-003,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,11:53,0
-SBT-O-WEE-003,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,11:54,0
-SBT-O-WEE-003,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,11:56,0
-SBT-O-WEE-003,SBT,outbound,weekday,12,STP0767,Darmo,11:57,0
-SBT-O-WEE-003,SBT,outbound,weekday,13,STP0795,Marmoyo,11:59,0
-SBT-O-WEE-003,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,12:00,0
-SBT-O-WEE-003,SBT,outbound,weekday,15,STP0782,Halte RSAL,12:02,0
-SBT-O-WEE-003,SBT,outbound,weekday,16,STP0744,Halte Margorejo,12:03,0
-SBT-O-WEE-003,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,12:05,0
-SBT-O-WEE-003,SBT,outbound,weekday,18,STP0745,Halte UINSA,12:06,0
-SBT-O-WEE-003,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,12:08,0
-SBT-O-WEE-003,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,12:10,0
-SBT-O-WEE-003,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,12:12,0
-SBT-O-WEE-003,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,12:14,0
-SBT-O-WEE-004,SBT,outbound,weekday,1,STP0028,Pirngadi,13:51,0
-SBT-O-WEE-004,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,13:51,0
-SBT-O-WEE-004,SBT,outbound,weekday,3,STP0118,Halte Siola,13:53,0
-SBT-O-WEE-004,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,13:53,0
-SBT-O-WEE-004,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,13:55,0
-SBT-O-WEE-004,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,13:56,0
-SBT-O-WEE-004,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,13:56,0
-SBT-O-WEE-004,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,13:57,0
-SBT-O-WEE-004,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,13:59,0
-SBT-O-WEE-004,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,14:00,0
-SBT-O-WEE-004,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,14:02,0
-SBT-O-WEE-004,SBT,outbound,weekday,12,STP0767,Darmo,14:03,0
-SBT-O-WEE-004,SBT,outbound,weekday,13,STP0795,Marmoyo,14:05,0
-SBT-O-WEE-004,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,14:06,0
-SBT-O-WEE-004,SBT,outbound,weekday,15,STP0782,Halte RSAL,14:08,0
-SBT-O-WEE-004,SBT,outbound,weekday,16,STP0744,Halte Margorejo,14:09,0
-SBT-O-WEE-004,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,14:11,0
-SBT-O-WEE-004,SBT,outbound,weekday,18,STP0745,Halte UINSA,14:12,0
-SBT-O-WEE-004,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,14:14,0
-SBT-O-WEE-004,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,14:16,0
-SBT-O-WEE-004,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,14:18,0
-SBT-O-WEE-004,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,14:20,0
-SBT-O-WEE-005,SBT,outbound,weekday,1,STP0028,Pirngadi,16:03,0
-SBT-O-WEE-005,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,16:03,0
-SBT-O-WEE-005,SBT,outbound,weekday,3,STP0118,Halte Siola,16:05,0
-SBT-O-WEE-005,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,16:06,0
-SBT-O-WEE-005,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,16:07,0
-SBT-O-WEE-005,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,16:09,0
-SBT-O-WEE-005,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,16:10,0
-SBT-O-WEE-005,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,16:11,0
-SBT-O-WEE-005,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,16:13,0
-SBT-O-WEE-005,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,16:14,0
-SBT-O-WEE-005,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,16:16,0
-SBT-O-WEE-005,SBT,outbound,weekday,12,STP0767,Darmo,16:18,0
-SBT-O-WEE-005,SBT,outbound,weekday,13,STP0795,Marmoyo,16:20,0
-SBT-O-WEE-005,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,16:21,0
-SBT-O-WEE-005,SBT,outbound,weekday,15,STP0782,Halte RSAL,16:23,0
-SBT-O-WEE-005,SBT,outbound,weekday,16,STP0744,Halte Margorejo,16:25,0
-SBT-O-WEE-005,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,16:27,0
-SBT-O-WEE-005,SBT,outbound,weekday,18,STP0745,Halte UINSA,16:28,0
-SBT-O-WEE-005,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,16:31,0
-SBT-O-WEE-005,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,16:33,0
-SBT-O-WEE-005,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,16:35,0
-SBT-O-WEE-005,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,16:38,0
-SBT-O-WEE-006,SBT,outbound,weekday,1,STP0028,Pirngadi,18:20,0
-SBT-O-WEE-006,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,18:20,0
-SBT-O-WEE-006,SBT,outbound,weekday,3,STP0118,Halte Siola,18:22,0
-SBT-O-WEE-006,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,18:23,0
-SBT-O-WEE-006,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,18:24,0
-SBT-O-WEE-006,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,18:26,0
-SBT-O-WEE-006,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,18:27,0
-SBT-O-WEE-006,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,18:28,0
-SBT-O-WEE-006,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,18:30,0
-SBT-O-WEE-006,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,18:31,0
-SBT-O-WEE-006,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,18:33,0
-SBT-O-WEE-006,SBT,outbound,weekday,12,STP0767,Darmo,18:35,0
-SBT-O-WEE-006,SBT,outbound,weekday,13,STP0795,Marmoyo,18:37,0
-SBT-O-WEE-006,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,18:38,0
-SBT-O-WEE-006,SBT,outbound,weekday,15,STP0782,Halte RSAL,18:40,0
-SBT-O-WEE-006,SBT,outbound,weekday,16,STP0744,Halte Margorejo,18:42,0
-SBT-O-WEE-006,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,18:44,0
-SBT-O-WEE-006,SBT,outbound,weekday,18,STP0745,Halte UINSA,18:45,0
-SBT-O-WEE-006,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,18:48,0
-SBT-O-WEE-006,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,18:50,0
-SBT-O-WEE-006,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,18:52,0
-SBT-O-WEE-006,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,18:55,0
-SBT-O-WEE-001,SBT,outbound,weekend,1,STP0028,Pirngadi,07:15,0
-SBT-O-WEE-001,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,07:15,0
-SBT-O-WEE-001,SBT,outbound,weekend,3,STP0118,Halte Siola,07:17,0
-SBT-O-WEE-001,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,07:18,0
-SBT-O-WEE-001,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,07:19,0
-SBT-O-WEE-001,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,07:21,0
-SBT-O-WEE-001,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,07:22,0
-SBT-O-WEE-001,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,07:23,0
-SBT-O-WEE-001,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,07:25,0
-SBT-O-WEE-001,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,07:26,0
-SBT-O-WEE-001,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,07:28,0
-SBT-O-WEE-001,SBT,outbound,weekend,12,STP0767,Darmo,07:30,0
-SBT-O-WEE-001,SBT,outbound,weekend,13,STP0795,Marmoyo,07:32,0
-SBT-O-WEE-001,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,07:33,0
-SBT-O-WEE-001,SBT,outbound,weekend,15,STP0782,Halte RSAL,07:35,0
-SBT-O-WEE-001,SBT,outbound,weekend,16,STP0744,Halte Margorejo,07:37,0
-SBT-O-WEE-001,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,07:39,0
-SBT-O-WEE-001,SBT,outbound,weekend,18,STP0745,Halte UINSA,07:40,0
-SBT-O-WEE-001,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,07:43,0
-SBT-O-WEE-001,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,07:45,0
-SBT-O-WEE-001,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,07:47,0
-SBT-O-WEE-001,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,07:50,0
-SBT-O-WEE-002,SBT,outbound,weekend,1,STP0028,Pirngadi,08:29,0
-SBT-O-WEE-002,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,08:29,0
-SBT-O-WEE-002,SBT,outbound,weekend,3,STP0118,Halte Siola,08:31,0
-SBT-O-WEE-002,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,08:32,0
-SBT-O-WEE-002,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,08:33,0
-SBT-O-WEE-002,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,08:35,0
-SBT-O-WEE-002,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,08:36,0
-SBT-O-WEE-002,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,08:37,0
-SBT-O-WEE-002,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,08:39,0
-SBT-O-WEE-002,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,08:40,0
-SBT-O-WEE-002,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,08:42,0
-SBT-O-WEE-002,SBT,outbound,weekend,12,STP0767,Darmo,08:44,0
-SBT-O-WEE-002,SBT,outbound,weekend,13,STP0795,Marmoyo,08:46,0
-SBT-O-WEE-002,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,08:47,0
-SBT-O-WEE-002,SBT,outbound,weekend,15,STP0782,Halte RSAL,08:49,0
-SBT-O-WEE-002,SBT,outbound,weekend,16,STP0744,Halte Margorejo,08:51,0
-SBT-O-WEE-002,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,08:53,0
-SBT-O-WEE-002,SBT,outbound,weekend,18,STP0745,Halte UINSA,08:54,0
-SBT-O-WEE-002,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,08:57,0
-SBT-O-WEE-002,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,08:59,0
-SBT-O-WEE-002,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,09:01,0
-SBT-O-WEE-002,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,09:04,0
-SBT-O-WEE-003,SBT,outbound,weekend,1,STP0028,Pirngadi,09:30,0
-SBT-O-WEE-003,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,09:30,0
-SBT-O-WEE-003,SBT,outbound,weekend,3,STP0118,Halte Siola,09:32,0
-SBT-O-WEE-003,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,09:33,0
-SBT-O-WEE-003,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,09:34,0
-SBT-O-WEE-003,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,09:36,0
-SBT-O-WEE-003,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,09:37,0
-SBT-O-WEE-003,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,09:38,0
-SBT-O-WEE-003,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,09:40,0
-SBT-O-WEE-003,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,09:41,0
-SBT-O-WEE-003,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,09:43,0
-SBT-O-WEE-003,SBT,outbound,weekend,12,STP0767,Darmo,09:45,0
-SBT-O-WEE-003,SBT,outbound,weekend,13,STP0795,Marmoyo,09:47,0
-SBT-O-WEE-003,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,09:48,0
-SBT-O-WEE-003,SBT,outbound,weekend,15,STP0782,Halte RSAL,09:50,0
-SBT-O-WEE-003,SBT,outbound,weekend,16,STP0744,Halte Margorejo,09:52,0
-SBT-O-WEE-003,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,09:54,0
-SBT-O-WEE-003,SBT,outbound,weekend,18,STP0745,Halte UINSA,09:55,0
-SBT-O-WEE-003,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,09:58,0
-SBT-O-WEE-003,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,10:00,0
-SBT-O-WEE-003,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,10:02,0
-SBT-O-WEE-003,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,10:04,0
-SBT-O-WEE-004,SBT,outbound,weekend,1,STP0028,Pirngadi,10:43,0
-SBT-O-WEE-004,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,10:43,0
-SBT-O-WEE-004,SBT,outbound,weekend,3,STP0118,Halte Siola,10:45,0
-SBT-O-WEE-004,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,10:45,0
-SBT-O-WEE-004,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,10:47,0
-SBT-O-WEE-004,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,10:48,0
-SBT-O-WEE-004,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,10:48,0
-SBT-O-WEE-004,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,10:49,0
-SBT-O-WEE-004,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,10:51,0
-SBT-O-WEE-004,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,10:52,0
-SBT-O-WEE-004,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,10:54,0
-SBT-O-WEE-004,SBT,outbound,weekend,12,STP0767,Darmo,10:55,0
-SBT-O-WEE-004,SBT,outbound,weekend,13,STP0795,Marmoyo,10:57,0
-SBT-O-WEE-004,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,10:58,0
-SBT-O-WEE-004,SBT,outbound,weekend,15,STP0782,Halte RSAL,11:00,0
-SBT-O-WEE-004,SBT,outbound,weekend,16,STP0744,Halte Margorejo,11:01,0
-SBT-O-WEE-004,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,11:03,0
-SBT-O-WEE-004,SBT,outbound,weekend,18,STP0745,Halte UINSA,11:04,0
-SBT-O-WEE-004,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,11:06,0
-SBT-O-WEE-004,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,11:08,0
-SBT-O-WEE-004,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,11:10,0
-SBT-O-WEE-004,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,11:12,0
-SBT-O-WEE-005,SBT,outbound,weekend,1,STP0028,Pirngadi,11:45,0
-SBT-O-WEE-005,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,11:45,0
-SBT-O-WEE-005,SBT,outbound,weekend,3,STP0118,Halte Siola,11:47,0
-SBT-O-WEE-005,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,11:47,0
-SBT-O-WEE-005,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,11:49,0
-SBT-O-WEE-005,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,11:50,0
-SBT-O-WEE-005,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,11:50,0
-SBT-O-WEE-005,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,11:51,0
-SBT-O-WEE-005,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,11:53,0
-SBT-O-WEE-005,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,11:54,0
-SBT-O-WEE-005,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,11:56,0
-SBT-O-WEE-005,SBT,outbound,weekend,12,STP0767,Darmo,11:57,0
-SBT-O-WEE-005,SBT,outbound,weekend,13,STP0795,Marmoyo,11:59,0
-SBT-O-WEE-005,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,12:00,0
-SBT-O-WEE-005,SBT,outbound,weekend,15,STP0782,Halte RSAL,12:02,0
-SBT-O-WEE-005,SBT,outbound,weekend,16,STP0744,Halte Margorejo,12:03,0
-SBT-O-WEE-005,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,12:05,0
-SBT-O-WEE-005,SBT,outbound,weekend,18,STP0745,Halte UINSA,12:06,0
-SBT-O-WEE-005,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,12:08,0
-SBT-O-WEE-005,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,12:10,0
-SBT-O-WEE-005,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,12:12,0
-SBT-O-WEE-005,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,12:14,0
-SBT-O-WEE-006,SBT,outbound,weekend,1,STP0028,Pirngadi,12:55,0
-SBT-O-WEE-006,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,12:55,0
-SBT-O-WEE-006,SBT,outbound,weekend,3,STP0118,Halte Siola,12:57,0
-SBT-O-WEE-006,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,12:57,0
-SBT-O-WEE-006,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,12:59,0
-SBT-O-WEE-006,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,13:00,0
-SBT-O-WEE-006,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,13:00,0
-SBT-O-WEE-006,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,13:01,0
-SBT-O-WEE-006,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,13:03,0
-SBT-O-WEE-006,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,13:04,0
-SBT-O-WEE-006,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,13:06,0
-SBT-O-WEE-006,SBT,outbound,weekend,12,STP0767,Darmo,13:07,0
-SBT-O-WEE-006,SBT,outbound,weekend,13,STP0795,Marmoyo,13:09,0
-SBT-O-WEE-006,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,13:10,0
-SBT-O-WEE-006,SBT,outbound,weekend,15,STP0782,Halte RSAL,13:12,0
-SBT-O-WEE-006,SBT,outbound,weekend,16,STP0744,Halte Margorejo,13:13,0
-SBT-O-WEE-006,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,13:15,0
-SBT-O-WEE-006,SBT,outbound,weekend,18,STP0745,Halte UINSA,13:16,0
-SBT-O-WEE-006,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,13:18,0
-SBT-O-WEE-006,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,13:20,0
-SBT-O-WEE-006,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,13:22,0
-SBT-O-WEE-006,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,13:24,0
-SBT-O-WEE-007,SBT,outbound,weekend,1,STP0028,Pirngadi,13:51,0
-SBT-O-WEE-007,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,13:51,0
-SBT-O-WEE-007,SBT,outbound,weekend,3,STP0118,Halte Siola,13:53,0
-SBT-O-WEE-007,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,13:53,0
-SBT-O-WEE-007,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,13:55,0
-SBT-O-WEE-007,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,13:56,0
-SBT-O-WEE-007,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,13:56,0
-SBT-O-WEE-007,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,13:57,0
-SBT-O-WEE-007,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,13:59,0
-SBT-O-WEE-007,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,14:00,0
-SBT-O-WEE-007,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,14:02,0
-SBT-O-WEE-007,SBT,outbound,weekend,12,STP0767,Darmo,14:03,0
-SBT-O-WEE-007,SBT,outbound,weekend,13,STP0795,Marmoyo,14:05,0
-SBT-O-WEE-007,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,14:06,0
-SBT-O-WEE-007,SBT,outbound,weekend,15,STP0782,Halte RSAL,14:08,0
-SBT-O-WEE-007,SBT,outbound,weekend,16,STP0744,Halte Margorejo,14:09,0
-SBT-O-WEE-007,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,14:11,0
-SBT-O-WEE-007,SBT,outbound,weekend,18,STP0745,Halte UINSA,14:12,0
-SBT-O-WEE-007,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,14:14,0
-SBT-O-WEE-007,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,14:16,0
-SBT-O-WEE-007,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,14:18,0
-SBT-O-WEE-007,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,14:20,0
-SBT-O-WEE-008,SBT,outbound,weekend,1,STP0028,Pirngadi,15:10,0
-SBT-O-WEE-008,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,15:10,0
-SBT-O-WEE-008,SBT,outbound,weekend,3,STP0118,Halte Siola,15:12,0
-SBT-O-WEE-008,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,15:13,0
-SBT-O-WEE-008,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,15:14,0
-SBT-O-WEE-008,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,15:16,0
-SBT-O-WEE-008,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,15:17,0
-SBT-O-WEE-008,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,15:18,0
-SBT-O-WEE-008,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,15:20,0
-SBT-O-WEE-008,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,15:21,0
-SBT-O-WEE-008,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,15:23,0
-SBT-O-WEE-008,SBT,outbound,weekend,12,STP0767,Darmo,15:25,0
-SBT-O-WEE-008,SBT,outbound,weekend,13,STP0795,Marmoyo,15:27,0
-SBT-O-WEE-008,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,15:28,0
-SBT-O-WEE-008,SBT,outbound,weekend,15,STP0782,Halte RSAL,15:30,0
-SBT-O-WEE-008,SBT,outbound,weekend,16,STP0744,Halte Margorejo,15:32,0
-SBT-O-WEE-008,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,15:34,0
-SBT-O-WEE-008,SBT,outbound,weekend,18,STP0745,Halte UINSA,15:35,0
-SBT-O-WEE-008,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,15:38,0
-SBT-O-WEE-008,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,15:40,0
-SBT-O-WEE-008,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,15:42,0
-SBT-O-WEE-008,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,15:45,0
-SBT-O-WEE-009,SBT,outbound,weekend,1,STP0028,Pirngadi,16:03,0
-SBT-O-WEE-009,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,16:03,0
-SBT-O-WEE-009,SBT,outbound,weekend,3,STP0118,Halte Siola,16:05,0
-SBT-O-WEE-009,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,16:06,0
-SBT-O-WEE-009,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,16:07,0
-SBT-O-WEE-009,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,16:09,0
-SBT-O-WEE-009,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,16:10,0
-SBT-O-WEE-009,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,16:11,0
-SBT-O-WEE-009,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,16:13,0
-SBT-O-WEE-009,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,16:14,0
-SBT-O-WEE-009,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,16:16,0
-SBT-O-WEE-009,SBT,outbound,weekend,12,STP0767,Darmo,16:18,0
-SBT-O-WEE-009,SBT,outbound,weekend,13,STP0795,Marmoyo,16:20,0
-SBT-O-WEE-009,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,16:21,0
-SBT-O-WEE-009,SBT,outbound,weekend,15,STP0782,Halte RSAL,16:23,0
-SBT-O-WEE-009,SBT,outbound,weekend,16,STP0744,Halte Margorejo,16:25,0
-SBT-O-WEE-009,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,16:27,0
-SBT-O-WEE-009,SBT,outbound,weekend,18,STP0745,Halte UINSA,16:28,0
-SBT-O-WEE-009,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,16:31,0
-SBT-O-WEE-009,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,16:33,0
-SBT-O-WEE-009,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,16:35,0
-SBT-O-WEE-009,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,16:38,0
-SBT-O-WEE-010,SBT,outbound,weekend,1,STP0028,Pirngadi,17:24,0
-SBT-O-WEE-010,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,17:24,0
-SBT-O-WEE-010,SBT,outbound,weekend,3,STP0118,Halte Siola,17:26,0
-SBT-O-WEE-010,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,17:27,0
-SBT-O-WEE-010,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,17:28,0
-SBT-O-WEE-010,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,17:30,0
-SBT-O-WEE-010,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,17:31,0
-SBT-O-WEE-010,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,17:32,0
-SBT-O-WEE-010,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,17:34,0
-SBT-O-WEE-010,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,17:35,0
-SBT-O-WEE-010,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,17:37,0
-SBT-O-WEE-010,SBT,outbound,weekend,12,STP0767,Darmo,17:39,0
-SBT-O-WEE-010,SBT,outbound,weekend,13,STP0795,Marmoyo,17:41,0
-SBT-O-WEE-010,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,17:42,0
-SBT-O-WEE-010,SBT,outbound,weekend,15,STP0782,Halte RSAL,17:44,0
-SBT-O-WEE-010,SBT,outbound,weekend,16,STP0744,Halte Margorejo,17:46,0
-SBT-O-WEE-010,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,17:48,0
-SBT-O-WEE-010,SBT,outbound,weekend,18,STP0745,Halte UINSA,17:49,0
-SBT-O-WEE-010,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,17:52,0
-SBT-O-WEE-010,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,17:54,0
-SBT-O-WEE-010,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,17:56,0
-SBT-O-WEE-010,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,17:59,0
-SBT-O-WEE-011,SBT,outbound,weekend,1,STP0028,Pirngadi,18:20,0
-SBT-O-WEE-011,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,18:20,0
-SBT-O-WEE-011,SBT,outbound,weekend,3,STP0118,Halte Siola,18:22,0
-SBT-O-WEE-011,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,18:23,0
-SBT-O-WEE-011,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,18:24,0
-SBT-O-WEE-011,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,18:26,0
-SBT-O-WEE-011,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,18:27,0
-SBT-O-WEE-011,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,18:28,0
-SBT-O-WEE-011,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,18:30,0
-SBT-O-WEE-011,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,18:31,0
-SBT-O-WEE-011,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,18:33,0
-SBT-O-WEE-011,SBT,outbound,weekend,12,STP0767,Darmo,18:35,0
-SBT-O-WEE-011,SBT,outbound,weekend,13,STP0795,Marmoyo,18:37,0
-SBT-O-WEE-011,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,18:38,0
-SBT-O-WEE-011,SBT,outbound,weekend,15,STP0782,Halte RSAL,18:40,0
-SBT-O-WEE-011,SBT,outbound,weekend,16,STP0744,Halte Margorejo,18:42,0
-SBT-O-WEE-011,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,18:44,0
-SBT-O-WEE-011,SBT,outbound,weekend,18,STP0745,Halte UINSA,18:45,0
-SBT-O-WEE-011,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,18:48,0
-SBT-O-WEE-011,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,18:50,0
-SBT-O-WEE-011,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,18:52,0
-SBT-O-WEE-011,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,18:55,0
-SBT-O-WEE-012,SBT,outbound,weekend,1,STP0028,Pirngadi,19:36,0
-SBT-O-WEE-012,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,19:36,0
-SBT-O-WEE-012,SBT,outbound,weekend,3,STP0118,Halte Siola,19:38,0
-SBT-O-WEE-012,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,19:39,0
-SBT-O-WEE-012,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,19:40,0
-SBT-O-WEE-012,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,19:42,0
-SBT-O-WEE-012,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,19:43,0
-SBT-O-WEE-012,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,19:44,0
-SBT-O-WEE-012,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,19:46,0
-SBT-O-WEE-012,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,19:47,0
-SBT-O-WEE-012,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,19:49,0
-SBT-O-WEE-012,SBT,outbound,weekend,12,STP0767,Darmo,19:51,0
-SBT-O-WEE-012,SBT,outbound,weekend,13,STP0795,Marmoyo,19:53,0
-SBT-O-WEE-012,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,19:54,0
-SBT-O-WEE-012,SBT,outbound,weekend,15,STP0782,Halte RSAL,19:56,0
-SBT-O-WEE-012,SBT,outbound,weekend,16,STP0744,Halte Margorejo,19:58,0
-SBT-O-WEE-012,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,20:00,0
-SBT-O-WEE-012,SBT,outbound,weekend,18,STP0745,Halte UINSA,20:01,0
-SBT-O-WEE-012,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,20:03,0
-SBT-O-WEE-012,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,20:05,0
-SBT-O-WEE-012,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,20:06,0
-SBT-O-WEE-012,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,20:08,0
-SBT-I-WEE-001,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,06:30,0
-SBT-I-WEE-001,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,06:31,0
-SBT-I-WEE-001,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,06:33,0
-SBT-I-WEE-001,SBT,inbound,weekday,4,STP0095,Taman Pelangi,06:35,0
-SBT-I-WEE-001,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,06:36,0
-SBT-I-WEE-001,SBT,inbound,weekday,6,STP0098,Ubhara,06:37,0
-SBT-I-WEE-001,SBT,inbound,weekday,7,STP0083,Pusvetma,06:39,0
-SBT-I-WEE-001,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,06:40,0
-SBT-I-WEE-001,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,06:42,0
-SBT-I-WEE-001,SBT,inbound,weekday,10,STP0798,Museum BI,06:43,0
-SBT-I-WEE-001,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,06:45,0
-SBT-I-WEE-001,SBT,inbound,weekday,12,STP0674,Gozco,06:46,0
-SBT-I-WEE-001,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,06:48,0
-SBT-I-WEE-001,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,06:49,0
-SBT-I-WEE-001,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,06:49,0
-SBT-I-WEE-001,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,06:51,0
-SBT-I-WEE-001,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,06:53,0
-SBT-I-WEE-001,SBT,inbound,weekday,18,STP0022,Halte Blauran,06:54,0
-SBT-I-WEE-001,SBT,inbound,weekday,19,STP0028,Pirngadi,06:55,0
-SBT-I-WEE-002,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,07:08,0
-SBT-I-WEE-002,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,07:10,0
-SBT-I-WEE-002,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,07:12,0
-SBT-I-WEE-002,SBT,inbound,weekday,4,STP0095,Taman Pelangi,07:15,0
-SBT-I-WEE-002,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,07:16,0
-SBT-I-WEE-002,SBT,inbound,weekday,6,STP0098,Ubhara,07:17,0
-SBT-I-WEE-002,SBT,inbound,weekday,7,STP0083,Pusvetma,07:19,0
-SBT-I-WEE-002,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,07:22,0
-SBT-I-WEE-002,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,07:24,0
-SBT-I-WEE-002,SBT,inbound,weekday,10,STP0798,Museum BI,07:26,0
-SBT-I-WEE-002,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,07:28,0
-SBT-I-WEE-002,SBT,inbound,weekday,12,STP0674,Gozco,07:29,0
-SBT-I-WEE-002,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,07:31,0
-SBT-I-WEE-002,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,07:33,0
-SBT-I-WEE-002,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,07:34,0
-SBT-I-WEE-002,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,07:36,0
-SBT-I-WEE-002,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,07:38,0
-SBT-I-WEE-002,SBT,inbound,weekday,18,STP0022,Halte Blauran,07:40,0
-SBT-I-WEE-002,SBT,inbound,weekday,19,STP0028,Pirngadi,07:41,0
-SBT-I-WEE-003,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,08:41,0
-SBT-I-WEE-003,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,08:43,0
-SBT-I-WEE-003,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,08:45,0
-SBT-I-WEE-003,SBT,inbound,weekday,4,STP0095,Taman Pelangi,08:48,0
-SBT-I-WEE-003,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,08:49,0
-SBT-I-WEE-003,SBT,inbound,weekday,6,STP0098,Ubhara,08:50,0
-SBT-I-WEE-003,SBT,inbound,weekday,7,STP0083,Pusvetma,08:52,0
-SBT-I-WEE-003,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,08:55,0
-SBT-I-WEE-003,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,08:57,0
-SBT-I-WEE-003,SBT,inbound,weekday,10,STP0798,Museum BI,08:59,0
-SBT-I-WEE-003,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,09:01,0
-SBT-I-WEE-003,SBT,inbound,weekday,12,STP0674,Gozco,09:02,0
-SBT-I-WEE-003,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,09:04,0
-SBT-I-WEE-003,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,09:06,0
-SBT-I-WEE-003,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,09:07,0
-SBT-I-WEE-003,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,09:09,0
-SBT-I-WEE-003,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,09:11,0
-SBT-I-WEE-003,SBT,inbound,weekday,18,STP0022,Halte Blauran,09:13,0
-SBT-I-WEE-003,SBT,inbound,weekday,19,STP0028,Pirngadi,09:14,0
-SBT-I-WEE-004,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,09:08,0
-SBT-I-WEE-004,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,09:10,0
-SBT-I-WEE-004,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,09:12,0
-SBT-I-WEE-004,SBT,inbound,weekday,4,STP0095,Taman Pelangi,09:15,0
-SBT-I-WEE-004,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,09:16,0
-SBT-I-WEE-004,SBT,inbound,weekday,6,STP0098,Ubhara,09:17,0
-SBT-I-WEE-004,SBT,inbound,weekday,7,STP0083,Pusvetma,09:19,0
-SBT-I-WEE-004,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,09:22,0
-SBT-I-WEE-004,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,09:24,0
-SBT-I-WEE-004,SBT,inbound,weekday,10,STP0798,Museum BI,09:26,0
-SBT-I-WEE-004,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,09:28,0
-SBT-I-WEE-004,SBT,inbound,weekday,12,STP0674,Gozco,09:29,0
-SBT-I-WEE-004,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,09:31,0
-SBT-I-WEE-004,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,09:33,0
-SBT-I-WEE-004,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,09:34,0
-SBT-I-WEE-004,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,09:36,0
-SBT-I-WEE-004,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,09:38,0
-SBT-I-WEE-004,SBT,inbound,weekday,18,STP0022,Halte Blauran,09:40,0
-SBT-I-WEE-004,SBT,inbound,weekday,19,STP0028,Pirngadi,09:41,0
-SBT-I-WEE-005,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,10:55,0
-SBT-I-WEE-005,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,10:56,0
-SBT-I-WEE-005,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,10:58,0
-SBT-I-WEE-005,SBT,inbound,weekday,4,STP0095,Taman Pelangi,11:00,0
-SBT-I-WEE-005,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,11:02,0
-SBT-I-WEE-005,SBT,inbound,weekday,6,STP0098,Ubhara,11:03,0
-SBT-I-WEE-005,SBT,inbound,weekday,7,STP0083,Pusvetma,11:04,0
-SBT-I-WEE-005,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,11:06,0
-SBT-I-WEE-005,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,11:08,0
-SBT-I-WEE-005,SBT,inbound,weekday,10,STP0798,Museum BI,11:10,0
-SBT-I-WEE-005,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,11:12,0
-SBT-I-WEE-005,SBT,inbound,weekday,12,STP0674,Gozco,11:13,0
-SBT-I-WEE-005,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,11:14,0
-SBT-I-WEE-005,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,11:15,0
-SBT-I-WEE-005,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,11:16,0
-SBT-I-WEE-005,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,11:18,0
-SBT-I-WEE-005,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,11:20,0
-SBT-I-WEE-005,SBT,inbound,weekday,18,STP0022,Halte Blauran,11:21,0
-SBT-I-WEE-005,SBT,inbound,weekday,19,STP0028,Pirngadi,11:22,0
-SBT-I-WEE-006,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,13:06,0
-SBT-I-WEE-006,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,13:07,0
-SBT-I-WEE-006,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,13:09,0
-SBT-I-WEE-006,SBT,inbound,weekday,4,STP0095,Taman Pelangi,13:11,0
-SBT-I-WEE-006,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,13:13,0
-SBT-I-WEE-006,SBT,inbound,weekday,6,STP0098,Ubhara,13:14,0
-SBT-I-WEE-006,SBT,inbound,weekday,7,STP0083,Pusvetma,13:15,0
-SBT-I-WEE-006,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,13:17,0
-SBT-I-WEE-006,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,13:19,0
-SBT-I-WEE-006,SBT,inbound,weekday,10,STP0798,Museum BI,13:21,0
-SBT-I-WEE-006,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,13:23,0
-SBT-I-WEE-006,SBT,inbound,weekday,12,STP0674,Gozco,13:24,0
-SBT-I-WEE-006,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,13:25,0
-SBT-I-WEE-006,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,13:26,0
-SBT-I-WEE-006,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,13:27,0
-SBT-I-WEE-006,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,13:29,0
-SBT-I-WEE-006,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,13:31,0
-SBT-I-WEE-006,SBT,inbound,weekday,18,STP0022,Halte Blauran,13:32,0
-SBT-I-WEE-006,SBT,inbound,weekday,19,STP0028,Pirngadi,13:33,0
-SBT-I-WEE-007,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,14:52,0
-SBT-I-WEE-007,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,14:53,0
-SBT-I-WEE-007,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,14:55,0
-SBT-I-WEE-007,SBT,inbound,weekday,4,STP0095,Taman Pelangi,14:57,0
-SBT-I-WEE-007,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,14:59,0
-SBT-I-WEE-007,SBT,inbound,weekday,6,STP0098,Ubhara,15:00,0
-SBT-I-WEE-007,SBT,inbound,weekday,7,STP0083,Pusvetma,15:02,0
-SBT-I-WEE-007,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,15:04,0
-SBT-I-WEE-007,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,15:06,0
-SBT-I-WEE-007,SBT,inbound,weekday,10,STP0798,Museum BI,15:08,0
-SBT-I-WEE-007,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,15:10,0
-SBT-I-WEE-007,SBT,inbound,weekday,12,STP0674,Gozco,15:12,0
-SBT-I-WEE-007,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,15:14,0
-SBT-I-WEE-007,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,15:15,0
-SBT-I-WEE-007,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,15:16,0
-SBT-I-WEE-007,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,15:18,0
-SBT-I-WEE-007,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,15:20,0
-SBT-I-WEE-007,SBT,inbound,weekday,18,STP0022,Halte Blauran,15:22,0
-SBT-I-WEE-007,SBT,inbound,weekday,19,STP0028,Pirngadi,15:23,0
-SBT-I-WEE-008,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,15:18,0
-SBT-I-WEE-008,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,15:20,0
-SBT-I-WEE-008,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,15:22,0
-SBT-I-WEE-008,SBT,inbound,weekday,4,STP0095,Taman Pelangi,15:25,0
-SBT-I-WEE-008,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,15:26,0
-SBT-I-WEE-008,SBT,inbound,weekday,6,STP0098,Ubhara,15:27,0
-SBT-I-WEE-008,SBT,inbound,weekday,7,STP0083,Pusvetma,15:29,0
-SBT-I-WEE-008,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,15:32,0
-SBT-I-WEE-008,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,15:34,0
-SBT-I-WEE-008,SBT,inbound,weekday,10,STP0798,Museum BI,15:36,0
-SBT-I-WEE-008,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,15:38,0
-SBT-I-WEE-008,SBT,inbound,weekday,12,STP0674,Gozco,15:39,0
-SBT-I-WEE-008,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,15:41,0
-SBT-I-WEE-008,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,15:43,0
-SBT-I-WEE-008,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,15:44,0
-SBT-I-WEE-008,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,15:46,0
-SBT-I-WEE-008,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,15:48,0
-SBT-I-WEE-008,SBT,inbound,weekday,18,STP0022,Halte Blauran,15:50,0
-SBT-I-WEE-008,SBT,inbound,weekday,19,STP0028,Pirngadi,15:51,0
-SBT-I-WEE-009,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,17:21,0
-SBT-I-WEE-009,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,17:23,0
-SBT-I-WEE-009,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,17:25,0
-SBT-I-WEE-009,SBT,inbound,weekday,4,STP0095,Taman Pelangi,17:28,0
-SBT-I-WEE-009,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,17:29,0
-SBT-I-WEE-009,SBT,inbound,weekday,6,STP0098,Ubhara,17:30,0
-SBT-I-WEE-009,SBT,inbound,weekday,7,STP0083,Pusvetma,17:32,0
-SBT-I-WEE-009,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,17:35,0
-SBT-I-WEE-009,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,17:37,0
-SBT-I-WEE-009,SBT,inbound,weekday,10,STP0798,Museum BI,17:39,0
-SBT-I-WEE-009,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,17:41,0
-SBT-I-WEE-009,SBT,inbound,weekday,12,STP0674,Gozco,17:42,0
-SBT-I-WEE-009,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,17:44,0
-SBT-I-WEE-009,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,17:46,0
-SBT-I-WEE-009,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,17:47,0
-SBT-I-WEE-009,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,17:49,0
-SBT-I-WEE-009,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,17:51,0
-SBT-I-WEE-009,SBT,inbound,weekday,18,STP0022,Halte Blauran,17:53,0
-SBT-I-WEE-009,SBT,inbound,weekday,19,STP0028,Pirngadi,17:54,0
-SBT-I-WEE-010,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,17:41,0
-SBT-I-WEE-010,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,17:43,0
-SBT-I-WEE-010,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,17:45,0
-SBT-I-WEE-010,SBT,inbound,weekday,4,STP0095,Taman Pelangi,17:48,0
-SBT-I-WEE-010,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,17:49,0
-SBT-I-WEE-010,SBT,inbound,weekday,6,STP0098,Ubhara,17:50,0
-SBT-I-WEE-010,SBT,inbound,weekday,7,STP0083,Pusvetma,17:52,0
-SBT-I-WEE-010,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,17:55,0
-SBT-I-WEE-010,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,17:57,0
-SBT-I-WEE-010,SBT,inbound,weekday,10,STP0798,Museum BI,17:59,0
-SBT-I-WEE-010,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,18:01,0
-SBT-I-WEE-010,SBT,inbound,weekday,12,STP0674,Gozco,18:02,0
-SBT-I-WEE-010,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,18:04,0
-SBT-I-WEE-010,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,18:06,0
-SBT-I-WEE-010,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,18:07,0
-SBT-I-WEE-010,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,18:09,0
-SBT-I-WEE-010,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,18:11,0
-SBT-I-WEE-010,SBT,inbound,weekday,18,STP0022,Halte Blauran,18:13,0
-SBT-I-WEE-010,SBT,inbound,weekday,19,STP0028,Pirngadi,18:14,0
+SBT-O-WDY-001,SBT,outbound,weekday,1,STP0028,Pirngadi,07:15,0
+SBT-O-WDY-001,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,07:15,0
+SBT-O-WDY-001,SBT,outbound,weekday,3,STP0118,Halte Siola,07:17,0
+SBT-O-WDY-001,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,07:18,0
+SBT-O-WDY-001,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,07:19,0
+SBT-O-WDY-001,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,07:21,0
+SBT-O-WDY-001,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,07:22,0
+SBT-O-WDY-001,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,07:23,0
+SBT-O-WDY-001,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,07:25,0
+SBT-O-WDY-001,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,07:26,0
+SBT-O-WDY-001,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,07:28,0
+SBT-O-WDY-001,SBT,outbound,weekday,12,STP0767,Darmo,07:30,0
+SBT-O-WDY-001,SBT,outbound,weekday,13,STP0795,Marmoyo,07:32,0
+SBT-O-WDY-001,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,07:33,0
+SBT-O-WDY-001,SBT,outbound,weekday,15,STP0782,Halte RSAL,07:35,0
+SBT-O-WDY-001,SBT,outbound,weekday,16,STP0744,Halte Margorejo,07:37,0
+SBT-O-WDY-001,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,07:39,0
+SBT-O-WDY-001,SBT,outbound,weekday,18,STP0745,Halte UINSA,07:40,0
+SBT-O-WDY-001,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,07:43,0
+SBT-O-WDY-001,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,07:45,0
+SBT-O-WDY-001,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,07:47,0
+SBT-O-WDY-001,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,07:50,0
+SBT-O-WDY-002,SBT,outbound,weekday,1,STP0028,Pirngadi,09:30,0
+SBT-O-WDY-002,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,09:30,0
+SBT-O-WDY-002,SBT,outbound,weekday,3,STP0118,Halte Siola,09:32,0
+SBT-O-WDY-002,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,09:33,0
+SBT-O-WDY-002,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,09:34,0
+SBT-O-WDY-002,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,09:36,0
+SBT-O-WDY-002,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,09:37,0
+SBT-O-WDY-002,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,09:38,0
+SBT-O-WDY-002,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,09:40,0
+SBT-O-WDY-002,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,09:41,0
+SBT-O-WDY-002,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,09:43,0
+SBT-O-WDY-002,SBT,outbound,weekday,12,STP0767,Darmo,09:45,0
+SBT-O-WDY-002,SBT,outbound,weekday,13,STP0795,Marmoyo,09:47,0
+SBT-O-WDY-002,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,09:48,0
+SBT-O-WDY-002,SBT,outbound,weekday,15,STP0782,Halte RSAL,09:50,0
+SBT-O-WDY-002,SBT,outbound,weekday,16,STP0744,Halte Margorejo,09:52,0
+SBT-O-WDY-002,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,09:54,0
+SBT-O-WDY-002,SBT,outbound,weekday,18,STP0745,Halte UINSA,09:55,0
+SBT-O-WDY-002,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,09:58,0
+SBT-O-WDY-002,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,10:00,0
+SBT-O-WDY-002,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,10:02,0
+SBT-O-WDY-002,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,10:04,0
+SBT-O-WDY-003,SBT,outbound,weekday,1,STP0028,Pirngadi,11:45,0
+SBT-O-WDY-003,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,11:45,0
+SBT-O-WDY-003,SBT,outbound,weekday,3,STP0118,Halte Siola,11:47,0
+SBT-O-WDY-003,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,11:47,0
+SBT-O-WDY-003,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,11:49,0
+SBT-O-WDY-003,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,11:50,0
+SBT-O-WDY-003,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,11:50,0
+SBT-O-WDY-003,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,11:51,0
+SBT-O-WDY-003,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,11:53,0
+SBT-O-WDY-003,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,11:54,0
+SBT-O-WDY-003,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,11:56,0
+SBT-O-WDY-003,SBT,outbound,weekday,12,STP0767,Darmo,11:57,0
+SBT-O-WDY-003,SBT,outbound,weekday,13,STP0795,Marmoyo,11:59,0
+SBT-O-WDY-003,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,12:00,0
+SBT-O-WDY-003,SBT,outbound,weekday,15,STP0782,Halte RSAL,12:02,0
+SBT-O-WDY-003,SBT,outbound,weekday,16,STP0744,Halte Margorejo,12:03,0
+SBT-O-WDY-003,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,12:05,0
+SBT-O-WDY-003,SBT,outbound,weekday,18,STP0745,Halte UINSA,12:06,0
+SBT-O-WDY-003,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,12:08,0
+SBT-O-WDY-003,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,12:10,0
+SBT-O-WDY-003,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,12:12,0
+SBT-O-WDY-003,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,12:14,0
+SBT-O-WDY-004,SBT,outbound,weekday,1,STP0028,Pirngadi,13:51,0
+SBT-O-WDY-004,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,13:51,0
+SBT-O-WDY-004,SBT,outbound,weekday,3,STP0118,Halte Siola,13:53,0
+SBT-O-WDY-004,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,13:53,0
+SBT-O-WDY-004,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,13:55,0
+SBT-O-WDY-004,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,13:56,0
+SBT-O-WDY-004,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,13:56,0
+SBT-O-WDY-004,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,13:57,0
+SBT-O-WDY-004,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,13:59,0
+SBT-O-WDY-004,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,14:00,0
+SBT-O-WDY-004,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,14:02,0
+SBT-O-WDY-004,SBT,outbound,weekday,12,STP0767,Darmo,14:03,0
+SBT-O-WDY-004,SBT,outbound,weekday,13,STP0795,Marmoyo,14:05,0
+SBT-O-WDY-004,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,14:06,0
+SBT-O-WDY-004,SBT,outbound,weekday,15,STP0782,Halte RSAL,14:08,0
+SBT-O-WDY-004,SBT,outbound,weekday,16,STP0744,Halte Margorejo,14:09,0
+SBT-O-WDY-004,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,14:11,0
+SBT-O-WDY-004,SBT,outbound,weekday,18,STP0745,Halte UINSA,14:12,0
+SBT-O-WDY-004,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,14:14,0
+SBT-O-WDY-004,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,14:16,0
+SBT-O-WDY-004,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,14:18,0
+SBT-O-WDY-004,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,14:20,0
+SBT-O-WDY-005,SBT,outbound,weekday,1,STP0028,Pirngadi,16:03,0
+SBT-O-WDY-005,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,16:03,0
+SBT-O-WDY-005,SBT,outbound,weekday,3,STP0118,Halte Siola,16:05,0
+SBT-O-WDY-005,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,16:06,0
+SBT-O-WDY-005,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,16:07,0
+SBT-O-WDY-005,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,16:09,0
+SBT-O-WDY-005,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,16:10,0
+SBT-O-WDY-005,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,16:11,0
+SBT-O-WDY-005,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,16:13,0
+SBT-O-WDY-005,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,16:14,0
+SBT-O-WDY-005,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,16:16,0
+SBT-O-WDY-005,SBT,outbound,weekday,12,STP0767,Darmo,16:18,0
+SBT-O-WDY-005,SBT,outbound,weekday,13,STP0795,Marmoyo,16:20,0
+SBT-O-WDY-005,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,16:21,0
+SBT-O-WDY-005,SBT,outbound,weekday,15,STP0782,Halte RSAL,16:23,0
+SBT-O-WDY-005,SBT,outbound,weekday,16,STP0744,Halte Margorejo,16:25,0
+SBT-O-WDY-005,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,16:27,0
+SBT-O-WDY-005,SBT,outbound,weekday,18,STP0745,Halte UINSA,16:28,0
+SBT-O-WDY-005,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,16:31,0
+SBT-O-WDY-005,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,16:33,0
+SBT-O-WDY-005,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,16:35,0
+SBT-O-WDY-005,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,16:38,0
+SBT-O-WDY-006,SBT,outbound,weekday,1,STP0028,Pirngadi,18:20,0
+SBT-O-WDY-006,SBT,outbound,weekday,2,STP0021,Halte Alun Alun Contong,18:20,0
+SBT-O-WDY-006,SBT,outbound,weekday,3,STP0118,Halte Siola,18:22,0
+SBT-O-WDY-006,SBT,outbound,weekday,4,STP0120,Halte Tunjungan,18:23,0
+SBT-O-WDY-006,SBT,outbound,weekday,5,STP0139,Simpang Dukuh,18:24,0
+SBT-O-WDY-006,SBT,outbound,weekday,6,STP0112,Gubernur Suryo,18:26,0
+SBT-O-WDY-006,SBT,outbound,weekday,7,STP0116,Halte Panglima Sudirman,18:27,0
+SBT-O-WDY-006,SBT,outbound,weekday,8,STP0119,Halte Sono Kembang,18:28,0
+SBT-O-WDY-006,SBT,outbound,weekday,9,STP0695,Urip Sumoharjo 2,18:30,0
+SBT-O-WDY-006,SBT,outbound,weekday,10,STP0678,Halte Pandegiling 2,18:31,0
+SBT-O-WDY-006,SBT,outbound,weekday,11,STP0679,Halte Santa Maria,18:33,0
+SBT-O-WDY-006,SBT,outbound,weekday,12,STP0767,Darmo,18:35,0
+SBT-O-WDY-006,SBT,outbound,weekday,13,STP0795,Marmoyo,18:37,0
+SBT-O-WDY-006,SBT,outbound,weekday,14,STP0778,Halte Joyoboyo 2,18:38,0
+SBT-O-WDY-006,SBT,outbound,weekday,15,STP0782,Halte RSAL,18:40,0
+SBT-O-WDY-006,SBT,outbound,weekday,16,STP0744,Halte Margorejo,18:42,0
+SBT-O-WDY-006,SBT,outbound,weekday,17,STP0746,Halte Wonocolo,18:44,0
+SBT-O-WDY-006,SBT,outbound,weekday,18,STP0745,Halte UINSA,18:45,0
+SBT-O-WDY-006,SBT,outbound,weekday,19,STP0743,Halte Jemur Ngawinan,18:48,0
+SBT-O-WDY-006,SBT,outbound,weekday,20,STP0760,Siwalankerto 2,18:50,0
+SBT-O-WDY-006,SBT,outbound,weekday,21,STP0081,Kerto Menanggal,18:52,0
+SBT-O-WDY-006,SBT,outbound,weekday,22,STP0713,Terminal Purabaya,18:55,0
+SBT-O-WKE-001,SBT,outbound,weekend,1,STP0028,Pirngadi,07:15,0
+SBT-O-WKE-001,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,07:15,0
+SBT-O-WKE-001,SBT,outbound,weekend,3,STP0118,Halte Siola,07:17,0
+SBT-O-WKE-001,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,07:18,0
+SBT-O-WKE-001,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,07:19,0
+SBT-O-WKE-001,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,07:21,0
+SBT-O-WKE-001,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,07:22,0
+SBT-O-WKE-001,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,07:23,0
+SBT-O-WKE-001,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,07:25,0
+SBT-O-WKE-001,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,07:26,0
+SBT-O-WKE-001,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,07:28,0
+SBT-O-WKE-001,SBT,outbound,weekend,12,STP0767,Darmo,07:30,0
+SBT-O-WKE-001,SBT,outbound,weekend,13,STP0795,Marmoyo,07:32,0
+SBT-O-WKE-001,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,07:33,0
+SBT-O-WKE-001,SBT,outbound,weekend,15,STP0782,Halte RSAL,07:35,0
+SBT-O-WKE-001,SBT,outbound,weekend,16,STP0744,Halte Margorejo,07:37,0
+SBT-O-WKE-001,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,07:39,0
+SBT-O-WKE-001,SBT,outbound,weekend,18,STP0745,Halte UINSA,07:40,0
+SBT-O-WKE-001,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,07:43,0
+SBT-O-WKE-001,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,07:45,0
+SBT-O-WKE-001,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,07:47,0
+SBT-O-WKE-001,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,07:50,0
+SBT-O-WKE-002,SBT,outbound,weekend,1,STP0028,Pirngadi,08:29,0
+SBT-O-WKE-002,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,08:29,0
+SBT-O-WKE-002,SBT,outbound,weekend,3,STP0118,Halte Siola,08:31,0
+SBT-O-WKE-002,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,08:32,0
+SBT-O-WKE-002,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,08:33,0
+SBT-O-WKE-002,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,08:35,0
+SBT-O-WKE-002,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,08:36,0
+SBT-O-WKE-002,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,08:37,0
+SBT-O-WKE-002,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,08:39,0
+SBT-O-WKE-002,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,08:40,0
+SBT-O-WKE-002,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,08:42,0
+SBT-O-WKE-002,SBT,outbound,weekend,12,STP0767,Darmo,08:44,0
+SBT-O-WKE-002,SBT,outbound,weekend,13,STP0795,Marmoyo,08:46,0
+SBT-O-WKE-002,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,08:47,0
+SBT-O-WKE-002,SBT,outbound,weekend,15,STP0782,Halte RSAL,08:49,0
+SBT-O-WKE-002,SBT,outbound,weekend,16,STP0744,Halte Margorejo,08:51,0
+SBT-O-WKE-002,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,08:53,0
+SBT-O-WKE-002,SBT,outbound,weekend,18,STP0745,Halte UINSA,08:54,0
+SBT-O-WKE-002,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,08:57,0
+SBT-O-WKE-002,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,08:59,0
+SBT-O-WKE-002,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,09:01,0
+SBT-O-WKE-002,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,09:04,0
+SBT-O-WKE-003,SBT,outbound,weekend,1,STP0028,Pirngadi,09:30,0
+SBT-O-WKE-003,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,09:30,0
+SBT-O-WKE-003,SBT,outbound,weekend,3,STP0118,Halte Siola,09:32,0
+SBT-O-WKE-003,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,09:33,0
+SBT-O-WKE-003,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,09:34,0
+SBT-O-WKE-003,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,09:36,0
+SBT-O-WKE-003,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,09:37,0
+SBT-O-WKE-003,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,09:38,0
+SBT-O-WKE-003,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,09:40,0
+SBT-O-WKE-003,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,09:41,0
+SBT-O-WKE-003,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,09:43,0
+SBT-O-WKE-003,SBT,outbound,weekend,12,STP0767,Darmo,09:45,0
+SBT-O-WKE-003,SBT,outbound,weekend,13,STP0795,Marmoyo,09:47,0
+SBT-O-WKE-003,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,09:48,0
+SBT-O-WKE-003,SBT,outbound,weekend,15,STP0782,Halte RSAL,09:50,0
+SBT-O-WKE-003,SBT,outbound,weekend,16,STP0744,Halte Margorejo,09:52,0
+SBT-O-WKE-003,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,09:54,0
+SBT-O-WKE-003,SBT,outbound,weekend,18,STP0745,Halte UINSA,09:55,0
+SBT-O-WKE-003,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,09:58,0
+SBT-O-WKE-003,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,10:00,0
+SBT-O-WKE-003,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,10:02,0
+SBT-O-WKE-003,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,10:04,0
+SBT-O-WKE-004,SBT,outbound,weekend,1,STP0028,Pirngadi,10:43,0
+SBT-O-WKE-004,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,10:43,0
+SBT-O-WKE-004,SBT,outbound,weekend,3,STP0118,Halte Siola,10:45,0
+SBT-O-WKE-004,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,10:45,0
+SBT-O-WKE-004,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,10:47,0
+SBT-O-WKE-004,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,10:48,0
+SBT-O-WKE-004,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,10:48,0
+SBT-O-WKE-004,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,10:49,0
+SBT-O-WKE-004,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,10:51,0
+SBT-O-WKE-004,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,10:52,0
+SBT-O-WKE-004,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,10:54,0
+SBT-O-WKE-004,SBT,outbound,weekend,12,STP0767,Darmo,10:55,0
+SBT-O-WKE-004,SBT,outbound,weekend,13,STP0795,Marmoyo,10:57,0
+SBT-O-WKE-004,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,10:58,0
+SBT-O-WKE-004,SBT,outbound,weekend,15,STP0782,Halte RSAL,11:00,0
+SBT-O-WKE-004,SBT,outbound,weekend,16,STP0744,Halte Margorejo,11:01,0
+SBT-O-WKE-004,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,11:03,0
+SBT-O-WKE-004,SBT,outbound,weekend,18,STP0745,Halte UINSA,11:04,0
+SBT-O-WKE-004,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,11:06,0
+SBT-O-WKE-004,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,11:08,0
+SBT-O-WKE-004,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,11:10,0
+SBT-O-WKE-004,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,11:12,0
+SBT-O-WKE-005,SBT,outbound,weekend,1,STP0028,Pirngadi,11:45,0
+SBT-O-WKE-005,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,11:45,0
+SBT-O-WKE-005,SBT,outbound,weekend,3,STP0118,Halte Siola,11:47,0
+SBT-O-WKE-005,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,11:47,0
+SBT-O-WKE-005,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,11:49,0
+SBT-O-WKE-005,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,11:50,0
+SBT-O-WKE-005,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,11:50,0
+SBT-O-WKE-005,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,11:51,0
+SBT-O-WKE-005,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,11:53,0
+SBT-O-WKE-005,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,11:54,0
+SBT-O-WKE-005,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,11:56,0
+SBT-O-WKE-005,SBT,outbound,weekend,12,STP0767,Darmo,11:57,0
+SBT-O-WKE-005,SBT,outbound,weekend,13,STP0795,Marmoyo,11:59,0
+SBT-O-WKE-005,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,12:00,0
+SBT-O-WKE-005,SBT,outbound,weekend,15,STP0782,Halte RSAL,12:02,0
+SBT-O-WKE-005,SBT,outbound,weekend,16,STP0744,Halte Margorejo,12:03,0
+SBT-O-WKE-005,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,12:05,0
+SBT-O-WKE-005,SBT,outbound,weekend,18,STP0745,Halte UINSA,12:06,0
+SBT-O-WKE-005,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,12:08,0
+SBT-O-WKE-005,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,12:10,0
+SBT-O-WKE-005,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,12:12,0
+SBT-O-WKE-005,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,12:14,0
+SBT-O-WKE-006,SBT,outbound,weekend,1,STP0028,Pirngadi,12:55,0
+SBT-O-WKE-006,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,12:55,0
+SBT-O-WKE-006,SBT,outbound,weekend,3,STP0118,Halte Siola,12:57,0
+SBT-O-WKE-006,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,12:57,0
+SBT-O-WKE-006,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,12:59,0
+SBT-O-WKE-006,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,13:00,0
+SBT-O-WKE-006,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,13:00,0
+SBT-O-WKE-006,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,13:01,0
+SBT-O-WKE-006,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,13:03,0
+SBT-O-WKE-006,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,13:04,0
+SBT-O-WKE-006,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,13:06,0
+SBT-O-WKE-006,SBT,outbound,weekend,12,STP0767,Darmo,13:07,0
+SBT-O-WKE-006,SBT,outbound,weekend,13,STP0795,Marmoyo,13:09,0
+SBT-O-WKE-006,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,13:10,0
+SBT-O-WKE-006,SBT,outbound,weekend,15,STP0782,Halte RSAL,13:12,0
+SBT-O-WKE-006,SBT,outbound,weekend,16,STP0744,Halte Margorejo,13:13,0
+SBT-O-WKE-006,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,13:15,0
+SBT-O-WKE-006,SBT,outbound,weekend,18,STP0745,Halte UINSA,13:16,0
+SBT-O-WKE-006,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,13:18,0
+SBT-O-WKE-006,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,13:20,0
+SBT-O-WKE-006,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,13:22,0
+SBT-O-WKE-006,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,13:24,0
+SBT-O-WKE-007,SBT,outbound,weekend,1,STP0028,Pirngadi,13:51,0
+SBT-O-WKE-007,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,13:51,0
+SBT-O-WKE-007,SBT,outbound,weekend,3,STP0118,Halte Siola,13:53,0
+SBT-O-WKE-007,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,13:53,0
+SBT-O-WKE-007,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,13:55,0
+SBT-O-WKE-007,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,13:56,0
+SBT-O-WKE-007,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,13:56,0
+SBT-O-WKE-007,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,13:57,0
+SBT-O-WKE-007,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,13:59,0
+SBT-O-WKE-007,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,14:00,0
+SBT-O-WKE-007,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,14:02,0
+SBT-O-WKE-007,SBT,outbound,weekend,12,STP0767,Darmo,14:03,0
+SBT-O-WKE-007,SBT,outbound,weekend,13,STP0795,Marmoyo,14:05,0
+SBT-O-WKE-007,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,14:06,0
+SBT-O-WKE-007,SBT,outbound,weekend,15,STP0782,Halte RSAL,14:08,0
+SBT-O-WKE-007,SBT,outbound,weekend,16,STP0744,Halte Margorejo,14:09,0
+SBT-O-WKE-007,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,14:11,0
+SBT-O-WKE-007,SBT,outbound,weekend,18,STP0745,Halte UINSA,14:12,0
+SBT-O-WKE-007,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,14:14,0
+SBT-O-WKE-007,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,14:16,0
+SBT-O-WKE-007,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,14:18,0
+SBT-O-WKE-007,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,14:20,0
+SBT-O-WKE-008,SBT,outbound,weekend,1,STP0028,Pirngadi,15:10,0
+SBT-O-WKE-008,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,15:10,0
+SBT-O-WKE-008,SBT,outbound,weekend,3,STP0118,Halte Siola,15:12,0
+SBT-O-WKE-008,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,15:13,0
+SBT-O-WKE-008,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,15:14,0
+SBT-O-WKE-008,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,15:16,0
+SBT-O-WKE-008,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,15:17,0
+SBT-O-WKE-008,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,15:18,0
+SBT-O-WKE-008,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,15:20,0
+SBT-O-WKE-008,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,15:21,0
+SBT-O-WKE-008,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,15:23,0
+SBT-O-WKE-008,SBT,outbound,weekend,12,STP0767,Darmo,15:25,0
+SBT-O-WKE-008,SBT,outbound,weekend,13,STP0795,Marmoyo,15:27,0
+SBT-O-WKE-008,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,15:28,0
+SBT-O-WKE-008,SBT,outbound,weekend,15,STP0782,Halte RSAL,15:30,0
+SBT-O-WKE-008,SBT,outbound,weekend,16,STP0744,Halte Margorejo,15:32,0
+SBT-O-WKE-008,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,15:34,0
+SBT-O-WKE-008,SBT,outbound,weekend,18,STP0745,Halte UINSA,15:35,0
+SBT-O-WKE-008,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,15:38,0
+SBT-O-WKE-008,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,15:40,0
+SBT-O-WKE-008,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,15:42,0
+SBT-O-WKE-008,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,15:45,0
+SBT-O-WKE-009,SBT,outbound,weekend,1,STP0028,Pirngadi,16:03,0
+SBT-O-WKE-009,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,16:03,0
+SBT-O-WKE-009,SBT,outbound,weekend,3,STP0118,Halte Siola,16:05,0
+SBT-O-WKE-009,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,16:06,0
+SBT-O-WKE-009,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,16:07,0
+SBT-O-WKE-009,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,16:09,0
+SBT-O-WKE-009,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,16:10,0
+SBT-O-WKE-009,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,16:11,0
+SBT-O-WKE-009,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,16:13,0
+SBT-O-WKE-009,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,16:14,0
+SBT-O-WKE-009,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,16:16,0
+SBT-O-WKE-009,SBT,outbound,weekend,12,STP0767,Darmo,16:18,0
+SBT-O-WKE-009,SBT,outbound,weekend,13,STP0795,Marmoyo,16:20,0
+SBT-O-WKE-009,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,16:21,0
+SBT-O-WKE-009,SBT,outbound,weekend,15,STP0782,Halte RSAL,16:23,0
+SBT-O-WKE-009,SBT,outbound,weekend,16,STP0744,Halte Margorejo,16:25,0
+SBT-O-WKE-009,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,16:27,0
+SBT-O-WKE-009,SBT,outbound,weekend,18,STP0745,Halte UINSA,16:28,0
+SBT-O-WKE-009,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,16:31,0
+SBT-O-WKE-009,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,16:33,0
+SBT-O-WKE-009,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,16:35,0
+SBT-O-WKE-009,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,16:38,0
+SBT-O-WKE-010,SBT,outbound,weekend,1,STP0028,Pirngadi,17:24,0
+SBT-O-WKE-010,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,17:24,0
+SBT-O-WKE-010,SBT,outbound,weekend,3,STP0118,Halte Siola,17:26,0
+SBT-O-WKE-010,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,17:27,0
+SBT-O-WKE-010,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,17:28,0
+SBT-O-WKE-010,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,17:30,0
+SBT-O-WKE-010,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,17:31,0
+SBT-O-WKE-010,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,17:32,0
+SBT-O-WKE-010,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,17:34,0
+SBT-O-WKE-010,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,17:35,0
+SBT-O-WKE-010,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,17:37,0
+SBT-O-WKE-010,SBT,outbound,weekend,12,STP0767,Darmo,17:39,0
+SBT-O-WKE-010,SBT,outbound,weekend,13,STP0795,Marmoyo,17:41,0
+SBT-O-WKE-010,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,17:42,0
+SBT-O-WKE-010,SBT,outbound,weekend,15,STP0782,Halte RSAL,17:44,0
+SBT-O-WKE-010,SBT,outbound,weekend,16,STP0744,Halte Margorejo,17:46,0
+SBT-O-WKE-010,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,17:48,0
+SBT-O-WKE-010,SBT,outbound,weekend,18,STP0745,Halte UINSA,17:49,0
+SBT-O-WKE-010,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,17:52,0
+SBT-O-WKE-010,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,17:54,0
+SBT-O-WKE-010,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,17:56,0
+SBT-O-WKE-010,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,17:59,0
+SBT-O-WKE-011,SBT,outbound,weekend,1,STP0028,Pirngadi,18:20,0
+SBT-O-WKE-011,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,18:20,0
+SBT-O-WKE-011,SBT,outbound,weekend,3,STP0118,Halte Siola,18:22,0
+SBT-O-WKE-011,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,18:23,0
+SBT-O-WKE-011,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,18:24,0
+SBT-O-WKE-011,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,18:26,0
+SBT-O-WKE-011,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,18:27,0
+SBT-O-WKE-011,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,18:28,0
+SBT-O-WKE-011,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,18:30,0
+SBT-O-WKE-011,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,18:31,0
+SBT-O-WKE-011,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,18:33,0
+SBT-O-WKE-011,SBT,outbound,weekend,12,STP0767,Darmo,18:35,0
+SBT-O-WKE-011,SBT,outbound,weekend,13,STP0795,Marmoyo,18:37,0
+SBT-O-WKE-011,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,18:38,0
+SBT-O-WKE-011,SBT,outbound,weekend,15,STP0782,Halte RSAL,18:40,0
+SBT-O-WKE-011,SBT,outbound,weekend,16,STP0744,Halte Margorejo,18:42,0
+SBT-O-WKE-011,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,18:44,0
+SBT-O-WKE-011,SBT,outbound,weekend,18,STP0745,Halte UINSA,18:45,0
+SBT-O-WKE-011,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,18:48,0
+SBT-O-WKE-011,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,18:50,0
+SBT-O-WKE-011,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,18:52,0
+SBT-O-WKE-011,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,18:55,0
+SBT-O-WKE-012,SBT,outbound,weekend,1,STP0028,Pirngadi,19:36,0
+SBT-O-WKE-012,SBT,outbound,weekend,2,STP0021,Halte Alun Alun Contong,19:36,0
+SBT-O-WKE-012,SBT,outbound,weekend,3,STP0118,Halte Siola,19:38,0
+SBT-O-WKE-012,SBT,outbound,weekend,4,STP0120,Halte Tunjungan,19:39,0
+SBT-O-WKE-012,SBT,outbound,weekend,5,STP0139,Simpang Dukuh,19:40,0
+SBT-O-WKE-012,SBT,outbound,weekend,6,STP0112,Gubernur Suryo,19:42,0
+SBT-O-WKE-012,SBT,outbound,weekend,7,STP0116,Halte Panglima Sudirman,19:43,0
+SBT-O-WKE-012,SBT,outbound,weekend,8,STP0119,Halte Sono Kembang,19:44,0
+SBT-O-WKE-012,SBT,outbound,weekend,9,STP0695,Urip Sumoharjo 2,19:46,0
+SBT-O-WKE-012,SBT,outbound,weekend,10,STP0678,Halte Pandegiling 2,19:47,0
+SBT-O-WKE-012,SBT,outbound,weekend,11,STP0679,Halte Santa Maria,19:49,0
+SBT-O-WKE-012,SBT,outbound,weekend,12,STP0767,Darmo,19:51,0
+SBT-O-WKE-012,SBT,outbound,weekend,13,STP0795,Marmoyo,19:53,0
+SBT-O-WKE-012,SBT,outbound,weekend,14,STP0778,Halte Joyoboyo 2,19:54,0
+SBT-O-WKE-012,SBT,outbound,weekend,15,STP0782,Halte RSAL,19:56,0
+SBT-O-WKE-012,SBT,outbound,weekend,16,STP0744,Halte Margorejo,19:58,0
+SBT-O-WKE-012,SBT,outbound,weekend,17,STP0746,Halte Wonocolo,20:00,0
+SBT-O-WKE-012,SBT,outbound,weekend,18,STP0745,Halte UINSA,20:01,0
+SBT-O-WKE-012,SBT,outbound,weekend,19,STP0743,Halte Jemur Ngawinan,20:03,0
+SBT-O-WKE-012,SBT,outbound,weekend,20,STP0760,Siwalankerto 2,20:05,0
+SBT-O-WKE-012,SBT,outbound,weekend,21,STP0081,Kerto Menanggal,20:06,0
+SBT-O-WKE-012,SBT,outbound,weekend,22,STP0713,Terminal Purabaya,20:08,0
+SBT-I-WDY-001,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,06:30,0
+SBT-I-WDY-001,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,06:31,0
+SBT-I-WDY-001,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,06:33,0
+SBT-I-WDY-001,SBT,inbound,weekday,4,STP0095,Taman Pelangi,06:35,0
+SBT-I-WDY-001,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,06:36,0
+SBT-I-WDY-001,SBT,inbound,weekday,6,STP0098,Ubhara,06:37,0
+SBT-I-WDY-001,SBT,inbound,weekday,7,STP0083,Pusvetma,06:39,0
+SBT-I-WDY-001,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,06:40,0
+SBT-I-WDY-001,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,06:42,0
+SBT-I-WDY-001,SBT,inbound,weekday,10,STP0798,Museum BI,06:43,0
+SBT-I-WDY-001,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,06:45,0
+SBT-I-WDY-001,SBT,inbound,weekday,12,STP0674,Gozco,06:46,0
+SBT-I-WDY-001,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,06:48,0
+SBT-I-WDY-001,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,06:49,0
+SBT-I-WDY-001,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,06:49,0
+SBT-I-WDY-001,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,06:51,0
+SBT-I-WDY-001,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,06:53,0
+SBT-I-WDY-001,SBT,inbound,weekday,18,STP0022,Halte Blauran,06:54,0
+SBT-I-WDY-001,SBT,inbound,weekday,19,STP0028,Pirngadi,06:55,0
+SBT-I-WDY-002,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,07:08,0
+SBT-I-WDY-002,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,07:10,0
+SBT-I-WDY-002,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,07:12,0
+SBT-I-WDY-002,SBT,inbound,weekday,4,STP0095,Taman Pelangi,07:15,0
+SBT-I-WDY-002,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,07:16,0
+SBT-I-WDY-002,SBT,inbound,weekday,6,STP0098,Ubhara,07:17,0
+SBT-I-WDY-002,SBT,inbound,weekday,7,STP0083,Pusvetma,07:19,0
+SBT-I-WDY-002,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,07:22,0
+SBT-I-WDY-002,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,07:24,0
+SBT-I-WDY-002,SBT,inbound,weekday,10,STP0798,Museum BI,07:26,0
+SBT-I-WDY-002,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,07:28,0
+SBT-I-WDY-002,SBT,inbound,weekday,12,STP0674,Gozco,07:29,0
+SBT-I-WDY-002,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,07:31,0
+SBT-I-WDY-002,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,07:33,0
+SBT-I-WDY-002,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,07:34,0
+SBT-I-WDY-002,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,07:36,0
+SBT-I-WDY-002,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,07:38,0
+SBT-I-WDY-002,SBT,inbound,weekday,18,STP0022,Halte Blauran,07:40,0
+SBT-I-WDY-002,SBT,inbound,weekday,19,STP0028,Pirngadi,07:41,0
+SBT-I-WDY-003,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,08:41,0
+SBT-I-WDY-003,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,08:43,0
+SBT-I-WDY-003,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,08:45,0
+SBT-I-WDY-003,SBT,inbound,weekday,4,STP0095,Taman Pelangi,08:48,0
+SBT-I-WDY-003,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,08:49,0
+SBT-I-WDY-003,SBT,inbound,weekday,6,STP0098,Ubhara,08:50,0
+SBT-I-WDY-003,SBT,inbound,weekday,7,STP0083,Pusvetma,08:52,0
+SBT-I-WDY-003,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,08:55,0
+SBT-I-WDY-003,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,08:57,0
+SBT-I-WDY-003,SBT,inbound,weekday,10,STP0798,Museum BI,08:59,0
+SBT-I-WDY-003,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,09:01,0
+SBT-I-WDY-003,SBT,inbound,weekday,12,STP0674,Gozco,09:02,0
+SBT-I-WDY-003,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,09:04,0
+SBT-I-WDY-003,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,09:06,0
+SBT-I-WDY-003,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,09:07,0
+SBT-I-WDY-003,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,09:09,0
+SBT-I-WDY-003,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,09:11,0
+SBT-I-WDY-003,SBT,inbound,weekday,18,STP0022,Halte Blauran,09:13,0
+SBT-I-WDY-003,SBT,inbound,weekday,19,STP0028,Pirngadi,09:14,0
+SBT-I-WDY-004,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,09:08,0
+SBT-I-WDY-004,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,09:10,0
+SBT-I-WDY-004,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,09:12,0
+SBT-I-WDY-004,SBT,inbound,weekday,4,STP0095,Taman Pelangi,09:15,0
+SBT-I-WDY-004,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,09:16,0
+SBT-I-WDY-004,SBT,inbound,weekday,6,STP0098,Ubhara,09:17,0
+SBT-I-WDY-004,SBT,inbound,weekday,7,STP0083,Pusvetma,09:19,0
+SBT-I-WDY-004,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,09:22,0
+SBT-I-WDY-004,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,09:24,0
+SBT-I-WDY-004,SBT,inbound,weekday,10,STP0798,Museum BI,09:26,0
+SBT-I-WDY-004,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,09:28,0
+SBT-I-WDY-004,SBT,inbound,weekday,12,STP0674,Gozco,09:29,0
+SBT-I-WDY-004,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,09:31,0
+SBT-I-WDY-004,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,09:33,0
+SBT-I-WDY-004,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,09:34,0
+SBT-I-WDY-004,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,09:36,0
+SBT-I-WDY-004,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,09:38,0
+SBT-I-WDY-004,SBT,inbound,weekday,18,STP0022,Halte Blauran,09:40,0
+SBT-I-WDY-004,SBT,inbound,weekday,19,STP0028,Pirngadi,09:41,0
+SBT-I-WDY-005,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,10:55,0
+SBT-I-WDY-005,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,10:56,0
+SBT-I-WDY-005,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,10:58,0
+SBT-I-WDY-005,SBT,inbound,weekday,4,STP0095,Taman Pelangi,11:00,0
+SBT-I-WDY-005,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,11:02,0
+SBT-I-WDY-005,SBT,inbound,weekday,6,STP0098,Ubhara,11:03,0
+SBT-I-WDY-005,SBT,inbound,weekday,7,STP0083,Pusvetma,11:04,0
+SBT-I-WDY-005,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,11:06,0
+SBT-I-WDY-005,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,11:08,0
+SBT-I-WDY-005,SBT,inbound,weekday,10,STP0798,Museum BI,11:10,0
+SBT-I-WDY-005,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,11:12,0
+SBT-I-WDY-005,SBT,inbound,weekday,12,STP0674,Gozco,11:13,0
+SBT-I-WDY-005,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,11:14,0
+SBT-I-WDY-005,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,11:15,0
+SBT-I-WDY-005,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,11:16,0
+SBT-I-WDY-005,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,11:18,0
+SBT-I-WDY-005,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,11:20,0
+SBT-I-WDY-005,SBT,inbound,weekday,18,STP0022,Halte Blauran,11:21,0
+SBT-I-WDY-005,SBT,inbound,weekday,19,STP0028,Pirngadi,11:22,0
+SBT-I-WDY-006,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,13:06,0
+SBT-I-WDY-006,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,13:07,0
+SBT-I-WDY-006,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,13:09,0
+SBT-I-WDY-006,SBT,inbound,weekday,4,STP0095,Taman Pelangi,13:11,0
+SBT-I-WDY-006,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,13:13,0
+SBT-I-WDY-006,SBT,inbound,weekday,6,STP0098,Ubhara,13:14,0
+SBT-I-WDY-006,SBT,inbound,weekday,7,STP0083,Pusvetma,13:15,0
+SBT-I-WDY-006,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,13:17,0
+SBT-I-WDY-006,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,13:19,0
+SBT-I-WDY-006,SBT,inbound,weekday,10,STP0798,Museum BI,13:21,0
+SBT-I-WDY-006,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,13:23,0
+SBT-I-WDY-006,SBT,inbound,weekday,12,STP0674,Gozco,13:24,0
+SBT-I-WDY-006,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,13:25,0
+SBT-I-WDY-006,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,13:26,0
+SBT-I-WDY-006,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,13:27,0
+SBT-I-WDY-006,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,13:29,0
+SBT-I-WDY-006,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,13:31,0
+SBT-I-WDY-006,SBT,inbound,weekday,18,STP0022,Halte Blauran,13:32,0
+SBT-I-WDY-006,SBT,inbound,weekday,19,STP0028,Pirngadi,13:33,0
+SBT-I-WDY-007,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,14:52,0
+SBT-I-WDY-007,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,14:53,0
+SBT-I-WDY-007,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,14:55,0
+SBT-I-WDY-007,SBT,inbound,weekday,4,STP0095,Taman Pelangi,14:57,0
+SBT-I-WDY-007,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,14:59,0
+SBT-I-WDY-007,SBT,inbound,weekday,6,STP0098,Ubhara,15:00,0
+SBT-I-WDY-007,SBT,inbound,weekday,7,STP0083,Pusvetma,15:02,0
+SBT-I-WDY-007,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,15:04,0
+SBT-I-WDY-007,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,15:06,0
+SBT-I-WDY-007,SBT,inbound,weekday,10,STP0798,Museum BI,15:08,0
+SBT-I-WDY-007,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,15:10,0
+SBT-I-WDY-007,SBT,inbound,weekday,12,STP0674,Gozco,15:12,0
+SBT-I-WDY-007,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,15:14,0
+SBT-I-WDY-007,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,15:15,0
+SBT-I-WDY-007,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,15:16,0
+SBT-I-WDY-007,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,15:18,0
+SBT-I-WDY-007,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,15:20,0
+SBT-I-WDY-007,SBT,inbound,weekday,18,STP0022,Halte Blauran,15:22,0
+SBT-I-WDY-007,SBT,inbound,weekday,19,STP0028,Pirngadi,15:23,0
+SBT-I-WDY-008,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,15:18,0
+SBT-I-WDY-008,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,15:20,0
+SBT-I-WDY-008,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,15:22,0
+SBT-I-WDY-008,SBT,inbound,weekday,4,STP0095,Taman Pelangi,15:25,0
+SBT-I-WDY-008,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,15:26,0
+SBT-I-WDY-008,SBT,inbound,weekday,6,STP0098,Ubhara,15:27,0
+SBT-I-WDY-008,SBT,inbound,weekday,7,STP0083,Pusvetma,15:29,0
+SBT-I-WDY-008,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,15:32,0
+SBT-I-WDY-008,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,15:34,0
+SBT-I-WDY-008,SBT,inbound,weekday,10,STP0798,Museum BI,15:36,0
+SBT-I-WDY-008,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,15:38,0
+SBT-I-WDY-008,SBT,inbound,weekday,12,STP0674,Gozco,15:39,0
+SBT-I-WDY-008,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,15:41,0
+SBT-I-WDY-008,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,15:43,0
+SBT-I-WDY-008,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,15:44,0
+SBT-I-WDY-008,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,15:46,0
+SBT-I-WDY-008,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,15:48,0
+SBT-I-WDY-008,SBT,inbound,weekday,18,STP0022,Halte Blauran,15:50,0
+SBT-I-WDY-008,SBT,inbound,weekday,19,STP0028,Pirngadi,15:51,0
+SBT-I-WDY-009,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,17:21,0
+SBT-I-WDY-009,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,17:23,0
+SBT-I-WDY-009,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,17:25,0
+SBT-I-WDY-009,SBT,inbound,weekday,4,STP0095,Taman Pelangi,17:28,0
+SBT-I-WDY-009,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,17:29,0
+SBT-I-WDY-009,SBT,inbound,weekday,6,STP0098,Ubhara,17:30,0
+SBT-I-WDY-009,SBT,inbound,weekday,7,STP0083,Pusvetma,17:32,0
+SBT-I-WDY-009,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,17:35,0
+SBT-I-WDY-009,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,17:37,0
+SBT-I-WDY-009,SBT,inbound,weekday,10,STP0798,Museum BI,17:39,0
+SBT-I-WDY-009,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,17:41,0
+SBT-I-WDY-009,SBT,inbound,weekday,12,STP0674,Gozco,17:42,0
+SBT-I-WDY-009,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,17:44,0
+SBT-I-WDY-009,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,17:46,0
+SBT-I-WDY-009,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,17:47,0
+SBT-I-WDY-009,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,17:49,0
+SBT-I-WDY-009,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,17:51,0
+SBT-I-WDY-009,SBT,inbound,weekday,18,STP0022,Halte Blauran,17:53,0
+SBT-I-WDY-009,SBT,inbound,weekday,19,STP0028,Pirngadi,17:54,0
+SBT-I-WDY-010,SBT,inbound,weekday,1,STP0713,Terminal Purabaya,17:41,0
+SBT-I-WDY-010,SBT,inbound,weekday,2,STP0075,Dukuh Menanggal,17:43,0
+SBT-I-WDY-010,SBT,inbound,weekday,3,STP0094,Siwalankerto 1,17:45,0
+SBT-I-WDY-010,SBT,inbound,weekday,4,STP0095,Taman Pelangi,17:48,0
+SBT-I-WDY-010,SBT,inbound,weekday,5,STP0084,RS Bhayangkara,17:49,0
+SBT-I-WDY-010,SBT,inbound,weekday,6,STP0098,Ubhara,17:50,0
+SBT-I-WDY-010,SBT,inbound,weekday,7,STP0083,Pusvetma,17:52,0
+SBT-I-WDY-010,SBT,inbound,weekday,8,STP0790,Ketintang Royal Plaza,17:55,0
+SBT-I-WDY-010,SBT,inbound,weekday,9,STP0777,Halte Joyoboyo 1,17:57,0
+SBT-I-WDY-010,SBT,inbound,weekday,10,STP0798,Museum BI,17:59,0
+SBT-I-WDY-010,SBT,inbound,weekday,11,STP0688,Rumah Sakit Darmo,18:01,0
+SBT-I-WDY-010,SBT,inbound,weekday,12,STP0674,Gozco,18:02,0
+SBT-I-WDY-010,SBT,inbound,weekday,13,STP0677,Halte Pandegiling 1,18:04,0
+SBT-I-WDY-010,SBT,inbound,weekday,14,STP0144,Urip Sumoharjo 1,18:06,0
+SBT-I-WDY-010,SBT,inbound,weekday,15,STP0114,Halte Basuki Rahmat,18:07,0
+SBT-I-WDY-010,SBT,inbound,weekday,16,STP0676,Halte Kaliasin,18:09,0
+SBT-I-WDY-010,SBT,inbound,weekday,17,STP0675,Halte Embong Malang,18:11,0
+SBT-I-WDY-010,SBT,inbound,weekday,18,STP0022,Halte Blauran,18:13,0
+SBT-I-WDY-010,SBT,inbound,weekday,19,STP0028,Pirngadi,18:14,0
 SBT-I-SAT-001,SBT,inbound,saturday,1,STP0713,Terminal Purabaya,06:30,0
 SBT-I-SAT-001,SBT,inbound,saturday,2,STP0075,Dukuh Menanggal,06:31,0
 SBT-I-SAT-001,SBT,inbound,saturday,3,STP0094,Siwalankerto 1,06:33,0
