@@ -6,14 +6,17 @@ FastAPI service that runs a search through the graph and the rules, and serves t
 
 ## Run (Windows)
 
-From the repo folder:
+From the repository folder:
 
-1. `pip install -r backend/requirements.txt` (once)
-2. Start Neo4j Desktop and import the graph (see [`graph/README.md`](../graph/README.md)). Without Neo4j the backend still works with its in-memory graph.
-3. `uvicorn backend.app.main:app --reload`
-4. Open http://127.0.0.1:8000/docs to try every endpoint from the browser.
+1. Install Python packages: `pip install -r backend/requirements.txt`.
+2. Start the local Neo4j database through Neo4j Desktop.
+3. Copy `.env.example` to `.env` and configure the Neo4j credentials.
+4. Set `GRAPH_BACKEND=neo4j`.
+5. Import the transportation network: `python graph/import/import_graph.py --reset`.
+6. Start the API: `uvicorn backend.app.main:app --reload`.
+7. Open http://127.0.0.1:8000/docs.
 
-`GET /health` shows which parts are active: `graph_backend` (`neo4j` or `memory`), `rules_engine` and `transfer_source`.
+Check `GET /health` to verify that `neo4j` is `true` and `graph_backend` is `neo4j`.
 
 ## Structure
 

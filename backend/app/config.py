@@ -19,7 +19,7 @@ class Settings:
     neo4j_uri: str = os.getenv("NEO4J_URI", "bolt://localhost:7687")
     neo4j_user: str = os.getenv("NEO4J_USER", "neo4j")
     neo4j_password: str = os.getenv("NEO4J_PASSWORD", "")
-    graph_backend: str = os.getenv("GRAPH_BACKEND", "auto")      # auto | neo4j | memory
+    graph_backend: str = os.getenv("GRAPH_BACKEND", "neo4j")      # auto | neo4j | memory
     rules_engine: str = os.getenv("RULES_ENGINE", "prolog")       # prolog | python | interim
     timezone: str = os.getenv("TIMEZONE", "Asia/Jakarta")
     alternative_radius_m: int = int(os.getenv("ALTERNATIVE_RADIUS_M", "1000"))

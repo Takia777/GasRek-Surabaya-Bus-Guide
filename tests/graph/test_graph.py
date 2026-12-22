@@ -26,7 +26,7 @@ def search(o, d, t, **kw):
 
 
 def test_dataset_loaded():
-    assert len(net.stops) == 832
+    assert len(net.stops) == 883
     assert len(net.routes) == 16
     assert len(net.seq) == 32
 
