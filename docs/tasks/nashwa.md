@@ -4,7 +4,7 @@
 
 **Batas waktu awal:** Jumat, 4 Desember 2026.
 
-**Pembaruan progres:** 22 Desember 2026. Pengembangan dataset dan ontology telah diperbarui dan divalidasi secara lokal. Pengujian Q1–Q10 telah dilakukan melalui website GasRek dan didokumentasikan dengan screenshot. Validasi integrasi Neo4j dan pengujian ulang pada sistem terintegrasi masih perlu diselesaikan bersama Naura.
+**Pembaruan progres:** 22 Desember 2026. Dataset dan ontology telah diperbarui, divalidasi, dan diintegrasikan ke Neo4j. Pengujian Q1–Q10 telah dilakukan melalui website GasRek menggunakan MemoryGraph dan Neo4j dengan hasil yang konsisten. Full automated test suite berhasil dengan 40 passed dan 0 failed. Chatbot masih menggunakan fallback mode dan rules engine masih menggunakan Python fallback.
 
 Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pada data yang kamu satukan dan istilah yang kamu definisikan di ontologi.
 
@@ -216,6 +216,7 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - [x] Memvalidasi koneksi backend dengan Neo4j.
 - [x] Memastikan seluruh tautan dokumentasi dan evidence sesuai dengan struktur repository.
 - [ ] Memastikan seluruh perubahan dokumentasi terbaru sudah masuk ke GitHub.
+- [ ] Koordinasi dengan Naura dan Fathiya untuk konfirmasi perubahan lintas komponen.
 - [ ] Final review dan penyerahan pekerjaan.
 
 ## 4. Catatan Progres dan Kendala
@@ -235,6 +236,7 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - Sebanyak 883 Stop, 158 TransferStop, 16 Route, dan 3 Operator berhasil diimpor.
 - Relationship yang berhasil diimpor: 1.201 SERVES, 1.169 NEXT, dan 394 TRANSFER.
 - Hasil pengujian Q1–Q10 menggunakan Neo4j konsisten dengan pengujian MemoryGraph.
+- Validasi backend health menunjukkan `neo4j: true` dan `graph_backend: neo4j`.
 
 **Status pengujian dan automated tests:**
 
@@ -254,8 +256,7 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 
 | Butuh dari | Apa | Status |
 |---|---|---|
-| Naura | Sistem graph terbaru untuk integrasi 883 Stops | Menunggu validasi |
-| Naura | Penyesuaian graph dan test dataset 883 Stops | Menunggu koordinasi |
-| Naura | Konfirmasi penggunaan ekspor ontology di Neo4j | Menunggu konfirmasi |
-| Naura | Sistem terintegrasi untuk pengujian ulang Q1–Q10 | Menunggu konfirmasi |
+| Naura | Koordinasi dan review perubahan backend/graph yang ikut diperbarui | Perlu konfirmasi sebelum merge |
+| Naura | Review perubahan `backend/app/config.py`, `backend/app/graph_client.py`, dan graph queries | Perlu konfirmasi sebelum merge |
+| Fathiya | Sinkronisasi dokumentasi jika ada perubahan integrasi frontend/rules | Jika diperlukan |
 | Fathiya | Sinkronisasi dokumentasi jika ada perubahan integrasi frontend/rules | Jika diperlukan |
