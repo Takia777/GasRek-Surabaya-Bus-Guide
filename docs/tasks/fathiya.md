@@ -102,7 +102,7 @@ Dataset sudah lengkap di `data/processed/` (lihat `data/README.md`). Tidak ada l
 - [x] Lengkapi `rules/README.md` dan `frontend/README.md`
 
 ### Fase 6 — Final (4 Des)
-- [ ] Tangkapan layar semua halaman untuk laporan dan presentasi
+- [x] Tangkapan layar semua halaman untuk laporan dan presentasi
 
 ## 4. Definisi selesai
 
