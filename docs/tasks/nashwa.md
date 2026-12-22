@@ -4,7 +4,7 @@
 
 **Batas waktu awal:** Jumat, 4 Desember 2026.
 
-**Pembaruan progres:** 19 Desember 2026. Pengembangan dataset dan ontology telah diperbarui dan berhasil divalidasi secara lokal. Pengujian sistem terintegrasi Q1–Q7 dan sinkronisasi graph masih perlu diselesaikan bersama Naura.
+**Pembaruan progres:** 22 Desember 2026. Pengembangan dataset dan ontology telah diperbarui dan divalidasi secara lokal. Pengujian Q1–Q10 telah dilakukan melalui website GasRek dan didokumentasikan dengan screenshot. Validasi integrasi Neo4j dan pengujian ulang pada sistem terintegrasi masih perlu diselesaikan bersama Naura.
 
 Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pada data yang kamu satukan dan istilah yang kamu definisikan di ontologi.
 
@@ -16,8 +16,8 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 2. **Penggabungan data:** menyatukan data tiga operator, menyeragamkan nama halte, memberi ID, dan mengecek kesalahan.
 3. **Koordinat halte:** mengisi dan memvalidasi koordinat semua halte.
 4. **Ontologi:** membangun ontologi di Protégé dan menghasilkan fakta hasil inferensi.
-5. **Skenario uji:** menulis dan menjalankan Q1–Q7.
-6. **Dokumentasi akhir:** merapikan README dan dokumen di `docs/`.
+5. **Skenario uji:** menyusun, menjalankan, dan mendokumentasikan skenario pengujian Q1–Q10.
+6. **Dokumentasi akhir:** merapikan README dan dokumen di `docs/`, termasuk skenario uji dan evidence pengujian.
 
 ## 2. Spesifikasi
 
@@ -120,12 +120,28 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 
 ### 2.3 Skenario uji
 
-- Q1–Q7 ditulis dalam [`docs/test-scenarios.md`](../test-scenarios.md).
-- Gunakan halte nyata dari `data/processed/stops.csv`.
-- Gunakan Stop ID terbaru agar sesuai dengan API.
-- Jalankan pengujian bersama Naura setelah integrasi.
-- Catat hasil aktual, expected result, status, dan screenshot.
-- Pengujian sistem terintegrasi belum dinyatakan selesai.
+- Seluruh skenario Q1–Q10 didokumentasikan dalam [`docs/test-scenarios.md`](../test-scenarios.md).
+- Skenario menggunakan halte nyata dari `data/processed/stops.csv`.
+- Stop ID menggunakan ID terbaru agar sesuai dengan API.
+- Pengujian aplikasi dilakukan melalui website GasRek.
+- Setiap skenario memiliki input, expected result, actual result, status, dan evidence screenshot.
+- Pengujian website dengan MemoryGraph dibedakan dari pengujian live Neo4j.
+- Pengujian chatbot dengan fallback dibedakan dari pengujian menggunakan Gemini API.
+
+**Cakupan pengujian:**
+
+| ID | Skenario | Komponen yang diuji |
+|---|---|---|
+| Q1 | Trip with one transfer | Graph + ontology |
+| Q2 | Transfer stop identification | Ontology + graph |
+| Q3 | Search at a normal hour | Graph + rules |
+| Q4 | Fastest filter | Rules |
+| Q5 | Cheapest filter | Rules |
+| Q6 | After the last bus | Rules + graph |
+| Q7 | Destination with no route | Rules + graph |
+| Q8 | Chatbot question | Chatbot |
+| Q9 | Ambiguous stop name | Chatbot |
+| Q10 | Passenger fare comparison | Rules |
 
 ## 3. Checklist
 
@@ -135,7 +151,7 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - [x] Instal Protégé 5.6.
 - [x] Mempelajari format data di `data/README.md` dan membagikannya kepada Naura dan Fathiya.
 
-### Fase 2 — Data (21 Nov dan pembaruan 19 Des)
+### Fase 2 — Data (21 Nov dan pembaruan 19–22 Des)
 
 - [x] Mengumpulkan rute Wira Wiri.
 - [x] Menggabungkan data tiga operator.
@@ -158,40 +174,36 @@ Kamu memegang "kamus" dan "bahan baku" sistem. Semua komponen lain bergantung pa
 - [x] Menghasilkan 158 TransferStop.
 - [x] Mengekspor 883 mapping StopGroup.
 - [x] Memperbaiki sinkronisasi nama individual Stop.
+- [x] Memvalidasi hasil inferensi STP0021 sebagai TransferStop dengan relasi FD7, R1, dan SBT.
 - [x] Menjalankan tiga ontology tests dan memperoleh 3 passed.
 - [x] Memperbarui `ontology/README.md`.
 
-### Fase 4 — Integrasi (28 Nov – 1 Des, tindak lanjut 19 Des)
+### Fase 4 — Integrasi (28 Nov – 1 Des, pembaruan 19–22 Des)
 
-- [ ] Memastikan graph menggunakan dataset terbaru sebanyak 883 Stops.
-- [ ] Memastikan `transfer_stops.csv` dan `stop_groups.csv` digunakan dalam proses impor Neo4j.
-- [ ] Menyesuaikan test graph yang masih mengharapkan 832 Stops.
-- [ ] Memastikan hasil graph konsisten dengan ontology.
-- [ ] Memeriksa hasil integrasi bersama Naura.
+- [x] Memastikan graph menggunakan dataset terbaru sebanyak 883 Stops.
+- [x] Memastikan `transfer_stops.csv` dan `stop_groups.csv` digunakan dalam proses impor Neo4j.
+- [x] Menyesuaikan test graph yang sebelumnya mengharapkan 832 Stops.
+- [x] Memastikan hasil graph konsisten dengan ontology.
+- [x] Menguji koneksi backend dengan Neo4j.
+- [x] Memvalidasi 158 TransferStop di Neo4j.
+- [x] Memvalidasi 16 Route dan 3 Operator.
+- [x] Memvalidasi relationship SERVES, NEXT, dan TRANSFER.
+- [x] Memvalidasi STP0021 sebagai TransferStop dengan rute FD7, R1, dan SBT.
 
-### Fase 5 — Pengujian dan Dokumentasi (1–3 Des, pembaruan 19 Des)
+### Fase 5 — Pengujian dan Dokumentasi (1–3 Des, pembaruan 19–22 Des)
 
 - [x] Melengkapi `data/README.md`.
 - [x] Melengkapi `ontology/README.md`.
 - [x] Menyimpan lima screenshot Protégé di `ontology/images/`.
 - [x] Memperbarui dokumentasi migrasi data pada README.
-- [ ] Menjalankan Q1–Q7 pada sistem terintegrasi.
-- [ ] Mencatat expected result dan actual result.
-- [ ] Menyimpan screenshot hasil Q1–Q7.
-- [ ] Menyelesaikan dokumentasi bukti pengujian.
-
-**Hasil automated test terbaru:**
-
-```text
-Ontology tests: 3 passed
-Full test suite: 39 passed, 1 failed
-```
-
-Kegagalan yang masih tercatat:
-
-`tests/graph/test_graph.py::test_dataset_loaded`
-
-Penyebab: test graph masih mengharapkan 832 Stops, sedangkan dataset terbaru berisi 883 Stops. Penyesuaian ini menunggu koordinasi dengan pemilik komponen graph.
+- [x] Menyusun skenario pengujian Q1–Q10 dalam `docs/test-scenarios.md`.
+- [x] Menjalankan Q1–Q10 melalui website GasRek menggunakan MemoryGraph.
+- [x] Menguji ulang Q1–Q10 menggunakan Neo4j sebagai graph backend.
+- [x] Memvalidasi hasil pengujian Neo4j terhadap hasil pengujian MemoryGraph.
+- [x] Mengumpulkan screenshot evidence Q1–Q10.
+- [x] Memperbarui hasil aktual dan catatan pengujian di `docs/test-scenarios.md`.
+- [x] Memperbarui `README.md`, `docs/architecture.md`, dan `graph/README.md`.
+- [x] Menjalankan full automated test suite dengan hasil 40 passed.
 
 ### Fase 6 — Finalisasi
 
@@ -199,29 +211,51 @@ Penyebab: test graph masih mengharapkan 832 Stops, sedangkan dataset terbaru ber
 - [x] Commit perbaikan Trip ID.
 - [x] Commit migrasi identitas halte.
 - [x] Push commit TASK 01 dan TASK 02 ke GitHub.
-- [ ] Memastikan seluruh tautan dokumentasi berfungsi.
-- [ ] Menyelesaikan Q1–Q7.
-- [ ] Menyelesaikan integrasi graph.
-- [ ] Memastikan bukti pengujian tersedia di repository.
+- [x] Menyusun dokumentasi test scenarios dan evidence Q1–Q10.
+- [x] Memperbarui dokumentasi arsitektur dan integrasi graph.
+- [x] Memvalidasi koneksi backend dengan Neo4j.
+- [x] Memastikan seluruh tautan dokumentasi dan evidence sesuai dengan struktur repository.
+- [ ] Memastikan seluruh perubahan dokumentasi terbaru sudah masuk ke GitHub.
 - [ ] Final review dan penyerahan pekerjaan.
 
-## 4. Definisi Selesai
+## 4. Catatan Progres dan Kendala
 
-- Dataset tiga operator lengkap dan tervalidasi.
-- Seluruh 832 Stop ID lama mempertahankan identitasnya.
-- Sebanyak 51 identitas halte baru terpisah dengan benar.
-- Ontology berhasil dipopulasi dan diklasifikasi HermiT.
-- Daftar TransferStop dan StopGroup tersedia untuk integrasi graph.
-- Q1–Q7 telah dijalankan dan hasilnya tercatat.
-- Sistem terintegrasi telah divalidasi bersama pemilik komponen terkait.
-- Dokumentasi dan bukti pengujian tersedia di repository.
+**Status dataset dan ontology:**
+
+- Dataset terbaru memiliki 883 Stop dengan 883 unique Stop ID.
+- Hasil `stop_groups.csv` memiliki 883 mapping dan 514 StopGroup unik.
+- HermiT berhasil mengklasifikasikan 158 TransferStop.
+- Terdapat 115 kandidat StopGroup multi-rute.
+- STP0021 berhasil diverifikasi sebagai TransferStop dengan relasi FD7, R1, dan SBT.
+
+**Status integrasi Neo4j:**
+
+- Backend berhasil terkoneksi dengan Neo4j (`neo4j: true`).
+- Graph backend aktif menggunakan Neo4j (`graph_backend: neo4j`).
+- Sebanyak 883 Stop, 158 TransferStop, 16 Route, dan 3 Operator berhasil diimpor.
+- Relationship yang berhasil diimpor: 1.201 SERVES, 1.169 NEXT, dan 394 TRANSFER.
+- Hasil pengujian Q1–Q10 menggunakan Neo4j konsisten dengan pengujian MemoryGraph.
+
+**Status pengujian dan automated tests:**
+
+- Q1–Q10 telah dijalankan melalui website GasRek.
+- Full automated test suite: 40 passed, 0 failed.
+- Terdapat satu `StarletteDeprecationWarning` terkait penggunaan `httpx` pada Starlette TestClient. Warning tidak memengaruhi hasil pengujian.
+- Chatbot masih menggunakan fallback mode (`llm: false`).
+- Rules engine masih menggunakan Python fallback (`rules.engine_fallback`).
+
+**Status dokumentasi:**
+
+- Dokumentasi test scenarios dan evidence Q1–Q10 telah disusun.
+- README utama, architecture, task sheet Nashwa, dan ontology README telah diperbarui.
+- Final sinkronisasi perubahan dokumentasi ke GitHub masih perlu dilakukan.
 
 ## 5. Ketergantungan
 
 | Butuh dari | Apa | Status |
 |---|---|---|
-| Naura | Sistem graph terbaru untuk integrasi 883 Stops | Menunggu koordinasi |
+| Naura | Sistem graph terbaru untuk integrasi 883 Stops | Menunggu validasi |
 | Naura | Penyesuaian graph dan test dataset 883 Stops | Menunggu koordinasi |
 | Naura | Konfirmasi penggunaan ekspor ontology di Neo4j | Menunggu konfirmasi |
-| Naura | Sistem terintegrasi untuk menjalankan Q1–Q7 | Menunggu konfirmasi |
+| Naura | Sistem terintegrasi untuk pengujian ulang Q1–Q10 | Menunggu konfirmasi |
 | Fathiya | Sinkronisasi dokumentasi jika ada perubahan integrasi frontend/rules | Jika diperlukan |

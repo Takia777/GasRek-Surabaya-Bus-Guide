@@ -196,12 +196,34 @@ class Neo4jGraph:
 
 
 def make_graph(settings, net: Network):
-    """Neo4j when it answers, otherwise the in-memory graph."""
-    if settings.graph_backend != "memory":
-        try:
-            g = Neo4jGraph(settings.neo4j_uri, settings.neo4j_user, settings.neo4j_password, net)
-            if g.ping():
-                return g
-        except Exception:
-            pass
-    return MemoryGraph(net)
+    backend = settings.graph_backend.lower()
+
+    if backend == "memory":
+        return MemoryGraph(net)
+
+    if backend not in {"neo4j", "auto"}:
+        raise ValueError(
+            f"Unsupported GRAPH_BACKEND: {backend}"
+        )
+
+    try:
+        graph = Neo4jGraph(
+            settings.neo4j_uri,
+            settings.neo4j_user,
+            settings.neo4j_password,
+            net
+        )
+
+        if graph.ping():
+            return graph
+
+        raise ConnectionError("Neo4j connection failed.")
+
+    except Exception as exc:
+        if backend == "neo4j":
+            raise RuntimeError(
+                "GRAPH_BACKEND is set to neo4j, "
+                "but the database connection failed."
+            ) from exc
+
+        return MemoryGraph(net)

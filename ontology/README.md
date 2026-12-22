@@ -4,11 +4,7 @@ Owner: Nashwa. Task sheet: [`docs/tasks/nashwa.md`](../docs/tasks/nashwa.md).
 
 ## 1. Overview
 
-The GasRek! ontology represents Surabaya's public transportation network using an OWL-based knowledge model.
-
-It describes transportation operators, routes, individual stops, geographical stop groups, administrative areas, passenger categories, and fare information.
-
-The ontology is populated from the processed datasets in `data/processed/` and classified using the HermiT reasoner.
+The GasRek! ontology represents Surabaya's public transportation network using an OWL-based knowledge model. It describes transportation operators, routes, individual stops, geographical stop groups, administrative areas, passenger categories, and fare information. The ontology is populated from the processed datasets in `data/processed/` and classified using the HermiT reasoner.
 
 ## 2. Ontology Statistics
 
@@ -84,7 +80,7 @@ The mapping between original Moovit stop identifiers and legacy Stop IDs is stor
 
 The `TransferStop` class is used to identify stops satisfying the ontology's transfer-related classification conditions.
 
-The HermiT reasoner evaluates the ontology axioms and infers class membership.
+The HermiT reasoner evaluates the ontology axioms and infers class membership. A stop is classified as a `TransferStop` when it is served by at least two different route individuals, according to the ontology definition.
 
 Current classification snapshot:
 
@@ -97,6 +93,20 @@ A multi-route StopGroup candidate is a geographical group served by multiple rou
 
 The exported `stop_groups.csv` is a mapping and aggregation dataset for integration with the graph component. It is not itself an inferred `TransferStopGroup` class export.
 
+### Example of Inferred TransferStop
+
+One example verified in Protégé is:
+
+| Stop ID | Stop Name | Serving Routes | Inferred Class |
+|---|---|---|---|
+| `STP0021` | Halte Alun Alun Contong | FD7, R1, SBT | `TransferStop` |
+
+The individual `STP0021` appears under the inferred `TransferStop` class in Protégé. Its object property assertions show that it is served by three different route individuals: FD7, R1, and SBT. This satisfies the ontology's minimum-cardinality condition of at least two routes.
+
+**Evidence:**
+
+![HermiT classification of STP0021](../docs/evidence/q2/Q2_hermit_inference.png)
+
 ## 7. Ontology Directory Structure
 
 | File or Directory | Description |
@@ -106,6 +116,7 @@ The exported `stop_groups.csv` is a mapping and aggregation dataset for integrat
 | `scripts/export_inferred.py` | Runs HermiT and exports classified results. |
 | `inferred/transfer_stops.csv` | Exported TransferStop classification results. |
 | `inferred/stop_groups.csv` | Stop-to-StopGroup mapping and route aggregation for graph integration. |
+| `images/` | Protégé screenshots documenting the ontology structure and reasoning process. |
 
 ## 8. Population and Inference Workflow
 
@@ -163,7 +174,9 @@ The current ontology validation snapshot reports:
 | StopGroup count | 514 |
 | HermiT inferred TransferStops | 158 |
 
-These results represent the validated local dataset snapshot.
+The `STP0021` example is also visually verified in Protégé through the inferred class view and its serving-route assertions.
+
+These results represent the validated local dataset snapshot. They do not by themselves confirm that the same data has been imported into a live Neo4j database.
 
 ## 10. Integration with the Graph Component
 
@@ -175,6 +188,8 @@ The ontology exports two datasets for downstream integration:
 The graph component can use individual Stop IDs, geographical StopGroup relationships, route coverage, and inferred transfer classifications.
 
 Following the separation of 51 stop identities, graph integration must use the updated dataset containing 883 individual Stops.
+
+The ontology export files have been generated and validated locally. Their live integration with Neo4j must be verified through the graph import process and database validation queries before the integrated system can be considered fully validated.
 
 The graph dataset and its automated tests must be synchronized with the updated Stop count and identifiers before the integrated system can be considered fully validated.
 

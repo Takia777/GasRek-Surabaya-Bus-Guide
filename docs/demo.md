@@ -4,9 +4,15 @@ Owner: Naura. About 8 minutes. Every case below was run on the real dataset with
 
 ## Before the demo
 
-- Neo4j Desktop running, graph imported, backend started (`scripts/start-backend.bat`), frontend started.
-- Open `GET /health`: `graph_backend` should be `neo4j`, `rules_engine` should be `rules.engine` (Prolog), `transfer_source` should be `ontology/inferred/stop_groups.csv`.
-- Weak internet? Set `CHATBOT_USE_FALLBACK=true` in `.env` and restart the backend. Neo4j off? The backend switches to the in-memory graph by itself.
+- Start Neo4j Desktop and ensure the GasRek database is running.
+- Import the latest transportation dataset and ontology exports.
+- Start the backend and frontend.
+- Open `GET /health` and verify:
+  - `graph_backend`: `neo4j`
+  - `neo4j`: `true`
+  - `transfer_source`: `ontology/inferred/stop_groups.csv`
+- If Neo4j is unavailable, resolve the connection before claiming that the demo uses the integrated graph.
+- If Gemini is unavailable, the chatbot can use its configured fallback mode.
 
 ## Flow
 
